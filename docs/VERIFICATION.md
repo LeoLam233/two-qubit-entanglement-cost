@@ -43,19 +43,15 @@ The code sometimes uses an equivalent proof route rather than the manuscript's e
 
 The unbalanced explanatory variant in manuscript Eq. (12) is not exported as a standalone exact theorem declaration; it is not used in the six final claims. These representation choices do not modify their stated mathematical scopes.
 
-## Manuscript reproducibility and release identity
+## Manuscript reproducibility
 
-The reader PDF includes author details and a short abstract. Its sole canonical
-source is [`manuscript/EC2_PROOF.tex`](../manuscript/EC2_PROOF.tex), and the
-[compiled PDF](../manuscript/EC2_PROOF.pdf) is built directly from that source.
-The editorial migration preserves the original theorem hypotheses, proof
-architecture and equations (1)--(25). The historical Markdown is retained in
-Git history and the editorial review archive.
+The [compiled PDF](../manuscript/EC2_PROOF.pdf) is built directly from
+[`manuscript/EC2_PROOF.tex`](../manuscript/EC2_PROOF.tex). The declaration
+table in the README maps the manuscript's main statements to Lean.
 
 Regenerate the PDF using `python3 scripts/build_manuscript.py` with Python 3
 and pdfLaTeX installed; the required standard packages and reproducibility
 settings are listed in the [README](../README.md#reproduce). Use
-`--log-dir PATH` to retain compiler diagnostics. A successful PDF build checks
-typesetting, not mathematical correspondence or formal verification.
-The Lean modules, verification scripts and pinned compiler/library dependencies
-are unchanged by the editorial migration.
+`--log-dir PATH` to retain compiler diagnostics. The PDF build checks
+typesetting and cross-references. Use the Lean commands above for formal
+verification.

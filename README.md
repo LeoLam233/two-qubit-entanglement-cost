@@ -29,7 +29,7 @@ where \(C\) is the two-qubit concurrence and \(W(c)=h_2((1+\sqrt{1-c^2})/2)\).
 - [Mathematical proof (PDF)](manuscript/EC2_PROOF.pdf)
 - [Canonical LaTeX source](manuscript/EC2_PROOF.tex)
 
-The reader edition includes author information, an abstract, and the complete original proof. Its sole canonical manuscript source is `manuscript/EC2_PROOF.tex`; the PDF is built directly from that file. The former Markdown source is preserved in Git history and in the editorial review archive.
+The LaTeX file is the canonical source for the PDF. The manuscript includes the proof, its relation to earlier additivity results, and a link to the companion Lean formalization.
 
 ## Lean formalization
 
