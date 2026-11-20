@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the manuscript when referring to the mathematical result. The PDF and canonical LaTeX source are linked in the repository README."
+message: "Please cite the Zenodo preprint when referring to the mathematical result."
 title: "Entanglement cost of every two-qubit state"
 authors:
   - family-names: Lin
@@ -12,3 +12,15 @@ abstract: >-
   Strong superadditivity of entanglement of formation with a distinguished
   two-qubit subsystem; additivity with every finite-dimensional bipartite partner;
   the entanglement-cost formula for arbitrary two-qubit states.
+preferred-citation:
+  type: generic
+  title: "Entanglement cost of every two-qubit state"
+  authors:
+    - family-names: Lin
+      given-names: Dehao
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24399843"
+  url: "https://zenodo.org/records/24399843"
+  notes: "Preprint"

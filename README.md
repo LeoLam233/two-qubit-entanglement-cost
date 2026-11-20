@@ -93,4 +93,15 @@ Further references and the full derivation are in the manuscript.
 
 ## Citation and licensing
 
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff). The original Lean source and project scripts are licensed under the [MIT License](LICENSE); the original manuscript and project-authored documentation are licensed under [Creative Commons Attribution 4.0 International](LICENSE-CONTENT.md). Third-party dependencies and their own materials remain under their respective licenses.
+Lin, D. (2026). *Entanglement cost of every two-qubit state* [Preprint].
+Zenodo. [10.5281/zenodo.24399843](https://doi.org/10.5281/zenodo.24399843).
+
+The Zenodo record contains the manuscript PDF and the source snapshot from
+[commit `dbb1882`](https://github.com/LeoLam233/two-qubit-entanglement-cost/tree/dbb1882d6414adc0c0624d6fa2622a1f5ac833bb).
+GitHub's citation export uses [`CITATION.cff`](CITATION.cff).
+
+The original Lean source and project scripts are licensed under the
+[MIT License](LICENSE). The original manuscript and project-authored
+documentation are licensed under
+[Creative Commons Attribution 4.0 International](LICENSE-CONTENT.md).
+Third-party dependencies and their own materials remain under their respective licenses.
