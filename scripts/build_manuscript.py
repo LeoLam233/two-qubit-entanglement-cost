@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build manuscript/EC2_PROOF.pdf from the sole canonical TeX source.
+"""Build manuscript/EC2_PROOF.pdf from manuscript/EC2_PROOF.tex.
 
-Requires Python 3 and pdfLaTeX with the packages listed in the README.
+Requires Python 3 and pdfLaTeX with the packages used by EC2_PROOF.tex.
 Use --log-dir PATH to retain compiler output, .log and .aux files.
 The fixed SOURCE_DATE_EPOCH and pdfTeX build settings make repeated builds
 byte-identical with the same TeX distribution and package versions.
@@ -36,7 +36,7 @@ def main():
     if not SOURCE.is_file():
         parser.error(f"Canonical source is missing: {SOURCE}")
     if not shutil.which("pdflatex"):
-        parser.error("pdflatex is required; install TeX Live or MiKTeX (see README)")
+        parser.error("pdflatex is required; install TeX Live or MiKTeX")
     log_dir = args.log_dir.resolve() if args.log_dir else None
     if log_dir:
         log_dir.mkdir(parents=True, exist_ok=True)

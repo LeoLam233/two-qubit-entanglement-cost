@@ -1,57 +1,40 @@
-# Verification and exact scope
+# Lean statements and verification
 
-## Reproducible project
+## Toolchain and dependencies
 
 - Lean: `leanprover/lean4:v4.35.0` (`lean-toolchain`).
 - Mathlib: `56a005855ea17e0b0958f73ec801ae140b0a1679`.
 - Physlib: `1eefcc45aa0d864b8c742e72de5d975b3ee3b15e`.
 - The transitive dependency graph is pinned in `lake-manifest.json`.
 
-From the repository root, run `bash scripts/bootstrap.sh`, or `python3 scripts/verify.py --clean` if the pinned upstream dependencies are present. Reproducible final-statement inspection is in `verification/Statements.lean`.
+The [verification commands](../README.md#lean-verification) build the project and run [Statements.lean](../verification/Statements.lean). On 20 October 2026, three clean builds completed successfully with 3,896 jobs each. The statement checks also passed.
 
-The project was independently rebuilt against these revisions on 20 October 2026. Three distinct clean Lake-build replays recorded exit code zero, each ending with `Build completed successfully (3896 jobs)`, and the exact Statements verification succeeded. The public repository contains the source and verification commands so these checks can be repeated on another machine.
-
-## Final declarations and meanings
+## Theorems
 
 | Declaration | Scope |
 | --- | --- |
 | `EC2.balanced_complex_rectangular_block_entropy` | Arbitrary finite complex rectangular block matrices satisfying the manuscript's exact normalization and balancing equations, including zero-mass endpoints. |
-| `EC2.fixed_axis_concurrence` | Every two-qubit mixed state and **every** legal pair of prescribed marginal axes, including zero marginal Bloch vectors. |
-| `EC2.strong_superadditivity` | Arbitrary mixed four-party state, qubits `A,B`, independently arbitrary finite nonempty auxiliary local types `a,b`; correct `AA':BB'` bipartition. |
+| `EC2.fixed_axis_concurrence` | Every two-qubit mixed state and every admissible pair of marginal axes, including zero marginal Bloch vectors. |
+| `EC2.strong_superadditivity` | Every mixed state on `AA':BB'` with qubits `A,B` and arbitrary nonempty finite-dimensional auxiliary systems `A',B'`. |
 | `EC2.arbitrary_partner_additivity` | Every two-qubit state with every finite-dimensional bipartite partner. |
 | `EC2.formation_tensor_power` | Every positive natural tensor exponent. |
-| `EC2.entanglement_cost_formula` | Actual Bell-pair dilution rate through finite-round adaptive LOCC and vanishing trace-distance error. |
+| `EC2.entanglement_cost_formula` | Bell-pair dilution rate under finite-round adaptive LOCC and vanishing trace-distance error. |
 
 `EC2.entanglement_cost_finite` and `EC2.entanglement_cost_real_formula` supply finiteness and the real-valued cost formula.
 
-The substantive published-result interfaces are:
+## Inputs from the literature
+
+The first three inputs appear in the strong superadditivity theorem. The fourth enters the proof of the operational cost formula.
 
 - `EC2.Entropy.RectangularHanner` / `EC2.Literature.ComplexRectangularHanner`: complex rectangular Schatten–Hanner inequality for real exponent at least two.
-- `EC2.Literature.WoottersFormation`: formation-entanglement roof and concurrence relation for arbitrary two-qubit states.
+- `EC2.Literature.WoottersFormation`: relation between entanglement of formation and concurrence for arbitrary two-qubit states.
 - `EC2.ConcurrenceReduction.WoottersSpectralFormula`: spectral formula for two-qubit concurrence.
-- `EC2.Operational.HHTRegularization`: asymptotic operational formation cost as regularized formation entanglement.
+- `EC2.Operational.HHTRegularization`: asymptotic operational formation cost as regularized entanglement of formation.
 
-These appear as ordinary explicit proof arguments in the final theorem types. The EC2-specific lemmas and their composition are proved by Lean proof terms. `verification/Statements.lean` prints those types and their transitive axiom dependencies.
+## Proofs in Lean
 
-## Proof representations
-
-The code sometimes uses an equivalent proof route rather than the manuscript's exact intermediary:
-
-- The low-rank argument uses the product-kernel/Gram route to the needed concurrence bound.
+- The low-rank argument derives the concurrence bound using a product vector in the kernel and a Gram matrix.
 - The zero-coherence face uses an explicit product-state decomposition.
-- The all-rank extension uses an extreme-point/continuity argument.
+- The extension to all ranks uses extreme points and continuity.
 
-The unbalanced explanatory variant in manuscript Eq. (12) is not exported as a standalone exact theorem declaration; it is not used in the six final claims. These representation choices do not modify their stated mathematical scopes.
-
-## Manuscript reproducibility
-
-The [compiled PDF](../manuscript/EC2_PROOF.pdf) is built directly from
-[`manuscript/EC2_PROOF.tex`](../manuscript/EC2_PROOF.tex). The declaration
-table in the README maps the manuscript's main statements to Lean.
-
-Regenerate the PDF using `python3 scripts/build_manuscript.py` with Python 3
-and pdfLaTeX installed; the required standard packages and reproducibility
-settings are listed in the [README](../README.md#reproduce). Use
-`--log-dir PATH` to retain compiler diagnostics. The PDF build checks
-typesetting and cross-references. Use the Lean commands above for formal
-verification.
+The unbalanced variant in Eq. (12) has no separate Lean declaration. None of the six proofs above uses it.
