@@ -1,0 +1,13 @@
+Original pinned source ZIPs checked: 10
+Physlib source files matched to compiler input log: 52
++ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
++ lean -j2 Batteries/Tactic/OpenPrivate.lean
++ lean -j2 Cache/Lean.lean
++ lean -j2 Cache/IO.lean
++ lean -j2 Cache/Hashing.lean
++ lean --run scripts/CacheHashes.lean
+Requested imports: 143
+Reconstructed archive keys from pinned source: 3777 / 3777 matched
+Sorted name/key pairs SHA256: 5c3b650a899552de0a49e202fedb0b9ebc851f1583e8123f1cc8fc0e4b783316
+Source/cache provenance check OK.

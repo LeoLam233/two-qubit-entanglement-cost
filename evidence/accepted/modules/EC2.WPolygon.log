@@ -1,0 +1,16 @@
++ lean -j2 -o ../olean/EC2/WPolygon.olean EC2/WPolygon.lean
+EC2/WPolygon.lean:58:6: warning: This simp argument is unused:
+  Matrix.cons_val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_four, Matrix.cons_val_zero, Matrix.cons_val_one, Fin.succ_zero_eq_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPolygon.lean:58:28: warning: This simp argument is unused:
+  Fin.succ_zero_eq_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_four, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

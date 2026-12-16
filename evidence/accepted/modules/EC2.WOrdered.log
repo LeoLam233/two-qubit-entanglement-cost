@@ -1,0 +1,9 @@
++ lean -j2 -o ../olean/EC2/WOrdered.olean EC2/WOrdered.lean
+EC2/WOrdered.lean:46:8: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

@@ -1,0 +1,9 @@
++ lean -j2 -o ../olean/EC2/RootStat.olean EC2/RootStat.lean
+EC2/RootStat.lean:31:28: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.map_map, Finset.sum_map_val]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

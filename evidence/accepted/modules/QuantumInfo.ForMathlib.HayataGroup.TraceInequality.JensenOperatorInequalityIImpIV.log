@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/HayataGroup/TraceInequality/JensenOperatorInequalityIImpIV.olean QuantumInfo/ForMathlib/HayataGroup/TraceInequality/JensenOperatorInequalityIImpIV.lean
+Exit code: 0

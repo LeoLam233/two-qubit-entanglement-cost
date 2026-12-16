@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/Channels/CPTP.olean QuantumInfo/Channels/CPTP.lean
+Exit code: 0

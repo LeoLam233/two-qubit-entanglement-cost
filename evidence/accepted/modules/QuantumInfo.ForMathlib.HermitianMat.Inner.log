@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/HermitianMat/Inner.olean QuantumInfo/ForMathlib/HermitianMat/Inner.lean
+Exit code: 0

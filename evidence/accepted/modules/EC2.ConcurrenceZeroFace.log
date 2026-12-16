@@ -1,0 +1,16 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceZeroFace.olean EC2/ConcurrenceZeroFace.lean
+EC2/ConcurrenceZeroFace.lean:52:39: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hadamard4, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.diagonal_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceZeroFace.lean:96:37: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [realSpinJ, Matrix.mul_apply, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

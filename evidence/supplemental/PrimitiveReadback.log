@@ -1,0 +1,255 @@
+Command: lean -j2 scripts/PrimitiveReadback.lean
+Started UTC: 2026-12-16T04:32:38.415812+00:00
+def Matrix.PosSemidef.{u_2, u_3} : {n : Type u_2} →
+  {R : Type u_3} →
+    [inst : Ring.{u_3} R] → [PartialOrder.{u_3} R] → [StarRing.{u_3} R] → Matrix.{u_2, u_2, u_3} n n R → Prop :=
+fun {n} {R} [Ring.{u_3} R] [PartialOrder.{u_3} R] [StarRing.{u_3} R] M =>
+  Matrix.IsHermitian.{u_3, u_2} M ∧
+    ∀ (x : Finsupp.{u_2, u_3} n R),
+      LE.le.{u_3} 0
+        (Finsupp.sum.{u_2, u_3, u_3} x fun i xi =>
+          Finsupp.sum.{u_2, u_3, u_3} x fun j xj =>
+            HMul.hMul.{u_3, u_3, u_3} (HMul.hMul.{u_3, u_3, u_3} (Star.star.{u_3} xi) (M i j)) xj)
+def Matrix.IsHermitian.{u_1, u_4} : {α : Type u_1} →
+  {n : Type u_4} → [Star.{u_1} α] → Matrix.{u_4, u_4, u_1} n n α → Prop :=
+fun {α} {n} [Star.{u_1} α] A => Eq.{max (u_1 + 1) (u_4 + 1)} (Matrix.conjTranspose.{u_1, u_4, u_4} A) A
+def Matrix.traceLeft.{u_3, u_4, u_5, u_6} : {R : Type u_3} →
+  {d : Type u_4} →
+    [AddCommMonoid.{u_3} R] →
+      [Fintype.{u_4} d] →
+        {d₁ : Type u_5} →
+          {d₂ : Type u_6} →
+            Matrix.{max u_5 u_4, max u_6 u_4, u_3} (Prod.{u_4, u_5} d d₁) (Prod.{u_4, u_6} d d₂) R →
+              Matrix.{u_5, u_6, u_3} d₁ d₂ R :=
+fun {R} {d} [AddCommMonoid.{u_3} R] [Fintype.{u_4} d] {d₁} {d₂} m =>
+  Matrix.of.{u_3, u_5, u_6} fun i₁ j₁ => ∑ i₂, m (Prod.mk.{u_4, u_5} i₂ i₁) (Prod.mk.{u_4, u_6} i₂ j₁)
+def Matrix.traceRight.{u_3, u_4, u_5, u_6} : {R : Type u_3} →
+  {d : Type u_4} →
+    [AddCommMonoid.{u_3} R] →
+      [Fintype.{u_4} d] →
+        {d₁ : Type u_5} →
+          {d₂ : Type u_6} →
+            Matrix.{max u_4 u_5, max u_4 u_6, u_3} (Prod.{u_5, u_4} d₁ d) (Prod.{u_6, u_4} d₂ d) R →
+              Matrix.{u_5, u_6, u_3} d₁ d₂ R :=
+fun {R} {d} [AddCommMonoid.{u_3} R] [Fintype.{u_4} d] {d₁} {d₂} m =>
+  Matrix.of.{u_3, u_5, u_6} fun i₂ j₂ => ∑ i₁, m (Prod.mk.{u_5, u_4} i₂ i₁) (Prod.mk.{u_6, u_4} j₂ i₁)
+def HermitianMat.traceLeft.{u_2, u_3, u_4} : {n : Type u_2} →
+  {m : Type u_3} →
+    {α : Type u_4} →
+      [Fintype.{u_3} m] →
+        [inst : AddCommGroup.{u_4} α] →
+          [inst_1 : StarAddMonoid.{u_4} α] →
+            HermitianMat.{max u_2 u_3, u_4} (Prod.{u_3, u_2} m n) α → HermitianMat.{u_2, u_4} n α :=
+fun {n} {m} {α} [Fintype.{u_3} m] [AddCommGroup.{u_4} α] [StarAddMonoid.{u_4} α] A =>
+  Subtype.mk.{max (u_2 + 1) (u_4 + 1)} (Matrix.traceLeft.{u_4, u_3, u_2, u_2} ↑A) ⋯
+def HermitianMat.traceRight.{u_2, u_3, u_4} : {n : Type u_2} →
+  {m : Type u_3} →
+    {α : Type u_4} →
+      [Fintype.{u_2} n] →
+        [inst : AddCommGroup.{u_4} α] →
+          [inst_1 : StarAddMonoid.{u_4} α] →
+            HermitianMat.{max u_2 u_3, u_4} (Prod.{u_3, u_2} m n) α → HermitianMat.{u_3, u_4} m α :=
+fun {n} {m} {α} [Fintype.{u_2} n] [AddCommGroup.{u_4} α] [StarAddMonoid.{u_4} α] A =>
+  Subtype.mk.{max (u_3 + 1) (u_4 + 1)} (Matrix.traceRight.{u_4, u_2, u_3, u_3} ↑A) ⋯
+def MState.spectrum.{u_1} : {d : Type u_1} →
+  [inst : Fintype.{u_1} d] → [inst_1 : DecidableEq.{u_1 + 1} d] → MState.{u_1} d → ProbDistribution.{u_1} d :=
+fun {d} [Fintype.{u_1} d] [DecidableEq.{u_1 + 1} d] ρ =>
+  ProbDistribution.mk'.{u_1} (fun x => Matrix.IsHermitian.eigenvalues.{0, u_1} ⋯ x) ⋯ ⋯
+def Hₛ.{u_1} : {α : Type u_1} → [inst : Fintype.{u_1} α] → ProbDistribution.{u_1} α → ℝ :=
+fun {α} [Fintype.{u_1} α] d => ∑ x, H₁ (ProbDistribution.prob.{u_1} d x)
+def H₁ : Prob → ℝ :=
+fun x => (↑x).negMulLog
+def Real.negMulLog : ℝ → ℝ :=
+fun x => HMul.hMul.{0, 0, 0} (Neg.neg.{0} x) (Real.log x)
+def Real.binEntropy : ℝ → ℝ :=
+fun p =>
+  HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} p (Real.log (Inv.inv.{0} p)))
+    (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 p) (Real.log (Inv.inv.{0} (HSub.hSub.{0, 0, 0} 1 p))))
+def Ket.MES.{u_2} : (d : Type u_2) →
+  [inst : Fintype.{u_2} d] → [Nonempty.{u_2 + 1} d] → Ket.{u_2} (Prod.{u_2, u_2} d d) :=
+fun d [Fintype.{u_2} d] [Nonempty.{u_2 + 1} d] =>
+  Ket.mk.{u_2}
+    (fun x =>
+      match x with
+      | Prod.mk.{u_2, u_2} i j => ite.{1} (Eq.{u_2 + 1} i j) (HDiv.hDiv.{0, 0, 0} 1 ↑√↑(Fintype.card.{u_2} d)) 0)
+    ⋯
+def Ket.PhaseEquiv.{u_1} : {d : Type u_1} → [inst : Fintype.{u_1} d] → Setoid.{u_1 + 1} (Ket.{u_1} d) :=
+fun {d} [Fintype.{u_1} d] =>
+  Setoid.mk.{u_1 + 1}
+    (fun a b =>
+      ∃ z, Eq.{1} (Norm.norm.{0} z) 1 ∧ Eq.{u_1 + 1} (Ket.vec.{u_1} a) (HSMul.hSMul.{0, u_1, u_1} z (Ket.vec.{u_1} b)))
+    ⋯
+def KetUpToPhase.{u_1} : (d : Type u_1) → [Fintype.{u_1} d] → Type u_1 :=
+fun d [Fintype.{u_1} d] => Quotient.{u_1 + 1} Ket.PhaseEquiv.{u_1}
+def KetUpToPhase.mk.{u_1} : {d : Type u_1} → [inst : Fintype.{u_1} d] → Ket.{u_1} d → KetUpToPhase.{u_1} d :=
+fun {d} [Fintype.{u_1} d] ψ => ⟦ψ⟧
+def KetUpToPhase.lift.{u_1, u_2} : {d : Type u_1} →
+  [inst : Fintype.{u_1} d] →
+    {α : Sort u_2} →
+      (f : Ket.{u_1} d → α) →
+        (∀ (ψ φ : Ket.{u_1} d), Ket.PhaseEquiv.{u_1} ψ φ → Eq.{u_2} (f ψ) (f φ)) → KetUpToPhase.{u_1} d → α :=
+fun {d} [Fintype.{u_1} d] {α} f hf => Quotient.lift.{u_1 + 1, u_2} f hf
+@[reducible] def Prob : Type :=
+Subtype.{1} fun p => LE.le.{0} 0 p ∧ LE.le.{0} p 1
+def ProbDistribution.expect_val.{u_1, u_3, u_4} : {α : Type u_1} →
+  [inst : Fintype.{u_1} α] →
+    {T : Type u_3} →
+      {U : Type u_4} →
+        [inst_1 : AddCommGroup.{u_4} U] →
+          [inst_2 : Module.{0, u_4} ℝ U] →
+            [inst_3 : Mixable.{u_4, u_3} U T] → ProbDistribution.RandVar.{u_1, u_3} α T → T :=
+fun {α} [Fintype.{u_1} α] {T} {U} [AddCommGroup.{u_4} U] [Module.{0, u_4} ℝ U] [Mixable.{u_4, u_3} U T] X =>
+  let u :=
+    ∑ i,
+      HSMul.hSMul.{0, u_4, u_4} (↑((ProbDistribution.RandVar.distr.{u_1, u_3} X) i))
+        (Mixable.to_U.{u_4, u_3} (ProbDistribution.RandVar.var.{u_1, u_3} X i));
+  have ht := ⋯;
+  ↑(Mixable.mkT.{u_4, u_3} ht)
+def Ensemble.toMEnsemble.{u_1, u_3} : {α : Type u_1} →
+  {d : Type u_3} →
+    [inst : Fintype.{u_1} α] →
+      [inst_1 : Fintype.{u_3} d] →
+        [inst_2 : DecidableEq.{u_3 + 1} d] → PEnsemble.{u_3, u_1} d α → MEnsemble.{u_3, u_1} d α :=
+fun {α} {d} [Fintype.{u_1} α] [Fintype.{u_3} d] [DecidableEq.{u_3 + 1} d] =>
+  Functor.map.{u_3, max u_1 u_3} MState.pure.{u_3}
+def Ensemble.pure_average.{u_1, u_3, u_4} : {α : Type u_1} →
+  {d : Type u_3} →
+    [inst : Fintype.{u_1} α] →
+      [inst_1 : Fintype.{u_3} d] →
+        {T : Type u_3} →
+          {U : Type u_4} →
+            [inst_2 : AddCommGroup.{u_4} U] →
+              [inst_3 : Module.{0, u_4} ℝ U] →
+                [inst_4 : Mixable.{u_4, u_3} U T] → (Ket.{u_3} d → T) → PEnsemble.{u_3, u_1} d α → T :=
+fun {α} {d} [Fintype.{u_1} α] [Fintype.{u_3} d] {T} {U} [AddCommGroup.{u_4} U] [Module.{0, u_4} ℝ U]
+    [Mixable.{u_4, u_3} U T] f e =>
+  ProbDistribution.expect_val.{u_1, u_3, u_4} (Functor.map.{u_3, max u_3 u_1} f e)
+def Ensemble.pure_average_NNReal.{u_1} : {α : Type u_1} →
+  [inst : Fintype.{u_1} α] →
+    {d : Type} → [inst_1 : Fintype.{0} d] → (Ket.{0} d → NNReal) → PEnsemble.{0, u_1} d α → NNReal :=
+fun {α} [Fintype.{u_1} α] {d} [Fintype.{0} d] f e =>
+  Subtype.mk.{1} (Ensemble.pure_average.{u_1, 0, 0} (Function.comp.{1, 1, 1} NNReal.toReal f) e) ⋯
+def convex_roof_ENNReal : {d : Type} →
+  [inst : Fintype.{0} d] → [inst_1 : DecidableEq.{1} d] → (KetUpToPhase.{0} d → NNReal) → MState.{0} d → ENNReal :=
+fun {d} [Fintype.{0} d] [DecidableEq.{1} d] g ρ =>
+  ⨅ n,
+    ⨅ e,
+      ⨅ (_ : Eq.{1} (Ensemble.mix.{0, 0} ↑e) ρ),
+        ↑(Ensemble.pure_average_NNReal.{0} (Function.comp.{1, 1, 1} g KetUpToPhase.mk.{0}) e)
+@convex_roof_ne_top : ∀ {d : Type} [inst : Fintype.{0} d] [Nonempty.{1} d] [inst_2 : DecidableEq.{1} d]
+  (g : KetUpToPhase.{0} d → NNReal) (ρ : MState.{0} d), Ne.{1} (convex_roof_ENNReal g ρ) Top.top.{0}
+'convex_roof_ne_top' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def EC2.ketOfMatrix.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} →
+    [inst : Fintype.{u_1} r] →
+      [inst_1 : Fintype.{u_2} s] →
+        (M : Matrix.{u_1, u_2, 0} r s ℂ) →
+          Eq.{1} (EC2.matrixWeight.{u_1, u_2} M) 1 → Ket.{max u_2 u_1} (Prod.{u_1, u_2} r s) :=
+fun {r} {s} [Fintype.{u_1} r] [Fintype.{u_2} s] M h => Ket.mk.{max u_1 u_2} (fun ab => M ab.1 ab.2) ⋯
+def EC2.coefficientMatrix : {a b : Type} →
+  [inst : Fintype.{0} a] → [inst_1 : Fintype.{0} b] → Ket.{0} (Prod.{0, 0} a b) → Matrix.{0, 0, 0} a b ℂ :=
+fun {a b} [Fintype.{0} a] [Fintype.{0} b] ψ i j => ψ (Prod.mk.{0, 0} i j)
+def EC2.Pauli.observable : EC2.ConcurrenceGeometry.Vec3 → Matrix.{0, 0, 0} EC2.Q EC2.Q ℂ :=
+fun u =>
+  Matrix.of.{0, 0, 0}
+    (Matrix.vecCons.{0}
+      (Matrix.vecCons.{0} (↑(u 2))
+        (Matrix.vecCons.{0} (HSub.hSub.{0, 0, 0} (↑(u 0)) (HMul.hMul.{0, 0, 0} Complex.I ↑(u 1))) Matrix.vecEmpty.{0}))
+      (Matrix.vecCons.{0}
+        (Matrix.vecCons.{0} (HAdd.hAdd.{0, 0, 0} (↑(u 0)) (HMul.hMul.{0, 0, 0} Complex.I ↑(u 1)))
+          (Matrix.vecCons.{0} (Neg.neg.{0} ↑(u 2)) Matrix.vecEmpty.{0}))
+        Matrix.vecEmpty.{0}))
+@[reducible] def EC2.ConcurrenceGeometry.Vec3 : Type :=
+Fin 3 → ℝ
+def EC2.ConcurrenceGeometry.dot3 : EC2.ConcurrenceGeometry.Vec3 → EC2.ConcurrenceGeometry.Vec3 → ℝ :=
+fun u v =>
+  HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (u 0) (v 0)) (HMul.hMul.{0, 0, 0} (u 1) (v 1)))
+    (HMul.hMul.{0, 0, 0} (u 2) (v 2))
+def EC2.ConcurrenceGeometry.sqLength : EC2.ConcurrenceGeometry.Vec3 → ℝ :=
+fun u => EC2.ConcurrenceGeometry.dot3 u u
+def EC2.ConcurrenceReduction.signCoordinates : LinearMap.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (HermitianMat.{0, 0} (Fin 4) ℂ)
+  (Fin 2 → ℝ) :=
+LinearMap.mk.{0, 0, 0, 0}
+  (AddHom.mk.{0, 0} (fun H => Matrix.vecCons.{0} (H 0 3).re (Matrix.vecCons.{0} (H 1 2).re Matrix.vecEmpty.{0}))
+    EC2.ConcurrenceReduction.signCoordinates._proof_1)
+  EC2.ConcurrenceReduction.signCoordinates._proof_2
+def EC2.ConcurrenceReduction.sliceEqualities : LinearMap.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (HermitianMat.{0, 0} (Fin 4) ℂ)
+  (Fin 7 → ℝ) :=
+LinearMap.mk.{0, 0, 0, 0}
+  (AddHom.mk.{0, 0}
+    (fun H =>
+      Matrix.vecCons.{0} (HermitianMat.trace.{0, 0, 0} H)
+        (Matrix.vecCons.{0} (HAdd.hAdd.{0, 0, 0} (H 0 2) (H 1 3)).re
+          (Matrix.vecCons.{0} (HAdd.hAdd.{0, 0, 0} (H 0 2) (H 1 3)).im
+            (Matrix.vecCons.{0} (HAdd.hAdd.{0, 0, 0} (H 0 1) (H 2 3)).re
+              (Matrix.vecCons.{0} (HAdd.hAdd.{0, 0, 0} (H 0 1) (H 2 3)).im
+                (Matrix.vecCons.{0} (H 0 3).im (Matrix.vecCons.{0} (H 1 2).im Matrix.vecEmpty.{0})))))))
+    EC2.ConcurrenceReduction.sliceEqualities._proof_2)
+  EC2.ConcurrenceReduction.sliceEqualities._proof_3
+def EC2.ConcurrenceReduction.fixedSlice : Set.{0} (HermitianMat.{0, 0} (Fin 4) ℂ) :=
+Set.ofPred.{0} fun ρ =>
+  LE.le.{0} 0 ρ ∧
+    Eq.{1} (EC2.ConcurrenceReduction.sliceEqualities ρ)
+        (Matrix.vecCons.{0} 1
+          (Matrix.vecCons.{0} 0
+            (Matrix.vecCons.{0} 0
+              (Matrix.vecCons.{0} 0
+                (Matrix.vecCons.{0} 0 (Matrix.vecCons.{0} 0 (Matrix.vecCons.{0} 0 Matrix.vecEmpty.{0}))))))) ∧
+      LE.le.{0} 0 (EC2.ConcurrenceReduction.signCoordinates ρ 0) ∧
+        LE.le.{0} 0 (EC2.ConcurrenceReduction.signCoordinates ρ 1)
+def EC2.ConcurrenceReduction.sliceWitness : LinearMap.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (HermitianMat.{0, 0} (Fin 4) ℂ)
+  ℝ :=
+LinearMap.mk.{0, 0, 0, 0}
+  (AddHom.mk.{0, 0}
+    (fun ρ =>
+      HMul.hMul.{0, 0, 0} 2
+        (HAdd.hAdd.{0, 0, 0} (EC2.ConcurrenceReduction.signCoordinates ρ 0)
+          (EC2.ConcurrenceReduction.signCoordinates ρ 1)))
+    EC2.ConcurrenceReduction.sliceWitness._proof_3)
+  EC2.ConcurrenceReduction.sliceWitness._proof_4
+@[reducible] def EC2.Operational.Output : ℕ → Type :=
+fun n =>
+  MState.{0}
+    (Prod.{0, 0} (Fin (HPow.hPow.{0, 0, 0} 2 (HAdd.hAdd.{0, 0, 0} n 1)))
+      (Fin (HPow.hPow.{0, 0, 0} 2 (HAdd.hAdd.{0, 0, 0} n 1))))
+def EC2.Operational.outer : {a b : Type} →
+  Matrix.{0, 0, 0} a b ℂ → Matrix.{0, 0, 0} (Prod.{0, 0} a b) (Prod.{0, 0} a b) ℂ :=
+fun {a b} Z x y => HMul.hMul.{0, 0, 0} (Z x.1 x.2) ((starRingEnd.{0} ℂ) (Z y.1 y.2))
+def EC2.Operational.mesCoeff : (d : ℕ) → Matrix.{0, 0, 0} (Fin d) (Fin d) ℂ :=
+fun d => HSMul.hSMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} 1 ↑√↑d) 1
+def EC2.Operational.survive : {a : Type} → [inst : Fintype.{0} a] → ℕ → ProbDistribution.{0} a → Finset.{0} a :=
+fun {a} [Fintype.{0} a] D p => {i | LE.le.{0} 1 (HMul.hMul.{0, 0, 0} ↑D ↑(p i))}
+def EC2.Operational.discarded : {a : Type} → [inst : Fintype.{0} a] → ℕ → ProbDistribution.{0} a → ℝ :=
+fun {a} [Fintype.{0} a] D p => ∑ i, ite.{1} (LT.lt.{0} (HMul.hMul.{0, 0, 0} ↑D ↑(p i)) 1) (↑(p i)) 0
+def EC2.Operational.averageNats : {a b ι : Type} →
+  [inst : Fintype.{0} a] →
+    [inst_1 : Fintype.{0} b] →
+      [inst_2 : Fintype.{0} ι] → [DecidableEq.{1} a] → [DecidableEq.{1} b] → PEnsemble.{0, 0} (Prod.{0, 0} a b) ι → ℝ :=
+fun {a b ι} [Fintype.{0} a] [Fintype.{0} b] [Fintype.{0} ι] [DecidableEq.{1} a] [DecidableEq.{1} b] e =>
+  ∑ i,
+    HMul.hMul.{0, 0, 0} (↑((ProbDistribution.RandVar.distr.{0, 0} e) i))
+      (Sᵥₙ.{0} (MState.traceRight.{0, 0} (MState.pure.{0} (PEnsemble.states.{0, 0} e i))))
+def EC2.Operational.dispersion : {a b ι : Type} →
+  [inst : Fintype.{0} a] →
+    [inst_1 : Fintype.{0} b] →
+      [inst_2 : Fintype.{0} ι] →
+        [DecidableEq.{1} a] → [DecidableEq.{1} b] → PEnsemble.{0, 0} (Prod.{0, 0} a b) ι → ℝ → ℝ :=
+fun {a b ι} [Fintype.{0} a] [Fintype.{0} b] [Fintype.{0} ι] [DecidableEq.{1} a] [DecidableEq.{1} b] e c =>
+  ∑ i,
+    HMul.hMul.{0, 0, 0} (↑((ProbDistribution.RandVar.distr.{0, 0} e) i))
+      (EC2.Operational.devSq
+        (MState.spectrum.{0} (MState.traceRight.{0, 0} (MState.pure.{0} (PEnsemble.states.{0, 0} e i)))) c)
+def EC2.Operational.errorMass : {a b ι : Type} →
+  [inst : Fintype.{0} a] →
+    [inst_1 : Fintype.{0} b] →
+      [inst_2 : Fintype.{0} ι] →
+        [DecidableEq.{1} a] → [DecidableEq.{1} b] → PEnsemble.{0, 0} (Prod.{0, 0} a b) ι → ℕ → ℝ :=
+fun {a b ι} [Fintype.{0} a] [Fintype.{0} b] [Fintype.{0} ι] [DecidableEq.{1} a] [DecidableEq.{1} b] e D =>
+  ∑ i,
+    HMul.hMul.{0, 0, 0} (↑((ProbDistribution.RandVar.distr.{0, 0} e) i))
+      (EC2.Operational.discarded D
+        (MState.spectrum.{0} (MState.traceRight.{0, 0} (MState.pure.{0} (PEnsemble.states.{0, 0} e i)))))
+
+Exit code: 0
+Duration seconds: 3.15
+Ended UTC: 2026-12-16T04:32:41.566542+00:00

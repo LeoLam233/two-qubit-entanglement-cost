@@ -1,0 +1,16 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceCompact.olean EC2/ConcurrenceCompact.lean
+EC2/ConcurrenceCompact.lean:30:27: warning: This simp argument is unused:
+  Metric.mem_sphere
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transverseUnits, dist_zero_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceCompact.lean:30:46: warning: This simp argument is unused:
+  dist_zero_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transverseUnits, Metric.mem_sphere]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

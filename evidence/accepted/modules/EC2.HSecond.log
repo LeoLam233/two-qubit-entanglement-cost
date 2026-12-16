@@ -1,0 +1,9 @@
++ lean -j2 -o ../olean/EC2/HSecond.olean EC2/HSecond.lean
+EC2/HSecond.lean:28:12: warning: This simp argument is unused:
+  norm_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, hz, Complex.norm_real, Real.norm_eq_abs, abs_of_pos hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

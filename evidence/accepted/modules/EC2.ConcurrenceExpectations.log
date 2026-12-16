@@ -1,0 +1,29 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceExpectations.olean EC2/ConcurrenceExpectations.lean
+EC2/ConcurrenceExpectations.lean:19:31: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dot3, marginalBlochA, blochA, twoQubitMatrix, twoQubitIndex, Pauli.observable, pauliA, Matrix.trace,
+    Matrix.diag, Matrix.mul_apply, Matrix.kroneckerMap_apply, Fintype.sum_prod_type, Fin.sum_univ_succ, Complex.mul_re,
+    Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceExpectations.lean:29:31: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dot3, marginalBlochB, blochB, twoQubitMatrix, twoQubitIndex, Pauli.observable, pauliB, Matrix.trace,
+    Matrix.diag, Matrix.mul_apply, Matrix.kroneckerMap_apply, Fintype.sum_prod_type, Fin.sum_univ_succ, Complex.mul_re,
+    Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceExpectations.lean:39:58: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dot3, correlationMatrix, correlation, twoQubitMatrix, twoQubitIndex, Pauli.observable, pauliA, pauliB,
+    Matrix.trace, Matrix.diag, Matrix.mul_apply, Matrix.mulVec, dotProduct, Matrix.kroneckerMap_apply,
+    Fintype.sum_prod_type, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

@@ -1,0 +1,9 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceKernel.olean EC2/ConcurrenceKernel.lean
+EC2/ConcurrenceKernel.lean:53:10: warning: This simp argument is unused:
+  Module.finrank_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Q]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

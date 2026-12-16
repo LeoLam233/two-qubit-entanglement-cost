@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/HayataGroup/TraceInequality/LiebAndoTrace.olean QuantumInfo/ForMathlib/HayataGroup/TraceInequality/LiebAndoTrace.lean
+Exit code: 0

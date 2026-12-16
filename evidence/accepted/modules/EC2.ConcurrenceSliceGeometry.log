@@ -1,0 +1,18 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceSliceGeometry.olean EC2/ConcurrenceSliceGeometry.lean
+EC2/ConcurrenceSliceGeometry.lean:23:78: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochA, pauliA, Matrix.trace, Matrix.diag, Matrix.mul_apply, Fin.sum_univ_succ,
+    hermitian_entry_conj H 0 2, hermitian_entry_conj H 1 3, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceSliceGeometry.lean:32:78: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochB, pauliB, Matrix.trace, Matrix.diag, Matrix.mul_apply, Fin.sum_univ_succ,
+    hermitian_entry_conj H 0 1, hermitian_entry_conj H 2 3, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

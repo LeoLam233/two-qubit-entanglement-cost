@@ -1,0 +1,22 @@
++ lean -j2 -o ../olean/EC2/ConsequencesQuantum.olean EC2/ConsequencesQuantum.lean
+EC2/ConsequencesQuantum.lean:32:15: warning: This simp argument is unused:
+  Nat.cast_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.cast_zero, Nat.cast_one, zero_add, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConsequencesQuantum.lean:32:29: warning: This simp argument is unused:
+  Nat.cast_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.cast_add, Nat.cast_one, zero_add, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConsequencesQuantum.lean:32:77: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EC2/ConsequencesQuantum.lean:32:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Exit code: 0

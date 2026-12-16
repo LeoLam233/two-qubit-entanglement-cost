@@ -1,0 +1,8 @@
++ lean -j2 -o ../olean/EC2/HProjection.olean EC2/HProjection.lean
+EC2/HProjection.lean:33:0: warning: automatically included section variable(s) unused in theorem `EC2.Hanner.det_shift_ne`:
+  [Nonempty n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Exit code: 0

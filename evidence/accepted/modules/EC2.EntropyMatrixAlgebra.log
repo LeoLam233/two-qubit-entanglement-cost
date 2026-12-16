@@ -1,0 +1,23 @@
++ lean -j2 -o ../olean/EC2/EntropyMatrixAlgebra.olean EC2/EntropyMatrixAlgebra.lean
+EC2/EntropyMatrixAlgebra.lean:36:0: warning: automatically included section variable(s) unused in theorem `EC2.Entropy.gramSpectrum_sum_fromBlocks_zero`:
+  [DecidableEq s]
+  [DecidableEq u]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq s] [DecidableEq u] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/EntropyMatrixAlgebra.lean:60:0: warning: automatically included section variable(s) unused in theorem `EC2.Entropy.gramSpectrum_sum_fromBlocks_offDiagonal`:
+  [DecidableEq s]
+  [DecidableEq u]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq s] [DecidableEq u] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/EntropyMatrixAlgebra.lean:85:0: warning: automatically included section variable(s) unused in theorem `EC2.Entropy.gramSpectrum_fromBlocks_neg`:
+  [DecidableEq s]
+  [DecidableEq u]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq s] [DecidableEq u] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Exit code: 0

@@ -1,0 +1,41 @@
+upstream ZIP CRC OK, archive SHA-256: dade14dba88d09486d9e7cbd3b259cf47f0f30efeb64f3ae0be69c980dd4319c
+archive commit comment: 2f426c6306c1b13554163ea113235befc4ac06db
+reconstructed Git tree: cd67528c76f2c4ecc2c503a908081ca8b0de3a0c files: 93
+a5b53f3ef8d94af464b957c7092510e478e1a6ff6e88011647ba0c986a3ff2b8 manuscript/EC2_PROOF.pdf
+ed841492e545143ebe6f4d58d4a7240fd94e431905811ad25613624701050fc5 manuscript/EC2_PROOF.tex
+byte-identical original code, manuscript, pins, metadata and audits: 83
++ lean --version
++ lake --version
+Verified 3777 official cached modules (4 payload hashes per module)
+Built 10 / 181
+Built 20 / 181
+Built 30 / 181
+Built 40 / 181
+Built 50 / 181
+Built 60 / 181
+Built 70 / 181
+Built 80 / 181
+Built 90 / 181
+Built 100 / 181
+Built 110 / 181
+Built 120 / 181
+Built 130 / 181
+Built 140 / 181
+Built 150 / 181
+Built 160 / 181
+Built 170 / 181
+Built 180 / 181
++ lean -j2 verification/Inventory.lean
++ lean -j2 verification/AllPublicAxioms.lean
++ lean -j2 verification/AllPublicTypes.lean
++ lean -j2 verification/Statements.lean
++ lean -j2 verification/Definitions.lean
++ lean -j2 verification/Explicit.lean
++ lean -j2 verification/Legacy.lean
++ lean -j2 verification/KernelAudit.lean
++ lean -j2 evidence/ConcurrenceRankTwoAudit.lean
++ lean -j2 evidence/ConvexRoofAudit.lean
++ lean -j2 evidence/PhaseAxesAudit.lean
++ lean -j2 evidence/ZeroFaceAudit.lean
++ leanchecker --fresh -v EC2
+Accepted mechanically. See logs/result.json

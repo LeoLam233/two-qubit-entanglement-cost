@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/Channels/MatrixMap.olean QuantumInfo/Channels/MatrixMap.lean
+Exit code: 0

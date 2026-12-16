@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/WPure.olean EC2/WPure.lean
+Exit code: 0

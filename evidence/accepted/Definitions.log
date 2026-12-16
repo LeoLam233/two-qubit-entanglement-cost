@@ -1,0 +1,348 @@
+Command: lean -j2 verification/Definitions.lean
+Started UTC: 2026-12-16T04:32:40.810127+00:00
+structure MState.{u_1} (d : Type u_1) [Fintype d] [DecidableEq d] : Type u_1
+number of parameters: 3
+fields:
+  MState.M : HermitianMat d ℂ
+  MState.nonneg : 0 ≤ ↑self
+  MState.tr : (↑self).trace = 1
+constructor:
+  MState.mk.{u_1} {d : Type u_1} [Fintype d] [DecidableEq d] (M : HermitianMat d ℂ) (nonneg : 0 ≤ M)
+    (tr : M.trace = 1) : MState d
+def MState.m.{u_1} : {d : Type u_1} → [inst : Fintype d] → [inst_1 : DecidableEq d] → MState d → Matrix d d ℂ :=
+fun {d} [Fintype d] [DecidableEq d] ρ => ↑↑ρ
+def MState.pure.{u_1} : {d : Type u_1} → [inst : Fintype d] → [inst_1 : DecidableEq d] → Ket d → MState d :=
+fun {d} [Fintype d] [DecidableEq d] ψ => { M := ⟨Matrix.vecMulVec ⇑ψ ⇑↑ψ, ⋯⟩, nonneg := ⋯, tr := ⋯ }
+def MState.traceLeft.{u_2, u_3} : {d₁ : Type u_2} →
+  {d₂ : Type u_3} →
+    [inst : Fintype d₁] →
+      [inst_1 : Fintype d₂] → [inst_2 : DecidableEq d₁] → [inst_3 : DecidableEq d₂] → MState (d₁ × d₂) → MState d₂ :=
+fun {d₁} {d₂} [Fintype d₁] [Fintype d₂] [DecidableEq d₁] [DecidableEq d₂] ρ =>
+  { M := (↑ρ).traceLeft, nonneg := ⋯, tr := ⋯ }
+def MState.traceRight.{u_2, u_3} : {d₁ : Type u_2} →
+  {d₂ : Type u_3} →
+    [inst : Fintype d₁] →
+      [inst_1 : Fintype d₂] → [inst_2 : DecidableEq d₁] → [inst_3 : DecidableEq d₂] → MState (d₁ × d₂) → MState d₁ :=
+fun {d₁} {d₂} [Fintype d₁] [Fintype d₂] [DecidableEq d₁] [DecidableEq d₂] ρ =>
+  { M := (↑ρ).traceRight, nonneg := ⋯, tr := ⋯ }
+def MState.prod.{u_2, u_3} : {d₁ : Type u_2} →
+  {d₂ : Type u_3} →
+    [inst : Fintype d₁] →
+      [inst_1 : Fintype d₂] →
+        [inst_2 : DecidableEq d₁] → [inst_3 : DecidableEq d₂] → MState d₁ → MState d₂ → MState (d₁ × d₂) :=
+fun {d₁} {d₂} [Fintype d₁] [Fintype d₂] [DecidableEq d₁] [DecidableEq d₂] ρ₁ ρ₂ =>
+  { M := (↑ρ₁).kronecker ↑ρ₂, nonneg := ⋯, tr := ⋯ }
+def MState.relabel.{u_2, u_3} : {d₁ : Type u_2} →
+  {d₂ : Type u_3} →
+    [inst : Fintype d₁] →
+      [inst_1 : Fintype d₂] → [inst_2 : DecidableEq d₁] → [inst_3 : DecidableEq d₂] → MState d₁ → d₂ ≃ d₁ → MState d₂ :=
+fun {d₁} {d₂} [Fintype d₁] [Fintype d₂] [DecidableEq d₁] [DecidableEq d₂] ρ e =>
+  { M := (↑ρ).reindex e.symm, nonneg := ⋯, tr := ⋯ }
+structure Ket.{u_1} (d : Type u_1) [Fintype d] : Type u_1
+number of parameters: 2
+fields:
+  Ket.vec : d → ℂ
+  Ket.normalized' : ∑ x, ‖self.vec x‖ ^ 2 = 1
+constructor:
+  Ket.mk.{u_1} {d : Type u_1} [Fintype d] (vec : d → ℂ) (normalized' : ∑ x, ‖vec x‖ ^ 2 = 1) : Ket d
+def ProbDistribution.{u} : (α : Type u) → [Fintype α] → Type u :=
+fun α [Fintype α] => { f // ∑ i, ↑(f i) = 1 }
+@[reducible] def PEnsemble.{u_1, u_2} : (d : Type u_1) →
+  (α : Type u_2) → [Fintype d] → [Fintype α] → Type (max u_2 u_1) :=
+fun d α [Fintype d] [Fintype α] => ProbDistribution.RandVar α (Ket d)
+def Ensemble.mix.{u_1, u_3} : {α : Type u_1} →
+  {d : Type u_3} → [inst : Fintype α] → [inst_1 : Fintype d] → [inst_2 : DecidableEq d] → MEnsemble d α → MState d :=
+fun {α} {d} [Fintype α] [Fintype d] [DecidableEq d] e => ProbDistribution.expect_val e
+def EoF : {d₁ d₂ : Type} →
+  [inst : Fintype d₁] →
+    [inst_1 : Fintype d₂] →
+      [Nonempty d₁] →
+        [Nonempty d₂] → [inst_4 : DecidableEq d₁] → [inst_5 : DecidableEq d₂] → MState (d₁ × d₂) → NNReal :=
+fun {d₁ d₂} [Fintype d₁] [Fintype d₂] [Nonempty d₁] [Nonempty d₂] [DecidableEq d₁] [DecidableEq d₂] =>
+  convex_roof (KetUpToPhase.lift (fun ψ => ⟨Sᵥₙ (MState.pure ψ).traceRight, ⋯⟩) ⋯)
+def convex_roof : {d : Type} →
+  [inst : Fintype d] → [Nonempty d] → [inst_2 : DecidableEq d] → (KetUpToPhase d → NNReal) → MState d → NNReal :=
+fun {d} [Fintype d] [Nonempty d] [DecidableEq d] g x => WithTop.untop (convex_roof_ENNReal g x) ⋯
+def Sᵥₙ.{u_1} : {d : Type u_1} → [inst : Fintype d] → [inst_1 : DecidableEq d] → MState d → ℝ :=
+fun {d} [Fintype d] [DecidableEq d] ρ => Hₛ ρ.spectrum
+def TrDistance.{u_1} : {d : Type u_1} → [inst : Fintype d] → [inst_1 : DecidableEq d] → MState d → MState d → ℝ :=
+fun {d} [Fintype d] [DecidableEq d] ρ σ => 1 / 2 * (ρ.m - σ.m).traceNorm
+def Matrix.traceNorm.{u_1, u_2, u_3} : {m : Type u_1} →
+  {n : Type u_2} → {R : Type u_3} → [Fintype m] → [Fintype n] → [RCLike R] → Matrix m n R → ℝ :=
+fun {m} {n} {R} [Fintype m] [Fintype n] [RCLike R] A => RCLike.re (CFC.sqrt (A.conjTranspose * A)).trace
+@[reducible] def EC2.Q : Type :=
+Fin 2
+def EC2.Closed.orderedRoots : MState (EC2.Q × EC2.Q) → List ℝ :=
+fun ρ =>
+  (Multiset.map (fun z => √z.re) (EC2.twoQubitMatrix ρ * EC2.physicalFlip ρ).charpoly.roots).sort fun x1 x2 => x1 ≥ x2
+def EC2.Closed.cart : Fin 3 → EC2.ConcurrenceGeometry.Vec3 :=
+fun i j => if j = i then 1 else 0
+def EC2.Closed.pauli : Fin 3 → Matrix EC2.Q EC2.Q ℂ :=
+fun i => EC2.Pauli.observable (EC2.Closed.cart i)
+def EC2.Closed.signedSpin : MState (EC2.Q × EC2.Q) → HermitianMat (Fin 4) ℂ :=
+fun ρ =>
+  (HermitianMat.conj ↑(EC2.ConcurrenceReduction.qubitHermitian ρ).sqrt)
+    ⟨EC2.ConcurrenceAlgebra.spinFlipJ, EC2.Wootters.J_adj⟩
+def EC2.entropyBits.{u_1} : {d : Type u_1} → [inst : Fintype d] → [inst_1 : DecidableEq d] → MState d → ℝ :=
+fun {d} [Fintype d] [DecidableEq d] ρ => Sᵥₙ ρ / Real.log 2
+def EC2.formationBits : {a b : Type} →
+  [inst : Fintype a] →
+    [inst_1 : Fintype b] →
+      [inst_2 : DecidableEq a] → [inst_3 : DecidableEq b] → [Nonempty a] → [Nonempty b] → MState (a × b) → ℝ :=
+fun {a b} [Fintype a] [Fintype b] [DecidableEq a] [DecidableEq b] [Nonempty a] [Nonempty b] ρ => ↑(EoF ρ) / Real.log 2
+def EC2.matrixWeight.{u_1, u_2} : {r : Type u_1} → {s : Type u_2} → [Fintype r] → [Fintype s] → Matrix r s ℂ → ℝ :=
+fun {r} {s} [Fintype r] [Fintype s] M => ∑ ab, Complex.normSq (M ab.1 ab.2)
+def EC2.matrixBlock.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} → Matrix (EC2.Q × r) (EC2.Q × s) ℂ → EC2.Q → EC2.Q → Matrix r s ℂ :=
+fun {r} {s} M i j a b => M (i, a) (j, b)
+def EC2.gramState.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} →
+    [inst : Fintype r] →
+      [inst_1 : Fintype s] →
+        [inst_2 : DecidableEq r] → [DecidableEq s] → (M : Matrix r s ℂ) → EC2.matrixWeight M = 1 → MState r :=
+fun {r} {s} [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] M h =>
+  (MState.pure (EC2.ketOfMatrix M h)).traceRight
+def EC2.weightedBlockEntropy.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} → [Fintype r] → [Fintype s] → [DecidableEq r] → [DecidableEq s] → Matrix r s ℂ → ℝ :=
+fun {r} {s} [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] M =>
+  if h : EC2.matrixWeight M = 0 then 0
+  else EC2.matrixWeight M * EC2.entropyBits (MState.pure (Ket.normalize (fun ab => M ab.1 ab.2) ⋯)).traceRight
+def EC2.diagonalMass.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} → [Fintype r] → [Fintype s] → Matrix (EC2.Q × r) (EC2.Q × s) ℂ → ℝ :=
+fun {r} {s} [Fintype r] [Fintype s] M =>
+  EC2.matrixWeight (EC2.matrixBlock M 0 0) + EC2.matrixWeight (EC2.matrixBlock M 1 1)
+def EC2.offDiagonalMass.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} → [Fintype r] → [Fintype s] → Matrix (EC2.Q × r) (EC2.Q × s) ℂ → ℝ :=
+fun {r} {s} [Fintype r] [Fintype s] M =>
+  EC2.matrixWeight (EC2.matrixBlock M 0 1) + EC2.matrixWeight (EC2.matrixBlock M 1 0)
+def EC2.fourOutcomeBits.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} → [Fintype r] → [Fintype s] → Matrix (EC2.Q × r) (EC2.Q × s) ℂ → ℝ :=
+fun {r} {s} [Fintype r] [Fintype s] M => (∑ i, ∑ j, (EC2.matrixWeight (EC2.matrixBlock M i j)).negMulLog) / Real.log 2
+def EC2.Entropy.gramSpectrum.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} → [Fintype r] → [Fintype s] → [DecidableEq r] → Matrix r s ℂ → r → ℝ :=
+fun {r} {s} [Fintype r] [Fintype s] [DecidableEq r] M => ⋯.eigenvalues
+def EC2.Entropy.moment.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℝ) → ℝ → ℝ :=
+fun {ι} [Fintype ι] p q => ∑ i, p i ^ (q / 2)
+def EC2.Entropy.rectSchattenNorm.{u_1, u_2} : {r : Type u_1} →
+  {s : Type u_2} → [Fintype r] → [Fintype s] → [DecidableEq r] → Matrix r s ℂ → ℝ → ℝ :=
+fun {r} {s} [Fintype r] [Fintype s] [DecidableEq r] M q => EC2.Entropy.spectralNorm (EC2.Entropy.gramSpectrum M) q
+def EC2.Entropy.spectralNorm.{u_1} : {ι : Type u_1} → [Fintype ι] → (ι → ℝ) → ℝ → ℝ :=
+fun {ι} [Fintype ι] p q => EC2.Entropy.moment p q ^ (1 / q)
+def EC2.Entropy.wNats : ℝ → ℝ :=
+fun c => Real.binEntropy ((1 + √(1 - c ^ 2)) / 2)
+def EC2.Entropy.wBits : ℝ → ℝ :=
+fun c => EC2.Entropy.wNats c / Real.log 2
+def EC2.phaseConcurrence : KetUpToPhase (EC2.Q × EC2.Q) → NNReal :=
+KetUpToPhase.lift EC2.pureConcurrence EC2.pureConcurrence_phase_invariant
+def EC2.pureConcurrence : Ket (EC2.Q × EC2.Q) → NNReal :=
+fun ψ => ⟨2 * ‖ψ (0, 0) * ψ (1, 1) - ψ (0, 1) * ψ (1, 0)‖, ⋯⟩
+def EC2.concurrence : MState (EC2.Q × EC2.Q) → ℝ :=
+fun ρ => ↑(convex_roof EC2.phaseConcurrence ρ)
+def EC2.twoQubitIndex : Fin 4 → EC2.Q × EC2.Q :=
+![(0, 0), (0, 1), (1, 0), (1, 1)]
+def EC2.twoQubitMatrix : MState (EC2.Q × EC2.Q) → EC2.ConcurrenceAlgebra.Mat4 :=
+fun ρ i j => ρ.m (EC2.twoQubitIndex i) (EC2.twoQubitIndex j)
+def EC2.physicalFlip : MState (EC2.Q × EC2.Q) → Matrix (Fin 4) (Fin 4) ℂ :=
+fun ρ =>
+  EC2.ConcurrenceAlgebra.spinFlipJ * Matrix.map (EC2.twoQubitMatrix ρ) ⇑(starRingEnd ℂ) *
+    EC2.ConcurrenceAlgebra.spinFlipJ
+def EC2.ConcurrenceAlgebra.spinFlipJ : EC2.ConcurrenceAlgebra.Mat4 :=
+!![0, 0, 0, -1; 0, 0, 1, 0; 0, 1, 0, 0; -1, 0, 0, 0]
+def EC2.ConcurrenceReduction.hermitianSpinFlip : HermitianMat (Fin 4) ℂ → HermitianMat (Fin 4) ℂ :=
+fun ρ => (HermitianMat.conj EC2.ConcurrenceAlgebra.spinFlipJ) (EC2.ConcurrenceReduction.hermitianTranspose ρ)
+def EC2.ConcurrenceReduction.woottersRoot : HermitianMat (Fin 4) ℂ → HermitianMat (Fin 4) ℂ :=
+fun ρ => ((HermitianMat.conj ↑(ρ.cfc Real.sqrt)) (EC2.ConcurrenceReduction.hermitianSpinFlip ρ)).cfc Real.sqrt
+def EC2.ConcurrenceReduction.spectralConcurrence : HermitianMat (Fin 4) ℂ → ℝ :=
+fun ρ =>
+  Max.max 0 (2 * ‖(EC2.ConcurrenceReduction.woottersRoot ρ).lin‖ - (EC2.ConcurrenceReduction.woottersRoot ρ).trace)
+def EC2.IsMarginalAxis : EC2.ConcurrenceGeometry.Vec3 → EC2.ConcurrenceGeometry.Vec3 → Prop :=
+fun a n => EC2.ConcurrenceGeometry.sqLength n = 1 ∧ ∃ α, a = fun i => α * n i
+def EC2.marginalBlochA : MState (EC2.Q × EC2.Q) → EC2.ConcurrenceGeometry.Vec3 :=
+fun ρ => EC2.ConcurrenceBloch.blochA (EC2.twoQubitMatrix ρ)
+def EC2.marginalBlochB : MState (EC2.Q × EC2.Q) → EC2.ConcurrenceGeometry.Vec3 :=
+fun ρ => EC2.ConcurrenceBloch.blochB (EC2.twoQubitMatrix ρ)
+def EC2.ConcurrenceBloch.blochA : EC2.ConcurrenceAlgebra.Mat4 → EC2.ConcurrenceGeometry.Vec3 :=
+fun ρ i => (ρ * EC2.ConcurrenceBloch.pauliA i).trace.re
+def EC2.ConcurrenceBloch.blochB : EC2.ConcurrenceAlgebra.Mat4 → EC2.ConcurrenceGeometry.Vec3 :=
+fun ρ i => (ρ * EC2.ConcurrenceBloch.pauliB i).trace.re
+def EC2.ConcurrenceBloch.pauliA : Fin 3 → EC2.ConcurrenceAlgebra.Mat4 :=
+![!![0, 0, 1, 0; 0, 0, 0, 1; 1, 0, 0, 0; 0, 1, 0, 0],
+  !![0, 0, -Complex.I, 0; 0, 0, 0, -Complex.I; Complex.I, 0, 0, 0; 0, Complex.I, 0, 0],
+  !![1, 0, 0, 0; 0, 1, 0, 0; 0, 0, -1, 0; 0, 0, 0, -1]]
+def EC2.ConcurrenceBloch.pauliB : Fin 3 → EC2.ConcurrenceAlgebra.Mat4 :=
+![!![0, 1, 0, 0; 1, 0, 0, 0; 0, 0, 0, 1; 0, 0, 1, 0],
+  !![0, -Complex.I, 0, 0; Complex.I, 0, 0, 0; 0, 0, 0, -Complex.I; 0, 0, Complex.I, 0],
+  !![1, 0, 0, 0; 0, -1, 0, 0; 0, 0, 1, 0; 0, 0, 0, -1]]
+def EC2.ConcurrenceBloch.correlation : EC2.ConcurrenceAlgebra.Mat4 → Matrix (Fin 3) (Fin 3) ℝ :=
+fun ρ i j => (ρ * EC2.ConcurrenceBloch.pauliA i * EC2.ConcurrenceBloch.pauliB j).trace.re
+def EC2.correlationMatrix : MState (EC2.Q × EC2.Q) → Matrix (Fin 3) (Fin 3) ℝ :=
+fun ρ => EC2.ConcurrenceBloch.correlation (EC2.twoQubitMatrix ρ)
+def EC2.Pauli.observable : EC2.ConcurrenceGeometry.Vec3 → Matrix EC2.Q EC2.Q ℂ :=
+fun u => !![↑(u 2), ↑(u 0) - Complex.I * ↑(u 1); ↑(u 0) + Complex.I * ↑(u 1), -↑(u 2)]
+def EC2.transverseValues : MState (EC2.Q × EC2.Q) →
+  EC2.ConcurrenceGeometry.Vec3 → EC2.ConcurrenceGeometry.Vec3 → Set ℝ :=
+fun ρ n m =>
+  {z |
+    ∃ u v,
+      EC2.ConcurrenceGeometry.sqLength u = 1 ∧
+        EC2.ConcurrenceGeometry.sqLength v = 1 ∧
+          EC2.ConcurrenceGeometry.dot3 n u = 0 ∧
+            EC2.ConcurrenceGeometry.dot3 m v = 0 ∧
+              z = |EC2.ConcurrenceGeometry.dot3 u ((EC2.correlationMatrix ρ).mulVec v)|}
+def EC2.transverseBound : MState (EC2.Q × EC2.Q) → EC2.ConcurrenceGeometry.Vec3 → EC2.ConcurrenceGeometry.Vec3 → ℝ :=
+fun ρ n m => SupSet.sSup (EC2.transverseValues ρ n m)
+structure EC2.BalancedMeasurement (ρ : MState (EC2.Q × EC2.Q)) (U V : ↥𝐔[EC2.Q]) (κ : ℝ) : Prop
+number of parameters: 4
+fields:
+  EC2.BalancedMeasurement.p00 : EC2.measurementProbability (EC2.localConj ρ U V) 0 0 = (1 + κ) / 4
+  EC2.BalancedMeasurement.p11 : EC2.measurementProbability (EC2.localConj ρ U V) 1 1 = (1 + κ) / 4
+  EC2.BalancedMeasurement.p01 : EC2.measurementProbability (EC2.localConj ρ U V) 0 1 = (1 - κ) / 4
+  EC2.BalancedMeasurement.p10 : EC2.measurementProbability (EC2.localConj ρ U V) 1 0 = (1 - κ) / 4
+constructor:
+  EC2.BalancedMeasurement.mk {ρ : MState (EC2.Q × EC2.Q)} {U V : ↥𝐔[EC2.Q]} {κ : ℝ}
+    (p00 : EC2.measurementProbability (EC2.localConj ρ U V) 0 0 = (1 + κ) / 4)
+    (p11 : EC2.measurementProbability (EC2.localConj ρ U V) 1 1 = (1 + κ) / 4)
+    (p01 : EC2.measurementProbability (EC2.localConj ρ U V) 0 1 = (1 - κ) / 4)
+    (p10 : EC2.measurementProbability (EC2.localConj ρ U V) 1 0 = (1 - κ) / 4) : EC2.BalancedMeasurement ρ U V κ
+def EC2.regroup.{u_1, u_2} : (a : Type u_1) → (b : Type u_2) → (EC2.Q × EC2.Q) × a × b ≃ (EC2.Q × a) × EC2.Q × b :=
+fun a b =>
+  { toFun := fun x => ((x.1.1, x.2.1), x.1.2, x.2.2), invFun := fun x => ((x.1.1, x.2.1), x.1.2, x.2.2), left_inv := ⋯,
+    right_inv := ⋯ }
+def EC2.marginalAB.{u_1, u_2} : {a : Type u_1} →
+  {b : Type u_2} →
+    [inst : Fintype a] →
+      [inst_1 : Fintype b] →
+        [inst_2 : DecidableEq a] →
+          [inst_3 : DecidableEq b] → MState ((EC2.Q × a) × EC2.Q × b) → MState (EC2.Q × EC2.Q) :=
+fun {a} {b} [Fintype a] [Fintype b] [DecidableEq a] [DecidableEq b] Ω => (Ω.relabel (EC2.regroup a b)).traceRight
+def EC2.marginalAux.{u_1, u_2} : {a : Type u_1} →
+  {b : Type u_2} →
+    [inst : Fintype a] →
+      [inst_1 : Fintype b] →
+        [inst_2 : DecidableEq a] → [inst_3 : DecidableEq b] → MState ((EC2.Q × a) × EC2.Q × b) → MState (a × b) :=
+fun {a} {b} [Fintype a] [Fintype b] [DecidableEq a] [DecidableEq b] Ω => (Ω.relabel (EC2.regroup a b)).traceLeft
+def EC2.partnerProduct.{u_1, u_2} : {a : Type u_1} →
+  {b : Type u_2} →
+    [inst : Fintype a] →
+      [inst_1 : Fintype b] →
+        [inst_2 : DecidableEq a] →
+          [inst_3 : DecidableEq b] → MState (EC2.Q × EC2.Q) → MState (a × b) → MState ((EC2.Q × a) × EC2.Q × b) :=
+fun {a} {b} [Fintype a] [Fintype b] [DecidableEq a] [DecidableEq b] ρ σ => (ρ ⊗ᴹ σ).relabel (EC2.regroup a b).symm
+def EC2.QCopies : ℕ → Type :=
+fun x => Nat.brecOn x EC2.QCopies._f
+def EC2.qubitTensorPower : MState (EC2.Q × EC2.Q) →
+  (n : ℕ) → 0 < n → MState (EC2.QCopies (n - 1) × EC2.QCopies (n - 1)) :=
+fun ρ n _hn => EC2.qubitTensorPowerSucc ρ (n - 1)
+def EC2.qubitTensorPowerSucc : MState (EC2.Q × EC2.Q) → (n : ℕ) → MState (EC2.QCopies n × EC2.QCopies n) :=
+fun ρ x => Nat.brecOn x (EC2.qubitTensorPowerSucc._f ρ)
+def EC2.Operational.bellPair : MState (EC2.Q × EC2.Q) :=
+MState.pure (Ket.MES EC2.Q)
+def EC2.Operational.bellPairs : (k : ℕ) → MState (Fin (2 ^ k) × Fin (2 ^ k)) :=
+fun x =>
+  match x with
+  | 0 => MState.pure (Ket.MES (Fin 1))
+  | k.succ => EC2.Operational.tensorTarget EC2.Operational.bellPair k
+def EC2.Operational.tensorTarget : MState (EC2.Q × EC2.Q) → (n : ℕ) → MState (Fin (2 ^ (n + 1)) × Fin (2 ^ (n + 1))) :=
+fun ρ n =>
+  (EC2.qubitTensorPowerSucc ρ n).relabel
+    ((EC2.Operational.tensorBasisEquiv n).symm.prodCongr (EC2.Operational.tensorBasisEquiv n).symm)
+def EC2.Operational.tensorBasisEquiv : (n : ℕ) → EC2.QCopies n ≃ Fin (2 ^ (n + 1)) :=
+fun n => (Fintype.equivFin (EC2.QCopies n)).trans (finCongr ⋯)
+def EC2.Operational.aliceBranch : {a a' b : ℕ} →
+  Matrix (Fin a') (Fin a) ℂ → EC2.Operational.BipMatrix a b → EC2.Operational.BipMatrix a' b :=
+fun {a a' b} K X =>
+  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) K 1 * X * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) K 1).conjTranspose
+def EC2.Operational.bobBranch : {a b b' : ℕ} →
+  Matrix (Fin b') (Fin b) ℂ → EC2.Operational.BipMatrix a b → EC2.Operational.BipMatrix a b' :=
+fun {a b b'} K X =>
+  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 K * X * (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 K).conjTranspose
+inductive EC2.Operational.FiniteLOCC : {a b c d : ℕ} →
+  EC2.Operational.BipMatrix a b → EC2.Operational.BipMatrix c d → Prop
+number of parameters: 0
+constructors:
+EC2.Operational.FiniteLOCC.identity : ∀ {a b : ℕ} (X : EC2.Operational.BipMatrix a b), EC2.Operational.FiniteLOCC X X
+EC2.Operational.FiniteLOCC.alice : ∀ {a a' b c d r : ℕ} (K : Fin r → Matrix (Fin a') (Fin a) ℂ),
+  ∑ i, (K i).conjTranspose * K i = 1 →
+    ∀ (X : EC2.Operational.BipMatrix a b) (Y : Fin r → EC2.Operational.BipMatrix c d),
+      (∀ (i : Fin r), EC2.Operational.FiniteLOCC (EC2.Operational.aliceBranch (K i) X) (Y i)) →
+        EC2.Operational.FiniteLOCC X (∑ i, Y i)
+EC2.Operational.FiniteLOCC.bob : ∀ {a b b' c d r : ℕ} (K : Fin r → Matrix (Fin b') (Fin b) ℂ),
+  ∑ i, (K i).conjTranspose * K i = 1 →
+    ∀ (X : EC2.Operational.BipMatrix a b) (Y : Fin r → EC2.Operational.BipMatrix c d),
+      (∀ (i : Fin r), EC2.Operational.FiniteLOCC (EC2.Operational.bobBranch (K i) X) (Y i)) →
+        EC2.Operational.FiniteLOCC X (∑ i, Y i)
+def EC2.Operational.AchievableDilutionRate : MState (EC2.Q × EC2.Q) → ℝ → Prop :=
+fun ρ R =>
+  0 ≤ R ∧
+    ∃ k outputs,
+      (∀ (n : ℕ), EC2.Operational.FiniteLOCC (EC2.Operational.bellPairs (k n)).m (outputs n).m) ∧
+        Filter.Tendsto (fun n => TrDistance (outputs n) (EC2.Operational.tensorTarget ρ n)) Filter.atTop (nhds 0) ∧
+          Filter.Tendsto (fun n => ↑(k n) / ↑(n + 1)) Filter.atTop (nhds R)
+def EC2.Operational.entanglementCost : MState (EC2.Q × EC2.Q) → ENNReal :=
+fun ρ => InfSet.sInf (ENNReal.ofReal '' {R | EC2.Operational.AchievableDilutionRate ρ R})
+def EC2.Operational.RankDecomp : {a b : Type} → [Fintype b] → ℕ → Matrix (a × b) (a × b) ℂ → Prop :=
+fun {a b} [Fintype b] D Y => ∃ ι x W, (∀ (i : ι), (W i).rank ≤ D) ∧ Y = ∑ i, EC2.Operational.outer (W i)
+def EC2.Operational.reachable : {n : ℕ} → ℕ → EC2.Operational.Output n → Prop :=
+fun {n} k Y => EC2.Operational.FiniteLOCC (EC2.Operational.bellPairs k).m (MState.m Y)
+def EC2.Operational.reachableLimit : {n : ℕ} → ℕ → EC2.Operational.Output n → Prop :=
+fun {n} k Y => ∀ (ε : ℝ), 0 < ε → ∃ Z, EC2.Operational.reachable k Z ∧ TrDistance Z Y < ε
+def EC2.Operational.limitRate : MState (EC2.Q × EC2.Q) → ℝ → Prop :=
+fun ρ R =>
+  0 ≤ R ∧
+    ∃ k Y,
+      (∀ (n : ℕ), EC2.Operational.reachableLimit (k n) (Y n)) ∧
+        Filter.Tendsto (fun n => TrDistance (Y n) (EC2.Operational.tensorTarget ρ n)) Filter.atTop (nhds 0) ∧
+          Filter.Tendsto (fun n => ↑(k n) / ↑(n + 1)) Filter.atTop (nhds R)
+def EC2.Operational.twoTolerance : MState (EC2.Q × EC2.Q) → ℝ → Prop :=
+fun ρ R =>
+  ∀ (ε δ : ℝ),
+    0 < ε →
+      0 < δ →
+        ∃ n k Y,
+          EC2.Operational.reachable k Y ∧
+            |R - ↑k / ↑(n + 1)| ≤ δ ∧ EC2.Error.hhtBures Y (EC2.Operational.tensorTarget ρ n) ≤ ε
+def EC2.Operational.twoToleranceLimit : MState (EC2.Q × EC2.Q) → ℝ → Prop :=
+fun ρ R =>
+  ∀ (ε δ : ℝ),
+    0 < ε →
+      0 < δ →
+        ∃ n k Y,
+          EC2.Operational.reachableLimit k Y ∧
+            |R - ↑k / ↑(n + 1)| ≤ δ ∧ EC2.Error.hhtBures Y (EC2.Operational.tensorTarget ρ n) ≤ ε
+def EC2.Error.rootFidelity : {d : Type} → [inst : Fintype d] → [inst_1 : DecidableEq d] → MState d → MState d → ℝ :=
+fun {d} [Fintype d] [DecidableEq d] ρ σ => (↑(↑ρ).sqrt * ↑(↑σ).sqrt).traceNorm
+def EC2.Error.bures : {d : Type} → [inst : Fintype d] → [inst_1 : DecidableEq d] → MState d → MState d → ℝ :=
+fun {d} [Fintype d] [DecidableEq d] ρ σ => √(2 - 2 * EC2.Error.rootFidelity ρ σ)
+def EC2.Error.hhtBures : {d : Type} → [inst : Fintype d] → [inst_1 : DecidableEq d] → MState d → MState d → ℝ :=
+fun {d} [Fintype d] [DecidableEq d] ρ σ => 2 * √(1 - EC2.Error.rootFidelity ρ σ)
+def EC2.Entropy.RectangularHanner.{u_5, u_6} : (r : Type u_5) →
+  (s : Type u_6) → [Fintype r] → [Fintype s] → [DecidableEq r] → [DecidableEq s] → Prop :=
+fun r s [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] =>
+  ∀ (X Y : Matrix r s ℂ) (q : ℝ),
+    2 ≤ q →
+      EC2.Entropy.rectSchattenNorm (X + Y) q ^ q + EC2.Entropy.rectSchattenNorm (X - Y) q ^ q ≤
+        (EC2.Entropy.rectSchattenNorm X q + EC2.Entropy.rectSchattenNorm Y q) ^ q +
+          |EC2.Entropy.rectSchattenNorm X q - EC2.Entropy.rectSchattenNorm Y q| ^ q
+def EC2.Literature.ComplexRectangularHanner : Prop :=
+∀ (r s : Type) [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r] [inst_3 : DecidableEq s],
+  EC2.Entropy.RectangularHanner r s
+def EC2.Literature.WoottersFormation : Prop :=
+∀ (ρ : MState (EC2.Q × EC2.Q)), EC2.formationBits ρ = EC2.Entropy.wBits (EC2.concurrence ρ)
+def EC2.ConcurrenceReduction.WoottersSpectralFormula : Prop :=
+∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.concurrence ρ = EC2.ConcurrenceReduction.spectralConcurrence (EC2.ConcurrenceReduction.qubitHermitian ρ)
+def EC2.Operational.HHTRegularization : Prop :=
+∀ (ρ : MState (EC2.Q × EC2.Q)) (c : ℝ),
+  Filter.Tendsto (fun n => EC2.formationBits (EC2.qubitTensorPowerSucc ρ n) / ↑(n + 1)) Filter.atTop (nhds c) →
+    EC2.Operational.entanglementCost ρ = ENNReal.ofReal c
+def EC2.TensorPowerStrong : Prop :=
+∀ (n : ℕ) (Ω : MState ((EC2.Q × EC2.QCopies n) × EC2.Q × EC2.QCopies n)),
+  EC2.formationBits (EC2.marginalAB Ω) + EC2.formationBits (EC2.marginalAux Ω) ≤ EC2.formationBits Ω
+def EC2.FixedAxisConcurrence : Prop :=
+∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n →
+    EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m → EC2.concurrence ρ ≤ EC2.transverseBound ρ n m
+
+Exit code: 0
+Duration seconds: 3.009
+Ended UTC: 2026-12-16T04:32:43.818759+00:00

@@ -1,0 +1,30 @@
++ lean -j2 -o ../olean/EC2/ConcurrencePhaseAxes.olean EC2/ConcurrencePhaseAxes.lean
+EC2/ConcurrencePhaseAxes.lean:19:28: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, phaseUnitary, Matrix.diagonal_apply, Pauli.observable, Pauli.zAxis,
+    Matrix.conjTranspose_apply, RCLike.star_def, phaseDiagonal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrencePhaseAxes.lean:21:6: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_two, phaseUnitary, Matrix.diagonal_apply, Pauli.observable, Pauli.zAxis,
+    RCLike.star_def, phaseDiagonal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrencePhaseAxes.lean:65:17: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+EC2/ConcurrencePhaseAxes.lean:66:17: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Exit code: 0

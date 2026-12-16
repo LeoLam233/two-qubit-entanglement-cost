@@ -1,0 +1,22 @@
+{
+  "evidence/ConcurrenceRankTwoAudit.lean": "67dd038af3969bdc97a6f8283adac93c706b83eccc89cb7cb581eddfdedb201b",
+  "evidence/ConvexRoofAudit.lean": "66859bbdfe6ee082621ced3e490ba2cdcfa8fd964f950f982d8029fdfec5a1be",
+  "evidence/PhaseAxesAudit.lean": "54382547c7013294b40a77f356351934b58f1e5c7cef528463ffef979fd88303",
+  "evidence/ZeroFaceAudit.lean": "7e240ff74919c22e5e53153a761be7a400e436da19960b6f34f3e5562228313c",
+  "provenance/artifacts.lock.json": "8d4ad4a67d3e20703a539f98fcf597f5f8559f87c5d2dbc6c32b40ee0867fa49",
+  "provenance/official-cache.tsv": "cfa436febe482e43c1572cde439306e34f4ddcac35a60777363a234b27714cd3",
+  "provenance/opening.json": "57b8dc63cea9e84fb79691bc43d3b89f1a49d035259f1640413c8ae9923c42b4",
+  "provenance/sources.lock": "e40d875015ef2717f9deffcb31e9eb6f757a1d119887843728649245fbf1b23d",
+  "scripts/bootstrap.sh": "818245385758b033e8f4e5a15528d5597917f052f1b6a281ed157a6545a716a8",
+  "scripts/check_origin.py": "56941b74a9daeaf1324bcc39dd2226bb03658bb7bf2d7673372086d37b500390",
+  "scripts/verify.py": "c55e8a249ae6f97ba567a2badc219f7631655f112b4acec957317ed759e1fe7d",
+  "verification/AllPublicAxioms.lean": "1ccf4dc9324f3b331f82c63d4b84a02a4bd5a76c110d6a3c1ce9f01a1495a690",
+  "verification/AllPublicTypes.lean": "c2fce98b5c075c5e2eff9f2f9adee28b49cd4476bc91280f827c2736581b73a0",
+  "verification/Declarations.txt": "84c45f87be8fb3842732be5ddd4aad1bdd899facf9d1b6d26b9c874cd1b8fe57",
+  "verification/Definitions.lean": "a9b8aca1086260fdb0b2781565c459247857bc12e29a06e87aff10000c43f141",
+  "verification/Explicit.lean": "67176ddddfbdd888f2499ab156c5d769fd8f7137ef81a4d9f2955bbef3b9e708",
+  "verification/Inventory.lean": "3859c1d8716ea6b1a4bc7733cdbd599d5676e72da605279daf7199818727f337",
+  "verification/KernelAudit.lean": "9ec58a1c9d857f378a76f7840197f4149e31dbfdc63dca5d39c51033d7e35cef",
+  "verification/Legacy.lean": "a9feca76172570784aa84ff12a3d3d5c4fec09a89f1853c9c00f545febf51b7f",
+  "verification/Statements.lean": "0e875e780984361afd5d85e7c6f7b84a1a3f5076891f369859b93b6f9c6a01a9"
+}

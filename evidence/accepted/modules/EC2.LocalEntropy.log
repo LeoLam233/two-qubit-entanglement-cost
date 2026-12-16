@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/LocalEntropy.olean EC2/LocalEntropy.lean
+Exit code: 0

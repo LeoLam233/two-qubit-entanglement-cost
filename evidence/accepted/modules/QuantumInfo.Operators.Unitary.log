@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/Operators/Unitary.olean QuantumInfo/Operators/Unitary.lean
+Exit code: 0

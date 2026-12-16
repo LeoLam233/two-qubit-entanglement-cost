@@ -1,0 +1,50 @@
++ lean -j2 -o ../olean/EC2/ATruncate.olean EC2/ATruncate.lean
+EC2/ATruncate.lean:23:0: warning: automatically included section variable(s) unused in theorem `EC2.Operational.discarded_nonneg`:
+  [DecidableEq a]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq a] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/ATruncate.lean:30:0: warning: automatically included section variable(s) unused in theorem `EC2.Operational.survive_mass`:
+  [DecidableEq a]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq a] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/ATruncate.lean:52:0: warning: automatically included section variable(s) unused in theorem `EC2.Operational.matrixWeight_unitary`:
+  [DecidableEq b]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq b] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/ATruncate.lean:82:0: warning: automatically included section variable(s) unused in theorem `EC2.Operational.row_mask_weight`:
+  [DecidableEq b]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq b] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/ATruncate.lean:127:62: warning: This simp argument is unused:
+  ← sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ATruncate.lean:157:72: warning: This simp argument is unused:
+  ← sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ATruncate.lean:161:40: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EC2/ATruncate.lean:161:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Exit code: 0

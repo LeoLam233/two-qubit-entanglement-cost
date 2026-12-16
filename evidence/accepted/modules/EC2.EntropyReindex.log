@@ -1,0 +1,36 @@
++ lean -j2 -o ../olean/EC2/EntropyReindex.olean EC2/EntropyReindex.lean
+EC2/EntropyReindex.lean:14:0: warning: automatically included section variable(s) unused in theorem `EC2.Entropy.gram_reindex`:
+  [Fintype r]
+  [Fintype t]
+  [DecidableEq r]
+  [DecidableEq s]
+  [DecidableEq t]
+  [DecidableEq u]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype r] [Fintype t] [DecidableEq r] [DecidableEq s] [DecidableEq t] [DecidableEq u] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/EntropyReindex.lean:48:8: warning: automatically included section variable(s) unused in theorem `EC2.Entropy.qubitSumEquiv_symm_inl`:
+  [Fintype r]
+  [DecidableEq r]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype r] [DecidableEq r] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/EntropyReindex.lean:51:8: warning: automatically included section variable(s) unused in theorem `EC2.Entropy.qubitSumEquiv_symm_inr`:
+  [Fintype r]
+  [DecidableEq r]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype r] [DecidableEq r] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/EntropyReindex.lean:54:0: warning: automatically included section variable(s) unused in theorem `EC2.Entropy.reindex_qubitSum`:
+  [Fintype r]
+  [Fintype s]
+  [DecidableEq r]
+  [DecidableEq s]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Exit code: 0

@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/HayataGroup/TraceInequality/LownerHeinzCore.olean QuantumInfo/ForMathlib/HayataGroup/TraceInequality/LownerHeinzCore.lean
+Exit code: 0

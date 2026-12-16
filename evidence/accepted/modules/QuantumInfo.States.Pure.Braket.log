@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/States/Pure/Braket.olean QuantumInfo/States/Pure/Braket.lean
+Exit code: 0

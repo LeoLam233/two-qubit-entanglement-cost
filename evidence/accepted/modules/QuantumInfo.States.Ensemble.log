@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/States/Ensemble.olean QuantumInfo/States/Ensemble.lean
+Exit code: 0

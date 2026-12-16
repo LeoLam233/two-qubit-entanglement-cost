@@ -1,0 +1,17 @@
++ lean -j2 -o ../olean/EC2/WHollow.olean EC2/WHollow.lean
+EC2/WHollow.lean:76:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+EC2/WHollow.lean:86:8: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.complexify_apply`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Exit code: 0

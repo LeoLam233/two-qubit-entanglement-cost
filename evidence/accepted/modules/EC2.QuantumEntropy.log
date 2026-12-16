@@ -1,0 +1,26 @@
++ lean -j2 -o ../olean/EC2/QuantumEntropy.olean EC2/QuantumEntropy.lean
+EC2/QuantumEntropy.lean:36:0: warning: automatically included section variable(s) unused in theorem `EC2.gramMass_eq_matrixWeight`:
+  [DecidableEq s]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq s] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/QuantumEntropy.lean:72:19: warning: This simp argument is unused:
+  HermitianMat.mat_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MState.traceRight, MState.pure, HermitianMat.traceRight, HermitianMat.mat_mk, Matrix.traceRight,
+    Matrix.vecMulVec_apply, Bra.eq_conj, Ket.apply, Ket.normalize, ← Complex.normSq_eq_norm_sq, gramHermitian,
+    Matrix.smul_apply, Complex.real_smul, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.of_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/QuantumEntropy.lean:82:19: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EC2/QuantumEntropy.lean:82:23: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EC2/QuantumEntropy.lean:82:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Exit code: 0

@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/LocalUnitary.olean EC2/LocalUnitary.lean
+Exit code: 0

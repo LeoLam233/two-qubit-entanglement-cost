@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceFull.olean EC2/ConcurrenceFull.lean
+Exit code: 0

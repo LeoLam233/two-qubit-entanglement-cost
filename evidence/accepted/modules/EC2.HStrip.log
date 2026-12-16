@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/HStrip.olean EC2/HStrip.lean
+Exit code: 0

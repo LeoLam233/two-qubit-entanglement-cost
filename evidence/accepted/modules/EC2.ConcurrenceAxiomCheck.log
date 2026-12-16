@@ -1,0 +1,20 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceAxiomCheck.olean EC2/ConcurrenceAxiomCheck.lean
+'EC2.ConcurrenceReduction.finrank_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceReduction.spectralSupport_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceReduction.exists_rank_le_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceReduction.continuous_spectralConcurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceReduction.all_rank_fixedSlice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceReduction.fixedSlice_zero_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.fixedSlice_rank_two_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.fixed_axis_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+def EC2.ConcurrenceReduction.WoottersSpectralFormula : Prop :=
+∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.concurrence ρ = EC2.ConcurrenceReduction.spectralConcurrence (EC2.ConcurrenceReduction.qubitHermitian ρ)
+EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero (ρ : HermitianMat (Fin 4) ℂ)
+  (hρ : ρ ∈ Set.extremePoints ℝ EC2.ConcurrenceReduction.fixedSlice) :
+  (↑ρ).rank ≤ 2 ∨ EC2.ConcurrenceReduction.signCoordinates ρ 0 = 0 ∧ EC2.ConcurrenceReduction.signCoordinates ρ 1 = 0
+EC2.fixed_axis_concurrence (hWootters : EC2.ConcurrenceReduction.WoottersSpectralFormula) (ρ : MState (EC2.Q × EC2.Q))
+  (n m : EC2.ConcurrenceGeometry.Vec3) (hn : EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n)
+  (hm : EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m) : EC2.concurrence ρ ≤ EC2.transverseBound ρ n m
+Exit code: 0

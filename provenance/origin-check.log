@@ -1,0 +1,6 @@
+upstream ZIP CRC OK, archive SHA-256: dade14dba88d09486d9e7cbd3b259cf47f0f30efeb64f3ae0be69c980dd4319c
+archive commit comment: 2f426c6306c1b13554163ea113235befc4ac06db
+reconstructed Git tree: cd67528c76f2c4ecc2c503a908081ca8b0de3a0c files: 93
+a5b53f3ef8d94af464b957c7092510e478e1a6ff6e88011647ba0c986a3ff2b8 manuscript/EC2_PROOF.pdf
+ed841492e545143ebe6f4d58d4a7240fd94e431905811ad25613624701050fc5 manuscript/EC2_PROOF.tex
+byte-identical original code, manuscript, pins, metadata and audits: 83

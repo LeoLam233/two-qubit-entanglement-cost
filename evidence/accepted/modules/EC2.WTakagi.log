@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/WTakagi.olean EC2/WTakagi.lean
+Exit code: 0

@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/HermitianMat/Sqrt.olean QuantumInfo/ForMathlib/HermitianMat/Sqrt.lean
+Exit code: 0

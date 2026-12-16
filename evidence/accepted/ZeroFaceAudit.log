@@ -1,0 +1,932 @@
+Command: lean -j2 evidence/ZeroFaceAudit.lean
+Started UTC: 2026-12-16T04:34:35.480172+00:00
+theorem EC2.ConcurrenceZeroFace.exists_orthogonal_zero_diagonal : ∀ (A : EC2.ConcurrenceZeroFace.RealMat4),
+  Matrix.IsHermitian A → Matrix.trace A = 0 → ∃ U, ∀ (j : Fin 4), ((↑U).conjTranspose * A * ↑U) j j = 0 :=
+fun A hA htrace =>
+  let V := hA.eigenvectorUnitary;
+  let U := V * EC2.ConcurrenceZeroFace.hadamardUnitary;
+  have hdiag :=
+    id
+      (Eq.mp
+        (congrFun' (congrArg Eq (Unitary.conjStarAlgAut_star_apply hA.eigenvectorUnitary A))
+          (Matrix.diagonal fun x => hA.eigenvalues x))
+        (Matrix.IsHermitian.conjStarAlgAut_star_eigenvectorUnitary hA));
+  have hconj :=
+    id
+      (Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              _a * A * (↑V * EC2.ConcurrenceZeroFace.hadamard4) =
+                Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4 * Matrix.diagonal hA.eigenvalues *
+                  EC2.ConcurrenceZeroFace.hadamard4)
+            (Matrix.conjTranspose_mul (↑V) EC2.ConcurrenceZeroFace.hadamard4)))
+        (Eq.mpr
+          (id
+            (congr
+              (congrArg Eq
+                (Eq.trans
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg HMul.hMul
+                        (Matrix.mul_assoc (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4) (↑V).conjTranspose
+                          A))
+                      (↑V * EC2.ConcurrenceZeroFace.hadamard4))
+                    (Matrix.mul_assoc (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4) ((↑V).conjTranspose * A)
+                      (↑V * EC2.ConcurrenceZeroFace.hadamard4)))
+                  (congrArg (HMul.hMul (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4))
+                    (Matrix.mul_assoc (↑V).conjTranspose A (↑V * EC2.ConcurrenceZeroFace.hadamard4)))))
+              (Matrix.mul_assoc (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4)
+                (Matrix.diagonal hA.eigenvalues) EC2.ConcurrenceZeroFace.hadamard4)))
+          (Eq.mp
+            (congr
+              (congrArg Eq
+                (Eq.trans
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg HMul.hMul
+                        (congrArg (HMul.hMul (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4))
+                          (Matrix.mul_assoc (↑V).conjTranspose A ↑V)))
+                      EC2.ConcurrenceZeroFace.hadamard4)
+                    (Matrix.mul_assoc (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4)
+                      ((↑V).conjTranspose * (A * ↑V)) EC2.ConcurrenceZeroFace.hadamard4))
+                  (congrArg (HMul.hMul (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4))
+                    (Eq.trans (Matrix.mul_assoc (↑V).conjTranspose (A * ↑V) EC2.ConcurrenceZeroFace.hadamard4)
+                      (congrArg (HMul.hMul (↑V).conjTranspose)
+                        (Matrix.mul_assoc A (↑V) EC2.ConcurrenceZeroFace.hadamard4))))))
+              (Matrix.mul_assoc (Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4)
+                (Matrix.diagonal hA.eigenvalues) EC2.ConcurrenceZeroFace.hadamard4))
+            (congrArg
+              (fun Z => Matrix.conjTranspose EC2.ConcurrenceZeroFace.hadamard4 * Z * EC2.ConcurrenceZeroFace.hadamard4)
+              hdiag))));
+  have hsum :=
+    have ht := Matrix.IsHermitian.trace_eq_sum_eigenvalues hA;
+    Eq.mp (congrFun' (congrArg Eq (Finset.sum_congr (Eq.refl Finset.univ) fun x a => Eq.refl (hA.eigenvalues x))) 0)
+      (Eq.trans (Eq.symm ht) htrace);
+  Exists.intro U fun j =>
+    Eq.mpr (id (congrArg (fun _a => _a j j = 0) hconj))
+      (Eq.mpr (id (congrArg (fun _a => _a = 0) (EC2.ConcurrenceZeroFace.hadamard_diagonal_average hA.eigenvalues j)))
+        (Eq.mpr (id (congrArg (fun _a => _a / 4 = 0) hsum))
+          (Eq.mpr (id (congrArg (fun _a => _a = 0) (zero_div 4))) (Eq.refl 0))))
+theorem EC2.ConcurrenceZeroFace.exists_real_zero_face_factor : ∀ (A : EC2.ConcurrenceZeroFace.RealMat4),
+  Matrix.PosSemidef A →
+    A 0 3 = 0 → A 1 2 = 0 → ∃ X, X * Matrix.conjTranspose X = A ∧ ∀ (j : Fin 4), X 0 j * X 3 j - X 1 j * X 2 j = 0 :=
+fun A hA hw hz =>
+  EC2.ConcurrenceZeroFace.exists_real_zero_determinant_factor A hA
+    (EC2.ConcurrenceZeroFace.spin_trace_zero_of_antidiagonal A hA.left hw hz)
+theorem EC2.ConcurrenceZeroFace.concurrence_zero_of_real_antidiagonal : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  (∀ (i j : Fin 4), (EC2.twoQubitMatrix ρ i j).im = 0) →
+    EC2.twoQubitMatrix ρ 0 3 = 0 → EC2.twoQubitMatrix ρ 1 2 = 0 → EC2.concurrence ρ = 0 :=
+fun ρ hreal hw hz =>
+  let A := Matrix.map (EC2.twoQubitMatrix ρ) Complex.re;
+  have hM := Matrix.PosSemidef.submatrix (MState.psd ρ) EC2.twoQubitIndex;
+  have hA := EC2.ConcurrenceZeroFace.realPart_posSemidef (EC2.twoQubitMatrix ρ) hM;
+  have hAw := of_eq_true (Eq.trans (congrFun' (congrArg Eq (congrArg Complex.re hw)) 0) (eq_self 0));
+  have hAz := of_eq_true (Eq.trans (congrFun' (congrArg Eq (congrArg Complex.re hz)) 0) (eq_self 0));
+  have htrace :=
+    have h := congrArg Complex.re (EC2.twoQubitMatrix_trace ρ);
+    Eq.mpr
+      (id
+        (congrFun'
+          (congrArg Eq (Finset.sum_congr (Eq.refl Finset.univ) fun x a => Eq.refl (EC2.twoQubitMatrix ρ x x).re)) 1))
+      (Eq.mp
+        (congrFun'
+          (congrArg Eq
+            (Eq.trans
+              (congrArg Complex.re
+                (Finset.sum_congr (Eq.refl Finset.univ) fun x a => Eq.refl (EC2.twoQubitMatrix ρ x x)))
+              (Complex.re_sum Finset.univ fun i => EC2.twoQubitMatrix ρ i i)))
+          1)
+        h);
+  have hcomplex :=
+    Matrix.ext fun i j => Complex.ext (Eq.refl (Matrix.map A Complex.ofReal i j).re) (id (Eq.symm (hreal i j)));
+  Exists.casesOn (EC2.ConcurrenceZeroFace.exists_real_zero_face_factor A hA hAw hAz) fun X h =>
+    And.casesOn h fun hX hdet =>
+      have hN :=
+        have h := Eq.trans (congrArg Matrix.trace hX) htrace;
+        Eq.mpr
+          (id
+            (congrFun'
+              (congrArg Eq
+                (Finset.sum_congr (Eq.refl Finset.univ) fun x a =>
+                  Finset.sum_congr (Eq.refl Finset.univ) fun x_1 a => pow_two (X x x_1)))
+              1))
+          (Eq.mp
+            (congrFun'
+              (congrArg Eq
+                (Finset.sum_congr (Eq.refl Finset.univ) fun x a =>
+                  Eq.trans
+                    (congrFun' (congrFun' (congrArg (HMul.hMul X) (Matrix.conjTranspose_eq_transpose_of_trivial X)) x)
+                      x)
+                    (Finset.sum_congr (Eq.refl Finset.univ) fun x_1 a => Eq.refl (X x x_1 * X x x_1))))
+              1)
+            h);
+      have hstate :=
+        EC2.twoQubitMatrix_injective
+          (Eq.mpr
+            (id (congrArg (fun _a => _a = EC2.twoQubitMatrix ρ) (EC2.ConcurrenceZeroFace.realFactorKet_matrix X hN)))
+            (Eq.mpr (id (congrArg (fun _a => _a.map Complex.ofReal = EC2.twoQubitMatrix ρ) hX))
+              (Eq.mpr (id (congrArg (fun _a => _a = EC2.twoQubitMatrix ρ) hcomplex))
+                (Eq.refl (EC2.twoQubitMatrix ρ)))));
+      have hbound := EC2.concurrence_traceLeft_le_column_determinants (EC2.ConcurrenceZeroFace.realFactorKet X hN);
+      have hdet' := fun k =>
+        id
+          (cast
+            (Eq.trans
+              (Eq.trans (congrArg (Eq (X 0 k * X 3 k - X 1 k * X 2 k)) (Eq.symm Nat.cast_zero))
+                (congrArg (Eq (X 0 k * X 3 k - X 1 k * X 2 k)) Nat.cast_zero))
+              (Eq.symm
+                (Eq.trans
+                  (Eq.trans (congrArg (Eq (↑(X 0 k) * ↑(X 3 k) - ↑(X 1 k) * ↑(X 2 k))) (Eq.symm Nat.cast_zero))
+                    (Eq.trans
+                      (Eq.trans
+                        (congrFun'
+                          (congrArg Eq
+                            (Eq.trans
+                              (congr (congrArg HSub.hSub (Complex.ofReal_mul._simp_1 (X 0 k) (X 3 k)))
+                                (Complex.ofReal_mul._simp_1 (X 1 k) (X 2 k)))
+                              (Complex.ofReal_sub._simp_1 (X 0 k * X 3 k) (X 1 k * X 2 k))))
+                          ↑0)
+                        (congrArg (Eq ↑(X 0 k * X 3 k - X 1 k * X 2 k))
+                          (Eq.trans Nat.cast_zero (Eq.symm (congrArg Complex.ofReal Nat.cast_zero)))))
+                      Complex.ofReal_inj._simp_1))
+                  (congrArg (Eq (X 0 k * X 3 k - X 1 k * X 2 k)) Nat.cast_zero))))
+            (hdet k));
+      le_antisymm
+        (Eq.mp
+          (congrArg (LE.le (EC2.concurrence ρ))
+            (Eq.trans
+              (Finset.sum_congr (Eq.refl Finset.univ) fun x a =>
+                Eq.trans (congrArg (HMul.hMul 2) (Eq.trans (congrArg norm ((fun k => hdet' k) x)) norm_zero))
+                  (mul_zero 2))
+              Finset.sum_const_zero))
+          (Eq.mp
+            (congrArg
+              (fun _a =>
+                EC2.concurrence _a ≤
+                  ∑ i,
+                    2 *
+                      ‖(EC2.ConcurrenceZeroFace.realFactorKet X hN) (i, 0, 0) *
+                            (EC2.ConcurrenceZeroFace.realFactorKet X hN) (i, 1, 1) -
+                          (EC2.ConcurrenceZeroFace.realFactorKet X hN) (i, 0, 1) *
+                            (EC2.ConcurrenceZeroFace.realFactorKet X hN) (i, 1, 0)‖)
+              hstate)
+            hbound))
+        (EC2.concurrence_nonneg ρ)
+theorem EC2.ConcurrenceZeroFace.concurrence_zero_of_diagonal_marginals_antidiagonal : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.twoQubitMatrix ρ 0 2 + EC2.twoQubitMatrix ρ 1 3 = 0 →
+    EC2.twoQubitMatrix ρ 0 1 + EC2.twoQubitMatrix ρ 2 3 = 0 →
+      EC2.twoQubitMatrix ρ 0 3 = 0 → EC2.twoQubitMatrix ρ 1 2 = 0 → EC2.concurrence ρ = 0 :=
+fun ρ hmargA hmargB hw hz =>
+  let a := EC2.twoQubitMatrix ρ 0 1;
+  let b := EC2.twoQubitMatrix ρ 0 2;
+  let τ := EC2.localConj ρ (EC2.phaseUnitary b) (EC2.phaseUnitary a);
+  have hb13 :=
+    id
+      (Mathlib.Tactic.LinearCombination.eq_of_eq hmargA
+        (Mathlib.Tactic.LinearCombination.eq_rearrange
+          (Mathlib.Tactic.Ring.of_eq
+            (Mathlib.Tactic.Ring.Common.sub_congr
+              (Mathlib.Tactic.Ring.Common.add_congr
+                (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 1 3) rfl
+                  (Eq.mpr
+                    (id
+                      (congrArg
+                        (fun _a =>
+                          EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                            EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * _a)
+                        (Eq.symm rfl)))
+                    (Eq.refl (EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                (Mathlib.Tactic.Ring.cast_zero (Mathlib.Meta.NormNum.isNat_ofNat ℂ Nat.cast_zero))
+                (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                  (EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+              (Mathlib.Tactic.Ring.Common.add_congr
+                (Mathlib.Tactic.Ring.Common.neg_congr
+                  (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 0 2) rfl
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            EC2.twoQubitMatrix ρ 0 2 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                              EC2.twoQubitMatrix ρ 0 2 ^ Nat.rawCast 1 * _a)
+                          (Eq.symm rfl)))
+                      (Eq.refl (EC2.twoQubitMatrix ρ 0 2 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                  (Mathlib.Tactic.Ring.Common.neg_add
+                    (Mathlib.Tactic.Ring.Common.neg_mul (EC2.twoQubitMatrix ρ 0 2) (Nat.rawCast 1)
+                      (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                        (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                          (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                          (Eq.refl (Int.negOfNat 1)))))
+                    Mathlib.Tactic.Ring.Common.neg_zero))
+                (Mathlib.Tactic.Ring.Common.add_congr
+                  (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 0 2) rfl
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            EC2.twoQubitMatrix ρ 0 2 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                              EC2.twoQubitMatrix ρ 0 2 ^ Nat.rawCast 1 * _a)
+                          (Eq.symm rfl)))
+                      (Eq.refl (EC2.twoQubitMatrix ρ 0 2 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                  (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 1 3) rfl
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                              EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * _a)
+                          (Eq.symm rfl)))
+                      (Eq.refl (EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                  (Mathlib.Tactic.Ring.Common.add_pf_add_gt (EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * Nat.rawCast 1)
+                    (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                      (EC2.twoQubitMatrix ρ 0 2 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                (Mathlib.Tactic.Ring.Common.add_pf_add_gt (EC2.twoQubitMatrix ρ 1 3 ^ Nat.rawCast 1 * Nat.rawCast 1)
+                  (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                    (Mathlib.Tactic.Ring.Common.add_overlap_pf_zero (EC2.twoQubitMatrix ρ 0 2) (Nat.rawCast 1)
+                      (Mathlib.Meta.NormNum.IsInt.to_isNat
+                        (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                          (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1))
+                          (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                          (Eq.refl (Int.ofNat 0)))))
+                    (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))))
+              (Mathlib.Tactic.Ring.Common.sub_pf
+                (Mathlib.Tactic.Ring.Common.neg_add
+                  (Mathlib.Tactic.Ring.Common.neg_mul (EC2.twoQubitMatrix ρ 1 3) (Nat.rawCast 1)
+                    (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                      (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                        (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                        (Eq.refl (Int.negOfNat 1)))))
+                  Mathlib.Tactic.Ring.Common.neg_zero)
+                (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                  (Mathlib.Tactic.Ring.Common.add_overlap_pf_zero (EC2.twoQubitMatrix ρ 1 3) (Nat.rawCast 1)
+                    (Mathlib.Meta.NormNum.IsInt.to_isNat
+                      (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                        (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                        (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1)) (Eq.refl (Int.ofNat 0)))))
+                  (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))))
+            (Mathlib.Tactic.Ring.cast_zero (Mathlib.Meta.NormNum.isNat_ofNat ℂ Nat.cast_zero)))));
+  have ha23 :=
+    id
+      (Mathlib.Tactic.LinearCombination.eq_of_eq hmargB
+        (Mathlib.Tactic.LinearCombination.eq_rearrange
+          (Mathlib.Tactic.Ring.of_eq
+            (Mathlib.Tactic.Ring.Common.sub_congr
+              (Mathlib.Tactic.Ring.Common.add_congr
+                (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 2 3) rfl
+                  (Eq.mpr
+                    (id
+                      (congrArg
+                        (fun _a =>
+                          EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                            EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * _a)
+                        (Eq.symm rfl)))
+                    (Eq.refl (EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                (Mathlib.Tactic.Ring.cast_zero (Mathlib.Meta.NormNum.isNat_ofNat ℂ Nat.cast_zero))
+                (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                  (EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+              (Mathlib.Tactic.Ring.Common.add_congr
+                (Mathlib.Tactic.Ring.Common.neg_congr
+                  (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 0 1) rfl
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            EC2.twoQubitMatrix ρ 0 1 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                              EC2.twoQubitMatrix ρ 0 1 ^ Nat.rawCast 1 * _a)
+                          (Eq.symm rfl)))
+                      (Eq.refl (EC2.twoQubitMatrix ρ 0 1 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                  (Mathlib.Tactic.Ring.Common.neg_add
+                    (Mathlib.Tactic.Ring.Common.neg_mul (EC2.twoQubitMatrix ρ 0 1) (Nat.rawCast 1)
+                      (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                        (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                          (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                          (Eq.refl (Int.negOfNat 1)))))
+                    Mathlib.Tactic.Ring.Common.neg_zero))
+                (Mathlib.Tactic.Ring.Common.add_congr
+                  (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 0 1) rfl
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            EC2.twoQubitMatrix ρ 0 1 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                              EC2.twoQubitMatrix ρ 0 1 ^ Nat.rawCast 1 * _a)
+                          (Eq.symm rfl)))
+                      (Eq.refl (EC2.twoQubitMatrix ρ 0 1 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                  (Mathlib.Tactic.Ring.Common.atom_pf (EC2.twoQubitMatrix ρ 2 3) rfl
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                              EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * _a)
+                          (Eq.symm rfl)))
+                      (Eq.refl (EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                  (Mathlib.Tactic.Ring.Common.add_pf_add_gt (EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * Nat.rawCast 1)
+                    (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                      (EC2.twoQubitMatrix ρ 0 1 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                (Mathlib.Tactic.Ring.Common.add_pf_add_gt (EC2.twoQubitMatrix ρ 2 3 ^ Nat.rawCast 1 * Nat.rawCast 1)
+                  (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                    (Mathlib.Tactic.Ring.Common.add_overlap_pf_zero (EC2.twoQubitMatrix ρ 0 1) (Nat.rawCast 1)
+                      (Mathlib.Meta.NormNum.IsInt.to_isNat
+                        (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                          (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1))
+                          (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                          (Eq.refl (Int.ofNat 0)))))
+                    (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))))
+              (Mathlib.Tactic.Ring.Common.sub_pf
+                (Mathlib.Tactic.Ring.Common.neg_add
+                  (Mathlib.Tactic.Ring.Common.neg_mul (EC2.twoQubitMatrix ρ 2 3) (Nat.rawCast 1)
+                    (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                      (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                        (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                        (Eq.refl (Int.negOfNat 1)))))
+                  Mathlib.Tactic.Ring.Common.neg_zero)
+                (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                  (Mathlib.Tactic.Ring.Common.add_overlap_pf_zero (EC2.twoQubitMatrix ρ 2 3) (Nat.rawCast 1)
+                    (Mathlib.Meta.NormNum.IsInt.to_isNat
+                      (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                        (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                        (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1)) (Eq.refl (Int.ofNat 0)))))
+                  (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0))))
+            (Mathlib.Tactic.Ring.cast_zero (Mathlib.Meta.NormNum.isNat_ofNat ℂ Nat.cast_zero)))));
+  have ht01 :=
+    id
+      (Eq.mpr (id (congrArg (fun _a => _a = ↑‖a‖) (EC2.twoQubitMatrix_localConj_phase ρ a b 0 1)))
+        (id
+          (Eq.mpr
+            (id
+              (congrFun'
+                (congrArg Eq
+                  (congr (congrArg HMul.hMul (Eq.trans (congrFun' (congrArg HMul.hMul (mul_one 1)) a) (one_mul a)))
+                    (congrArg (⇑(starRingEnd ℂ)) (one_mul (EC2.phaseOf a)))))
+                ↑‖a‖))
+            (EC2.mul_conj_phaseOf a))));
+  have ht02 :=
+    id
+      (Eq.mpr (id (congrArg (fun _a => _a = ↑‖b‖) (EC2.twoQubitMatrix_localConj_phase ρ a b 0 2)))
+        (id
+          (Eq.mpr
+            (id
+              (congrFun'
+                (congrArg Eq
+                  (congr (congrArg HMul.hMul (Eq.trans (congrFun' (congrArg HMul.hMul (mul_one 1)) b) (one_mul b)))
+                    (congrArg (⇑(starRingEnd ℂ)) (mul_one (EC2.phaseOf b)))))
+                ↑‖b‖))
+            (EC2.mul_conj_phaseOf b))));
+  have ht03 :=
+    id
+      (Eq.mpr (id (congrArg (fun _a => _a = 0) (EC2.twoQubitMatrix_localConj_phase ρ a b 0 3)))
+        (id
+          (of_eq_true
+            (Eq.trans
+              (congrFun'
+                (congrArg Eq
+                  (Eq.trans
+                    (congr (congrArg HMul.hMul (Eq.trans (congr (congrArg HMul.hMul (mul_one 1)) hw) (mul_zero 1)))
+                      (map_mul (starRingEnd ℂ) (EC2.phaseOf b) (EC2.phaseOf a)))
+                    (zero_mul ((starRingEnd ℂ) (EC2.phaseOf b) * (starRingEnd ℂ) (EC2.phaseOf a)))))
+                0)
+              (eq_self 0)))));
+  have ht12 :=
+    id
+      (Eq.mpr (id (congrArg (fun _a => _a = 0) (EC2.twoQubitMatrix_localConj_phase ρ a b 1 2)))
+        (id
+          (of_eq_true
+            (Eq.trans
+              (congrFun'
+                (congrArg Eq
+                  (Eq.trans
+                    (congr
+                      (congrArg HMul.hMul
+                        (Eq.trans (congr (congrArg HMul.hMul (one_mul (EC2.phaseOf a))) hz) (mul_zero (EC2.phaseOf a))))
+                      (congrArg (⇑(starRingEnd ℂ)) (mul_one (EC2.phaseOf b))))
+                    (zero_mul ((starRingEnd ℂ) (EC2.phaseOf b)))))
+                0)
+              (eq_self 0)))));
+  have ht13 :=
+    id
+      (Eq.mpr (id (congrArg (fun _a => _a = -↑‖b‖) (EC2.twoQubitMatrix_localConj_phase ρ a b 1 3)))
+        (id
+          (Eq.mpr
+            (id
+              (congrArg (fun _a => 1 * EC2.phaseOf a * _a * (starRingEnd ℂ) (EC2.phaseOf b * EC2.phaseOf a) = -↑‖b‖)
+                hb13))
+            (Eq.mpr
+              (id
+                (congrArg (fun _a => 1 * EC2.phaseOf a * -b * _a = -↑‖b‖)
+                  (map_mul (starRingEnd ℂ) (EC2.phaseOf b) (EC2.phaseOf a))))
+              (Trans.trans
+                (Mathlib.Tactic.Ring.of_eq
+                  (Mathlib.Tactic.Ring.Common.mul_congr
+                    (Mathlib.Tactic.Ring.Common.mul_congr
+                      (Mathlib.Tactic.Ring.Common.mul_congr
+                        (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℂ Nat.cast_one))
+                        (Mathlib.Tactic.Ring.Common.atom_pf (EC2.phaseOf a) rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg
+                                (fun _a =>
+                                  EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1 = EC2.phaseOf a ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl (EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.Common.add_mul
+                          (Mathlib.Tactic.Ring.Common.mul_add
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right (EC2.phaseOf a) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                  (Eq.refl 1))))
+                            (Mathlib.Tactic.Ring.Common.mul_zero (Nat.rawCast 1))
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+                          (Mathlib.Tactic.Ring.Common.zero_mul (EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                      (Mathlib.Tactic.Ring.Common.neg_congr
+                        (Mathlib.Tactic.Ring.Common.atom_pf b rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg (fun _a => b ^ Nat.rawCast 1 * Nat.rawCast 1 = b ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl (b ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.Common.neg_add
+                          (Mathlib.Tactic.Ring.Common.neg_mul b (Nat.rawCast 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                              (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                (Eq.refl (Int.negOfNat 1)))))
+                          Mathlib.Tactic.Ring.Common.neg_zero))
+                      (Mathlib.Tactic.Ring.Common.add_mul
+                        (Mathlib.Tactic.Ring.Common.mul_add
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left (EC2.phaseOf a) (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right b (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                (Mathlib.Meta.NormNum.isInt_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1)) (Eq.refl (Int.negOfNat 1))))))
+                          (Mathlib.Tactic.Ring.Common.mul_zero (EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (EC2.phaseOf a ^ Nat.rawCast 1 * (b ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast) + 0)))
+                        (Mathlib.Tactic.Ring.Common.zero_mul (b ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast + 0))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf a ^ Nat.rawCast 1 * (b ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast) + 0))))
+                    (Mathlib.Tactic.Ring.Common.mul_congr
+                      (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf b)) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                  (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf a)) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                  (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.add_mul
+                        (Mathlib.Tactic.Ring.Common.mul_add
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                  (Eq.refl 1)))))
+                          (Mathlib.Tactic.Ring.Common.mul_zero
+                            ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                              0)))
+                        (Mathlib.Tactic.Ring.Common.zero_mul
+                          ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                            0))))
+                    (Mathlib.Tactic.Ring.Common.add_mul
+                      (Mathlib.Tactic.Ring.Common.mul_add
+                        (Mathlib.Tactic.Ring.Common.mul_pf_left (EC2.phaseOf a) (Nat.rawCast 1)
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left b (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isInt_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1))
+                                    (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                    (Eq.refl (Int.negOfNat 1))))))))
+                        (Mathlib.Tactic.Ring.Common.mul_zero
+                          (EC2.phaseOf a ^ Nat.rawCast 1 * (b ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast)))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf a ^ Nat.rawCast 1 *
+                              (b ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                  ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                            0)))
+                      (Mathlib.Tactic.Ring.Common.zero_mul
+                        ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                            ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                          0))
+                      (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                        (EC2.phaseOf a ^ Nat.rawCast 1 *
+                            (b ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                          0))))
+                  (Mathlib.Tactic.Ring.Common.mul_congr
+                    (Mathlib.Tactic.Ring.Common.neg_congr
+                      (Mathlib.Tactic.Ring.Common.mul_congr
+                        (Mathlib.Tactic.Ring.Common.atom_pf b rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg (fun _a => b ^ Nat.rawCast 1 * Nat.rawCast 1 = b ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl (b ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf b)) rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg
+                                (fun _a =>
+                                  (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                    (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.Common.add_mul
+                          (Mathlib.Tactic.Ring.Common.mul_add
+                            (Mathlib.Tactic.Ring.Common.mul_pf_left b (Nat.rawCast 1)
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                    (Eq.refl 1)))))
+                            (Mathlib.Tactic.Ring.Common.mul_zero (b ^ Nat.rawCast 1 * Nat.rawCast 1))
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (b ^ Nat.rawCast 1 * ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                                0)))
+                          (Mathlib.Tactic.Ring.Common.zero_mul
+                            ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (b ^ Nat.rawCast 1 * ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                              0))))
+                      (Mathlib.Tactic.Ring.Common.neg_add
+                        (Mathlib.Tactic.Ring.Common.neg_mul b (Nat.rawCast 1)
+                          (Mathlib.Tactic.Ring.Common.neg_mul ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                              (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                (Eq.refl (Int.negOfNat 1))))))
+                        Mathlib.Tactic.Ring.Common.neg_zero))
+                    (Mathlib.Tactic.Ring.Common.mul_congr
+                      (Mathlib.Tactic.Ring.Common.atom_pf (EC2.phaseOf a) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1 = EC2.phaseOf a ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl (EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf a)) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                  (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.add_mul
+                        (Mathlib.Tactic.Ring.Common.mul_add
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left (EC2.phaseOf a) (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                  (Eq.refl 1)))))
+                          (Mathlib.Tactic.Ring.Common.mul_zero (EC2.phaseOf a ^ Nat.rawCast 1 * Nat.rawCast 1))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (EC2.phaseOf a ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                              0)))
+                        (Mathlib.Tactic.Ring.Common.zero_mul
+                          ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf a ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                            0))))
+                    (Mathlib.Tactic.Ring.Common.add_mul
+                      (Mathlib.Tactic.Ring.Common.mul_add
+                        (Mathlib.Tactic.Ring.Common.mul_pf_right (EC2.phaseOf a) (Nat.rawCast 1)
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left b (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_left ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isInt_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1))
+                                    (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                    (Eq.refl (Int.negOfNat 1))))))))
+                        (Mathlib.Tactic.Ring.Common.mul_zero
+                          (b ^ Nat.rawCast 1 *
+                            ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast)))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf a ^ Nat.rawCast 1 *
+                              (b ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                  ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                            0)))
+                      (Mathlib.Tactic.Ring.Common.zero_mul
+                        (EC2.phaseOf a ^ Nat.rawCast 1 *
+                            ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                          0))
+                      (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                        (EC2.phaseOf a ^ Nat.rawCast 1 *
+                            (b ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                          0)))))
+                (Eq.mpr
+                  (id
+                    (congrArg (fun _a => -_a * (EC2.phaseOf a * (starRingEnd ℂ) (EC2.phaseOf a)) = -↑‖b‖)
+                      (EC2.mul_conj_phaseOf b)))
+                  (Eq.mpr (id (congrArg (fun _a => -↑‖b‖ * _a = -↑‖b‖) (EC2.phaseOf_mul_conj a)))
+                    (Eq.mpr (id (congrArg (fun _a => _a = -↑‖b‖) (mul_one (-↑‖b‖)))) (Eq.refl (-↑‖b‖))))))))));
+  have ht23 :=
+    id
+      (Eq.mpr (id (congrArg (fun _a => _a = -↑‖a‖) (EC2.twoQubitMatrix_localConj_phase ρ a b 2 3)))
+        (id
+          (Eq.mpr
+            (id
+              (congrArg (fun _a => EC2.phaseOf b * 1 * _a * (starRingEnd ℂ) (EC2.phaseOf b * EC2.phaseOf a) = -↑‖a‖)
+                ha23))
+            (Eq.mpr
+              (id
+                (congrArg (fun _a => EC2.phaseOf b * 1 * -a * _a = -↑‖a‖)
+                  (map_mul (starRingEnd ℂ) (EC2.phaseOf b) (EC2.phaseOf a))))
+              (Trans.trans
+                (Mathlib.Tactic.Ring.of_eq
+                  (Mathlib.Tactic.Ring.Common.mul_congr
+                    (Mathlib.Tactic.Ring.Common.mul_congr
+                      (Mathlib.Tactic.Ring.Common.mul_congr
+                        (Mathlib.Tactic.Ring.Common.atom_pf (EC2.phaseOf b) rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg
+                                (fun _a =>
+                                  EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1 = EC2.phaseOf b ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl (EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℂ Nat.cast_one))
+                        (Mathlib.Tactic.Ring.Common.add_mul
+                          (Mathlib.Tactic.Ring.Common.mul_add
+                            (Mathlib.Tactic.Ring.Common.mul_pf_left (EC2.phaseOf b) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                  (Eq.refl 1))))
+                            (Mathlib.Tactic.Ring.Common.mul_zero (EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1))
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+                          (Mathlib.Tactic.Ring.Common.zero_mul (Nat.rawCast 1 + 0))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                      (Mathlib.Tactic.Ring.Common.neg_congr
+                        (Mathlib.Tactic.Ring.Common.atom_pf a rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg (fun _a => a ^ Nat.rawCast 1 * Nat.rawCast 1 = a ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl (a ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.Common.neg_add
+                          (Mathlib.Tactic.Ring.Common.neg_mul a (Nat.rawCast 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                              (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                (Eq.refl (Int.negOfNat 1)))))
+                          Mathlib.Tactic.Ring.Common.neg_zero))
+                      (Mathlib.Tactic.Ring.Common.add_mul
+                        (Mathlib.Tactic.Ring.Common.mul_add
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left (EC2.phaseOf b) (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right a (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                (Mathlib.Meta.NormNum.isInt_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                  (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1)) (Eq.refl (Int.negOfNat 1))))))
+                          (Mathlib.Tactic.Ring.Common.mul_zero (EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (EC2.phaseOf b ^ Nat.rawCast 1 * (a ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast) + 0)))
+                        (Mathlib.Tactic.Ring.Common.zero_mul (a ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast + 0))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf b ^ Nat.rawCast 1 * (a ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast) + 0))))
+                    (Mathlib.Tactic.Ring.Common.mul_congr
+                      (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf b)) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                  (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf a)) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                  (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.add_mul
+                        (Mathlib.Tactic.Ring.Common.mul_add
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                  (Eq.refl 1)))))
+                          (Mathlib.Tactic.Ring.Common.mul_zero
+                            ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                              0)))
+                        (Mathlib.Tactic.Ring.Common.zero_mul
+                          ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                            0))))
+                    (Mathlib.Tactic.Ring.Common.add_mul
+                      (Mathlib.Tactic.Ring.Common.mul_add
+                        (Mathlib.Tactic.Ring.Common.mul_pf_left (EC2.phaseOf b) (Nat.rawCast 1)
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left a (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isInt_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1))
+                                    (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                    (Eq.refl (Int.negOfNat 1))))))))
+                        (Mathlib.Tactic.Ring.Common.mul_zero
+                          (EC2.phaseOf b ^ Nat.rawCast 1 * (a ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast)))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf b ^ Nat.rawCast 1 *
+                              (a ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                  ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                            0)))
+                      (Mathlib.Tactic.Ring.Common.zero_mul
+                        ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                            ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                          0))
+                      (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                        (EC2.phaseOf b ^ Nat.rawCast 1 *
+                            (a ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                          0))))
+                  (Mathlib.Tactic.Ring.Common.mul_congr
+                    (Mathlib.Tactic.Ring.Common.neg_congr
+                      (Mathlib.Tactic.Ring.Common.mul_congr
+                        (Mathlib.Tactic.Ring.Common.atom_pf a rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg (fun _a => a ^ Nat.rawCast 1 * Nat.rawCast 1 = a ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl (a ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf a)) rfl
+                          (Eq.mpr
+                            (id
+                              (congrArg
+                                (fun _a =>
+                                  (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                    (starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * _a)
+                                (Eq.symm rfl)))
+                            (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                        (Mathlib.Tactic.Ring.Common.add_mul
+                          (Mathlib.Tactic.Ring.Common.mul_add
+                            (Mathlib.Tactic.Ring.Common.mul_pf_left a (Nat.rawCast 1)
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                    (Eq.refl 1)))))
+                            (Mathlib.Tactic.Ring.Common.mul_zero (a ^ Nat.rawCast 1 * Nat.rawCast 1))
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (a ^ Nat.rawCast 1 * ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                                0)))
+                          (Mathlib.Tactic.Ring.Common.zero_mul
+                            ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (a ^ Nat.rawCast 1 * ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                              0))))
+                      (Mathlib.Tactic.Ring.Common.neg_add
+                        (Mathlib.Tactic.Ring.Common.neg_mul a (Nat.rawCast 1)
+                          (Mathlib.Tactic.Ring.Common.neg_mul ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                              (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                (Eq.refl (Int.negOfNat 1))))))
+                        Mathlib.Tactic.Ring.Common.neg_zero))
+                    (Mathlib.Tactic.Ring.Common.mul_congr
+                      (Mathlib.Tactic.Ring.Common.atom_pf (EC2.phaseOf b) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1 = EC2.phaseOf b ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl (EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.atom_pf ((starRingEnd ℂ) (EC2.phaseOf b)) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                  (starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.add_mul
+                        (Mathlib.Tactic.Ring.Common.mul_add
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left (EC2.phaseOf b) (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                  (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1)
+                                  (Eq.refl 1)))))
+                          (Mathlib.Tactic.Ring.Common.mul_zero (EC2.phaseOf b ^ Nat.rawCast 1 * Nat.rawCast 1))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (EC2.phaseOf b ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                              0)))
+                        (Mathlib.Tactic.Ring.Common.zero_mul
+                          ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf b ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                            0))))
+                    (Mathlib.Tactic.Ring.Common.add_mul
+                      (Mathlib.Tactic.Ring.Common.mul_add
+                        (Mathlib.Tactic.Ring.Common.mul_pf_right (EC2.phaseOf b) (Nat.rawCast 1)
+                          (Mathlib.Tactic.Ring.Common.mul_pf_left a (Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.mul_pf_right ((starRingEnd ℂ) (EC2.phaseOf b)) (Nat.rawCast 1)
+                              (Mathlib.Tactic.Ring.Common.mul_pf_left ((starRingEnd ℂ) (EC2.phaseOf a)) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isInt_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsInt.of_raw ℂ (Int.negOfNat 1))
+                                    (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℂ 1))
+                                    (Eq.refl (Int.negOfNat 1))))))))
+                        (Mathlib.Tactic.Ring.Common.mul_zero
+                          (a ^ Nat.rawCast 1 *
+                            ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast)))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                          (EC2.phaseOf b ^ Nat.rawCast 1 *
+                              (a ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                  ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                            0)))
+                      (Mathlib.Tactic.Ring.Common.zero_mul
+                        (EC2.phaseOf b ^ Nat.rawCast 1 *
+                            ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 * Nat.rawCast 1) +
+                          0))
+                      (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                        (EC2.phaseOf b ^ Nat.rawCast 1 *
+                            (a ^ Nat.rawCast 1 *
+                              ((starRingEnd ℂ) (EC2.phaseOf b) ^ Nat.rawCast 1 *
+                                ((starRingEnd ℂ) (EC2.phaseOf a) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast))) +
+                          0)))))
+                (Eq.mpr
+                  (id
+                    (congrArg (fun _a => -_a * (EC2.phaseOf b * (starRingEnd ℂ) (EC2.phaseOf b)) = -↑‖a‖)
+                      (EC2.mul_conj_phaseOf a)))
+                  (Eq.mpr (id (congrArg (fun _a => -↑‖a‖ * _a = -↑‖a‖) (EC2.phaseOf_mul_conj b)))
+                    (Eq.mpr (id (congrArg (fun _a => _a = -↑‖a‖) (mul_one (-↑‖a‖)))) (Eq.refl (-↑‖a‖))))))))));
+  have hτreal :=
+    EC2.ConcurrenceZeroFace.hermitian4_real_of_upper (EC2.twoQubitMatrix τ)
+      (Matrix.PosSemidef.submatrix (MState.psd τ) EC2.twoQubitIndex).left
+      (Eq.mpr (id (congrArg (fun _a => _a.im = 0) ht01)) (of_eq_true (eq_self 0)))
+      (Eq.mpr (id (congrArg (fun _a => _a.im = 0) ht02)) (of_eq_true (eq_self 0)))
+      (Eq.mpr (id (congrArg (fun _a => _a.im = 0) ht03)) (of_eq_true (eq_self 0)))
+      (Eq.mpr (id (congrArg (fun _a => _a.im = 0) ht12)) (of_eq_true (eq_self 0)))
+      (Eq.mpr (id (congrArg (fun _a => _a.im = 0) ht13))
+        (of_eq_true (Eq.trans (congrFun' (congrArg Eq neg_zero) 0) (eq_self 0))))
+      (Eq.mpr (id (congrArg (fun _a => _a.im = 0) ht23))
+        (of_eq_true (Eq.trans (congrFun' (congrArg Eq neg_zero) 0) (eq_self 0))));
+  have hC := EC2.ConcurrenceZeroFace.concurrence_zero_of_real_antidiagonal τ hτreal ht03 ht12;
+  Eq.mp (congrFun' (congrArg Eq (EC2.concurrence_localConj ρ (EC2.phaseUnitary b) (EC2.phaseUnitary a))) 0) hC
+'EC2.ConcurrenceZeroFace.exists_orthogonal_zero_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceZeroFace.exists_real_zero_face_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConcurrenceZeroFace.concurrence_zero_of_real_antidiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EC2.ConcurrenceZeroFace.concurrence_zero_of_diagonal_marginals_antidiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Exit code: 0
+Duration seconds: 2.668
+Ended UTC: 2026-12-16T04:34:38.148626+00:00

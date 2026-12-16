@@ -1,0 +1,51 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceBloch.olean EC2/ConcurrenceBloch.lean
+EC2/ConcurrenceBloch.lean:54:4: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [canonicalDensity, canonicalFactor, canonicalMass, Matrix.trace, Matrix.diag, Matrix.vecMul, dotProduct,
+    Matrix.conjTranspose_apply, Fin.sum_univ_succ, Complex.star_def, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceBloch.lean:55:23: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [canonicalDensity, canonicalFactor, canonicalMass, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    Matrix.vecMul, dotProduct, Matrix.conjTranspose_apply, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceBloch.lean:66:6: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochA, pauliA, canonicalDensity, canonicalFactor, canonicalA, canonicalMass, Matrix.trace, Matrix.diag,
+    Matrix.mul_apply, Matrix.vecMul, dotProduct, Matrix.conjTranspose_apply, Fin.sum_univ_succ, Complex.mul_re,
+    Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceBloch.lean:76:6: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochB, pauliB, canonicalDensity, canonicalFactor, canonicalB, canonicalMass, Matrix.trace, Matrix.diag,
+    Matrix.mul_apply, Matrix.vecMul, dotProduct, Matrix.conjTranspose_apply, Fin.sum_univ_succ, Complex.mul_re,
+    Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceBloch.lean:90:6: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [correlation, pauliA, pauliB, canonicalDensity, canonicalFactor, canonicalMass, Matrix.trace,
+    Matrix.diag, Matrix.mul_apply, Matrix.vecMul, dotProduct, Matrix.conjTranspose_apply, Fin.sum_univ_succ,
+    Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceBloch.lean:102:48: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EC2/ConcurrenceBloch.lean:102:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Exit code: 0

@@ -1,0 +1,22 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceKernelFace.olean EC2/ConcurrenceKernelFace.lean
+EC2/ConcurrenceKernelFace.lean:62:5: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EC2/ConcurrenceKernelFace.lean:71:4: warning: This simp argument is unused:
+  Complex.mul_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, Matrix.mulVec, Fintype.sum_prod_type, Fin.sum_univ_two, Complex.mul_im, ← hstar] at hpos
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceKernelFace.lean:71:20: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, Matrix.mulVec, Fintype.sum_prod_type, Fin.sum_univ_two, Complex.mul_re, ← hstar] at hpos
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

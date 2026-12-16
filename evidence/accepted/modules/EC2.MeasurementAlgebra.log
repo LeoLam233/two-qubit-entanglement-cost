@@ -1,0 +1,18 @@
++ lean -j2 -o ../olean/EC2/MeasurementAlgebra.olean EC2/MeasurementAlgebra.lean
+EC2/MeasurementAlgebra.lean:32:57: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dot3, Pauli.zAxis, marginalBlochA, blochA, twoQubitMatrix, twoQubitIndex, pauliA,
+    measurementProbability, Matrix.trace, Matrix.diag, Matrix.mul_apply, Fin.sum_univ_succ, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/MeasurementAlgebra.lean:41:57: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dot3, Pauli.zAxis, marginalBlochB, blochB, twoQubitMatrix, twoQubitIndex, pauliB,
+    measurementProbability, Matrix.trace, Matrix.diag, Matrix.mul_apply, Fin.sum_univ_succ, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

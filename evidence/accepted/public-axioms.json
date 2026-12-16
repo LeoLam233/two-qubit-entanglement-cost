@@ -1,0 +1,4640 @@
+{
+  "EC2.BalancedMeasurement.abs_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.BalancedMeasurement.p00": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.BalancedMeasurement.p01": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.BalancedMeasurement.p10": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.BalancedMeasurement.p11": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Chord.hull_extreme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.arbitrary_partner_additivity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.balanced_block_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.balanced_cancellation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.balanced_endpoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.bloch_decomposition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.block_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.block_hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.canonical_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.canonical_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.canonical_on_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.compatible_phases": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.density_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.entanglement_cost_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.entanglement_cost_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.entanglement_cost_real_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.finite_slice_reduction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.fixedSlice_hull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.fixed_axis_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.formation_inf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.formation_tensor_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.gap_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.general_block_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.log_norm_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.measurement_chain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.operational_regularization": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.orderedRoots_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.padding": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.pauli_y_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.phase_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.physical_AB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.physical_aux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.physical_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.positive_maximizer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.positive_measurement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.pure_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.real_state_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.real_state_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.regularized_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.roots_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.signedSpin_mat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.signedSpin_real_symmetric": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.signed_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.spectral_readback": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.split_balance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.split_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.strong_superadditivity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.tensorPowerStrong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.transverse_max": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.transverse_z_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.von_neumann_bits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.wBits_strict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Closed.zero_face_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceAlgebra.canonical_spin_flip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceAlgebra.product_kernel_characteristic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceAlgebra.product_kernel_quadratic_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceAlgebra.product_kernel_root_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceAlgebra.spinFlipJ_squared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceAlgebra.traceless_four_concurrence_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceBloch.canonicalDensity_blochA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceBloch.canonicalDensity_blochB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceBloch.canonicalDensity_correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceBloch.canonicalDensity_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceBloch.canonical_correlation_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceBloch.canonical_fixed_axes_correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceCompact.continuous_dot_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceCompact.correlationValue_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceCompact.exists_maximal_unit_correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceCompact.transverseUnits_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceCompact.transverseUnits_nonempty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.asEuclidean_norm_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.canonical_concurrence_le_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.common_perpendicular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.coord_sq_le_sqLength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.corrections_vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.cross3_perp_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.cross3_perp_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.diagAction_dot_comm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.diagAction_normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.diagAction_sqLength_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.dot3_comm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.dot3_div_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.dot3_div_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.dot3_eq_dotProduct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.exists_unit_perpendicular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.fixed_axes_canonical_abs_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.fixed_axes_canonical_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.fixed_axes_diagonal_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.normalize_perp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.normalize_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.sqLength_div": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.sqLength_eq_one_iff_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.sqLength_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.sqLength_pos_of_coord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.transverse_gauge_attains": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.transverse_gauge_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.transverse_parallel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.unit_coord_abs_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceGeometry.unit_correlation_bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductKernel.density_blochA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductKernel.density_blochB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductKernel.density_correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductKernel.density_correlation_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductKernel.fixed_axes_correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductVector.complex_quadratic_has_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductVector.exists_nonzero_singular_combination": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductVector.singular_nonzero_is_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceProductVector.two_dimensional_span_contains_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.all_rank_fixedSlice_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.all_zero_signs_preserved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.augmentedConstraints_eq_zero_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.blochA_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.blochB_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.concurrence_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.concurrence_sliceState": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.conj_injective_of_leftInverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_hermitianSpinFlip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_hermitianTranspose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_hermitian_lin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_hermitian_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_qubitHermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_signCoordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_sliceEqualities": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_sliceWitness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_spectralConcurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.continuous_woottersRoot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.convexOn_spectralConcurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.convex_fixedSlice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.endpoint_convex_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_affine_nonnegative_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_feasible_supported_perturbation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_nonzero_hermitian_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_nonzero_hermitian_kernel_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_nonzero_supported_perturbation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_positive_identity_perturbation_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_positive_supported_perturbation_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_rank_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_rank_le_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.exists_slice_sign_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.finrank_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.fixedSlice_bound_of_terminals": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.fixedSlice_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.fixedSlice_zero_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.gram_extendColumns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.hermitian_add_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.hermitian_entry_conj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.isClosed_fixedSlice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.isCompact_fixedSlice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.mem_fixedSlice_of_axes_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.not_extreme_of_fullRank_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.qubitHermitian_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.qubitHermitian_mat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.qubitHermitian_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.qubitHermitian_sliceState": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.qubitIndexEquiv_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.sliceState.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.sliceState_axisA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.sliceState_axisB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.sliceState_qubitHermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.sliceState_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.spectralSupport_card": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.spectralSupport_conj_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.spectralSupport_factorization": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.spectralSupport_leftInverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.spectralSupport_sqrt_ne_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceReduction.twoQubitMatrix_sliceState": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.concurrence_zero_of_diagonal_marginals_antidiagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.concurrence_zero_of_real_antidiagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.exists_orthogonal_zero_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.exists_real_zero_determinant_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.exists_real_zero_face_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.flattenPair_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.hadamard4_entry_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.hadamard4_mul_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.hadamard_diagonal_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.hermitian4_real_of_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.index_flattenPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.realFactorKet.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.realFactorKet_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.realPart_posSemidef": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.realSpinJ_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.realSpinJ_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.spin_trace_zero_of_antidiagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConcurrenceZeroFace.sum_flattenPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Consequences.finite_tensor_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Consequences.operational_cost_of_regularization": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Consequences.regularized_tensor_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Consequences.tensor_cost_div_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.convexOn_roof": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.convex_lower_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.exists_cost_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.mem_values_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.roof_finite_jensen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.roof_le_of_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.roof_le_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.roof_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.strong_superadditivity_of_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.sum_mem_values": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.values_bddBelow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.values_nonempty_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ConvexRoof.values_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.balanced_classical_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.balanced_qubit_rectangular_entropy_nats": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.balanced_rectangular_entropy_nats": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_directSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_eq_neg_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_equal_directSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_le_from_hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_normalize_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_of_nonneg_mass_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.entropy_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.four_block_entropy_of_hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gap_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gap_props": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramEntropy.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramEntropy_decomposition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramEntropy_reindex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramMass.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramMass_reindex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramSpectrum.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramSpectrum_fromBlocks_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramSpectrum_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramSpectrum_sum_fromBlocks_offDiagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramSpectrum_sum_fromBlocks_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gramSpectrum_sum_reindex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.gram_reindex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hanner_logarithmic_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivAt_logSpectralNorm_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivAt_moment_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivAt_rpow_half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivAt_spectralNorm_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivAt_w'": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivAt_wNats": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivWithinAt_abs_rpow_self": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivWithinAt_abs_rpow_self_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivWithinAt_hanner_entropy_rhs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.hasDerivWithinAt_hanner_rhs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.logGap_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.logGap_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.mass_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.moment_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.negMulLog_half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.qubitSumEquiv_symm_inl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.qubitSumEquiv_symm_inr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.rectSchattenNorm_rpow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.reindex_qubitSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.right_derivative_le_of_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.spectralNorm_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.spectralNorm_two_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.sum_function_eigenvalues_eq_roots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.sum_function_eigenvalues_fromBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wBits_convexOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wBits_monotoneOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wBits_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wBits_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wNats_convexOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wNats_monotoneOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wNats_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wNats_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.wNats_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.weightedGramEntropy.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Entropy.weightedGramEntropy_reindex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.EoF_eq_formationPureCostNats": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.align": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.bures_le_sqrt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.diff_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.distance_triangle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.error_equivalence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.hht25": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.hht_error_equivalence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.hht_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.mass_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.mass_entries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.mass_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.mass_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.mass_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.mass_unitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.positive_diff_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.product_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.rootFidelity_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.rootFidelity_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.rotate_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.sqrt_trace_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.trDistance_le_bures": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.trDistance_le_hht": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.trace_cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Error.upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Factors.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Factors.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Factors.log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Factors.root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Factors.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.endpoints": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.line_herm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.shear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.Regular.swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.absPow_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.ae_no_roots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.affine_intervals": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.arcBound_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.arc_continuous_seq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.arc_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.arc_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.baseMass_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.both.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.both_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.both_neg_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.both_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.both_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.both_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.both_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.cap_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.cap_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.cap_meas": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.cap_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.cap_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.cap_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.cap_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.charpoly_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.corner_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.curve.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.curve_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.curve_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.curve_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.curve_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.det_line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.det_shift_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.dilation_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.dilation_mag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.dilation_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.dilation_stat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.dilation_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.edge.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.edge_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.edge_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.edge_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.eig_ne_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.embed_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.embed_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.endPair.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.endPair_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.endPair_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.endPair_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.endpoint.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.endpoint_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.endpoint_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.ends.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.ends_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.ends_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.even_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.factors_exist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.factors_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_bound_posside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_one_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_one_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_one_posside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_one_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_sum_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_unit_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.first_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.fst_nonzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.halfCurve.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.halfCurve_ends": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.halfCurve_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.halfCurve_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.hermitian_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.hermitian_factors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.hermitian_hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.inverse_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.jump.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.jump_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.jump_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.jump_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.jump_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.jump_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.kappa_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.liftMass_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.logAt_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.logAt_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.logAt_neg_arg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.logAt_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.log_imag_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.mag.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.mag_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.mag_embed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.magnitude_pow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.measurable_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.measurable_logAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.measurable_second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.moment_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.moment_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.moment_fst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.moment_snd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.moment_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.normalization_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.oddPow_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.oddPow_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.oddPow_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.oddPow_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.perturb_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.perturb_entries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.perturb_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.perturb_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.plane.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.plane_line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.plane_meas": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.plane_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.plane_projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.plane_shear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.plane_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.potential.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.potential_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.potential_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.power_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.product_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.profile.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.profile_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.radial_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.radial_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.radial_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.radius_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.radius_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.real_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.real_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.real_spectral_factors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.rect_hanner_nonempty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.rect_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.regular_hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.rise_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.scalar_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.scalar_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.scalar_hom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.scalar_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_one_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_sum_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_sum_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_unit_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.second_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.shift_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.slopeQ_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.slope_projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.small_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.snd_nonzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.square_stat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.stat.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.stat_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.stat_embed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.stat_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.stat_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.step_arc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.step_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.step_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.strip_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.supporting_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.tangent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.unitDir_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Hanner.weighted.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.FiniteLOCC.bell_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.FiniteLOCC.brecOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.FiniteLOCC.formation_le_bells": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.FiniteLOCC.preserves_posSemidef": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.FiniteLOCC.preserves_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.FiniteLOCC.rank_decomp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.RankDecomp.formation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.RankDecomp.relabel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.RankDecomp.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.RankDecomp.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.achievable_above": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.achievable_formation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.achievable_ge_formation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.achievable_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.aliceK_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.alice_kraus_complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.alice_many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.alice_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.averageNats.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.averageNats_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.average_sqrt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.bellPairs_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.bell_mes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.bell_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.bell_tensor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.bob_kraus_complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.bob_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.ceil_rate_tendsto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.code_branch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.complete_kraus_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.conditional_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.continuous_distance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.cost_ge_formation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.cost_le_formation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.cost_of_strong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.cutoff_variance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.devSq_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.devSq_prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.direct_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.discarded_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.dispersion.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.dispersion_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.dispersion_partner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.distance_mixture_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.ensemble_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.entanglementCost_eq_formationBits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.entanglementCost_eq_of_formation_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.entanglementCost_le_of_achievable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.entropy_le_log_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.entropy_tangent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.errorMass_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.errorMass_variance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.eventually_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.factor_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.isometry_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.limitRate_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.limitRate_least": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.matrixWeight_unitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.mes_grouped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.one_shot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.optimal_rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.outer_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.outer_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.outer_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.phase_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.phase_conj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.phase_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.prepare_factored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.prepare_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.pure_distance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.reachable.limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.regularization_of_strong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.row_decomposition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.row_mask_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.scale_conj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.scale_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.single_bob": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.spectrum_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.survive_card": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.survive_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.tensor_dispersion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.tensor_lower_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trDistance_AB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trDistance_aux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trDistance_eq_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trDistance_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trDistance_open_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trDistance_relabel_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trDistance_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.traceNorm_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.traceNorm_outer_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.traceNorm_relabel_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.traceNorm_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.trace_gram_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.truncate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twirl_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twirl_isometry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twirl_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twirl_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twoTolerance.limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twoTolerance_converse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twoTolerance_direct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.twoTolerance_least": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.uniform_converse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.weight_dot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Operational.weight_unitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.coordinates_observable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.det_unitary_conjugate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.exists_axis_measurement_basis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.exists_axis_unitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_determinant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_squared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.observable_zAxis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_dot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_inverse'": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Pauli.rotation_sqLength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.H_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.J_adj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.J_transpose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.MaximalTurn.diag_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.MaximalTurn.diag_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.MaximalTurn.off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.MaximalTurn.pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.arc_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.charpoly_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.column_sum_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.columns_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.columns_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.common_ensemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.common_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.complexify_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.complexify_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.diag_after_takagi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.entropy_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.equalize_signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.exists_maximal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.formation_of_common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.formula_of_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.gram_unitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.hollow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.hollow_complex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.homogeneous_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.linear_term_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.mean_rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.min_diag_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.mixed_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.norm_lin_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.norm_sum_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.pair_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.pair_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.pair_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.pair_symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.phase_align": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.plane.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.plane_col_i": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.plane_col_j": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.plane_col_k": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.plane_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.polygon_phases": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.pure_marginal_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.pure_roots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.raw_spectrum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.realGram_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.realGram_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.realGram_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.real_diag_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.root_spectrum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.roots_of_trace_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.sandwich_charpoly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.spectral_le_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.spin_flip_mat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.sqrt_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.sum_pair_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.sum_positive_excess_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.takagi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.takagi_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_diag_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_i": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_j": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_k": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.turn_symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.unitary_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.unitary_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.walsh_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.walsh_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.wt_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.wt_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.Wootters.wt_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.arbitrary_partner_additivity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.balanced_complex_rectangular_block_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.blockEnsemble.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.blockEnsemble_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.blockEnsemble_cost_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.blockEnsemble_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.blockEnsemble_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.canonicalMass_eq_one_of_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.canonicalState.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.canonicalState_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.canonical_fixed_axis_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.coefficientMatrix_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.complex_rectangular_hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.componentWeight_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_canonical_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_finite_jensen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_le_gram_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_le_twice_coherence_of_zero_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_pure_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_traceLeft_le_column_determinants": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.concurrence_zero_fixed_axis_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.conditionalEnsemble.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.conditionalEnsemble_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.conditionalKet.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.conj_phaseOf_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.continuous_formation_twoQubit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.convex_roof_finite_jensen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.convex_roof_le_any_ensemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.convex_roof_le_quantumRoof": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.convex_roof_unitary_invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.convex_roof_unitary_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.correlation_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.density_mem_pureMatrix_domain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.distance_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.distance_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.distance_symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.distance_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.dot3_ext": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.dual_unitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.entanglement_cost_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.entanglement_cost_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.entanglement_cost_real_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.entropyBits_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.entropyBits_prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.entropyBits_uConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_antidiagonal_phases": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_balanced_maximizing_measurement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_local_unitary_kernel_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_marginal_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_nonnegative_antidiagonal_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_pure_ensemble_average_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_pure_ensemble_formationBits_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.exists_qubit_row_alignment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixedSlice_rank_two_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_axis_bound_of_fixed_z": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_axis_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_axis_concurrence_closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_axis_concurrence_of_canonical_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_axis_concurrence_zero_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_axis_concurrence_zero_diagonal_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_z_axis_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_z_axis_concurrence_nonnegative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.fixed_z_bound_of_nonnegative_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_AB_qubitBasisKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_aux_qubitBasisKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_auxiliary_le_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_finite_jensen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_le_pure_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_lower_bound_over_pure_ensembles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_partner_additivity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_partner_additivity_of_strong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_partner_lower_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_partner_subadditivity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_tensorPowerSucc_of_strong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_tensorPower_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationBits_tensorPower_of_strong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationPureCostNats.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formationPureCostNats_mk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.formation_tensor_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.general_block_entropy_of_hanner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.gramMass_eq_matrixWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.gramState_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.gramState_hermitian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.gramState_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.gram_two_row_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.hermitianEntropy_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.inverse_local_unitary_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.joint_probabilities_balanced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ketOfMatrix.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ketOfMatrix_coefficientMatrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.le_transverseBound_of_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.localConj_phase_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.localConj_phase_marginalA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.localConj_phase_marginalB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAB_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAB_partnerProduct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAB_qubitBasisChange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAux_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAux_partnerProduct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAux_qubitBasisChange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAxisA_localConj_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAxisB_localConj_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalAxis_rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalBlochA_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginalBlochB_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginal_expectation_left_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.marginal_expectation_right_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.matrixBlock_weight_eq_AB_probability": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.matrixWeight_eq_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.matrixWeight_ne_zero_exists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.matrixWeight_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.matrixWeight_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.matrix_traceLeft_local_conj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.matrix_traceRight_local_conj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.measurementProbability_balanced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.measurementProbability_joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.measurementProbability_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.measurementProbability_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.measurementProbability_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.measurementProbability_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.mixture_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.mul_conj_phaseOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.norm_phaseOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.normalize_gram_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.normalize_product_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.normalized_block_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.normalized_formationBits_tensorPowerSucc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.operational_cost_eq_formationBits_of_regularization": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.optimal_common_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.ordered_wootters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.partnerEnsemble_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.partnerEnsemble_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.partnerEnsemble_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.partnerKet_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.partnerProduct_traceRight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pauli_expectation_joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pauli_expectation_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pauli_expectation_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.phaseConcurrence_mk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.phaseOf_mul_conj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.phaseOf_of_norm_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.phaseUnitary_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.phaseUnitary_rotation_zAxis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.physicalFlip_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.product_kernel_coherence_le_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pureConcurrence_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pureConcurrence_phase_invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pureConcurrence_unitaryKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pureMatrix_domain_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_average_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_average_reindex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_entropy_bound_of_balanced_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_entropy_bound_of_qubit_measurement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_entropy_from_fixed_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_entropy_localUnitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_entropy_qubitBasisKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_partnerKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_qubitBasisKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.pure_unitaryKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.qCopiesNonempty": [
+    "propext"
+  ],
+  "EC2.qCopies_card": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.quantumRoof_eq_convex_roof": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.quantumRoof_le_convex_roof": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.quantumRoof_le_pure_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.quantumRoof_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.quantum_strong_superadditivity_of_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.qubitCoefficient_unitaryKet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.qubitCompletion_first_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.qubitCompletion_second_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.rank_le_two_exists_local_kernel_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.rank_le_two_product_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.rank_localConj_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.rank_two_fixed_axis_concurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.regroup_qubitBasisChange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.relabel_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.relabel_uConj_of_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.rootStat_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.rootStat_pad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.rootStat_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.stateEntropy_eq_hermitianEntropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.state_diagonal_im_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.state_product_kernel_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.state_zero_column_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.strong_superadditivity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.strong_superadditivity_from_fixed_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.strong_superadditivity_of_pure_entropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.subspace_contains_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.sum_matrixBlock_weights": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.tensorPowerStrong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.tensor_conjugation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.traceLeft_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.traceLeft_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.traceRight_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.traceRight_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.trace_conjugate_pairing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.trace_unitary_expectation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseBound_attained": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseBound_localConj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseBound_localConj_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseBound_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseBound_sliceState": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseBound_zAxis_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseValues_bddAbove": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverseValues_nonempty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.transverse_correlation_zAxis_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.twoQubitMatrix_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.twoQubitMatrix_localConj_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.twoQubitMatrix_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.uConj_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.uConj_diagonal_zero_of_kernel_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.uConj_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.uConj_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.unitaryEnsemble_mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.unitaryKet_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.unitaryKet_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.unitaryKet_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.unitary_det_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.unitary_mulVec_norm_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.unitary_traceNorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.vectorWeight_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.vectorWeight_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weightedBlockEntropy.congr_simp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weightedBlockEntropy_eq_spectral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weightedBlockEntropy_eq_weightedGramEntropy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weightedBlockEntropy_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weightedBlockEntropy_of_zero_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weightedBlockEntropy_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weighted_conditionalKet_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.weighted_conditional_pureConcurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.wootters_formation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.wootters_spectral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "EC2.zero_has_every_unit_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,0 +1,29 @@
++ lean -j2 -o ../olean/EC2/Measurements.olean EC2/Measurements.lean
+EC2/Measurements.lean:17:0: warning: automatically included section variable(s) unused in theorem `EC2.vectorWeight_nonneg`:
+  [DecidableEq d]
+  [Nonempty d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq d] [Nonempty d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/Measurements.lean:20:0: warning: automatically included section variable(s) unused in theorem `EC2.vectorWeight_pos`:
+  [DecidableEq d]
+  [Nonempty d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq d] [Nonempty d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/Measurements.lean:56:0: warning: automatically included section variable(s) unused in theorem `EC2.componentWeight_sum`:
+  [DecidableEq d]
+  [Nonempty d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq d] [Nonempty d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/Measurements.lean:136:31: warning: Variable name `hcol1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcol1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit code: 0

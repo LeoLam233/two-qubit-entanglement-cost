@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/BlockEnsemble.olean EC2/BlockEnsemble.lean
+Exit code: 0

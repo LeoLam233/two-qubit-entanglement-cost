@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceZeroFacePhase.olean EC2/ConcurrenceZeroFacePhase.lean
+Exit code: 0

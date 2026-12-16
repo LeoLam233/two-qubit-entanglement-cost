@@ -1,0 +1,1393 @@
+declaration	module	source	line	source_form	selected_readback	paper_map	origin	kernel_start	kernel_end	type_start	type_end	explicit_start	explicit_end	axioms_start	axioms_end
+EC2.BalancedMeasurement.abs_le_one	EC2.MeasurementBalance	EC2/MeasurementBalance.lean	65	public	no	no	upstream	4	47	3	4	3	46	3	3
+EC2.BalancedMeasurement.p00	EC2.MeasurementBalance	EC2/MeasurementBalance.lean		other	no	no	upstream	50	110	5	6	47	107	4	4
+EC2.BalancedMeasurement.p01	EC2.MeasurementBalance	EC2/MeasurementBalance.lean		other	no	no	upstream	113	173	7	8	108	168	5	5
+EC2.BalancedMeasurement.p10	EC2.MeasurementBalance	EC2/MeasurementBalance.lean		other	no	no	upstream	176	236	9	10	169	229	6	6
+EC2.BalancedMeasurement.p11	EC2.MeasurementBalance	EC2/MeasurementBalance.lean		other	no	no	upstream	239	299	11	12	230	290	7	7
+EC2.Chord.hull_extreme	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	102	public	yes	yes	added	302	381	13	14	291	370	8	8
+EC2.Closed.arbitrary_partner_additivity	EC2.ClosedCore	EC2/ClosedCore.lean	74	public	yes	yes	added	384	431	15	18	371	418	9	9
+EC2.Closed.balanced_block_entropy	EC2.ClosedCore	EC2/ClosedCore.lean	23	public	yes	yes	added	434	534	19	27	419	520	10	10
+EC2.Closed.balanced_cancellation	EC2.Semantics	EC2/Semantics.lean	90	public	yes	yes	added	537	612	28	34	521	596	11	11
+EC2.Closed.balanced_endpoint	EC2.BlockExact	EC2/BlockExact.lean	113	public	yes	yes	added	615	719	35	44	597	702	12	12
+EC2.Closed.bloch_decomposition	EC2.BlochReadback	EC2/BlochReadback.lean	92	public	yes	yes	added	722	815	45	53	703	796	13	13
+EC2.Closed.bloch_decomposition._abel_1_4	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	818	980						
+EC2.Closed.block_derivative	EC2.BlockExact	EC2/BlockExact.lean	64	public	yes	yes	added	983	1103	54	64	797	917	14	14
+EC2.Closed.block_hanner	EC2.BlockExact	EC2/BlockExact.lean	35	public	yes	yes	added	1106	1144	65	74	918	956	15	15
+EC2.Closed.block_hanner._simp_1_1	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	1147	1164						
+EC2.Closed.canonical_concurrence	EC2.CanonicalExact	EC2/CanonicalExact.lean	40	public	yes	yes	added	1167	1212	75	81	957	1002	16	16
+EC2.Closed.canonical_form	EC2.CanonicalForm	EC2/CanonicalForm.lean	98	public	yes	yes	added	1215	1339	82	90	1003	1127	17	17
+EC2.Closed.canonical_on_face	EC2.CanonicalForm	EC2/CanonicalForm.lean	69	public	yes	no	added	1342	1419	91	100	1128	1205	18	18
+EC2.Closed.cart.eq_1	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	1422	1427						
+EC2.Closed.compatible_phases	EC2.CanonicalForm	EC2/CanonicalForm.lean	14	public	yes	yes	added	1430	1496	101	106	1206	1272	19	19
+EC2.Closed.density_iff	EC2.Semantics	EC2/Semantics.lean	19	public	yes	yes	added	1499	1505	107	108	1273	1280	20	20
+EC2.Closed.entanglement_cost_finite	EC2.Closed	EC2/Closed.lean	15	public	yes	yes	added	1508	1517	109	109	1281	1290	21	21
+EC2.Closed.entanglement_cost_formula	EC2.Closed	EC2/Closed.lean	11	public	yes	yes	added	1520	1529	110	111	1291	1300	22	22
+EC2.Closed.entanglement_cost_real_formula	EC2.Closed	EC2/Closed.lean	19	public	yes	yes	added	1532	1541	112	113	1301	1310	23	23
+EC2.Closed.finite_slice_reduction	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	156	public	yes	yes	added	1544	2594	114	124	1311	2361	24	24
+EC2.Closed.fixedSlice_hull	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	149	public	yes	yes	added	2597	2843	125	126	2362	2608	25	25
+EC2.Closed.fixed_axis_concurrence	EC2.ClosedCore	EC2/ClosedCore.lean	49	public	yes	yes	added	2846	2858	127	129	2609	2621	26	26
+EC2.Closed.formation_inf	EC2.Semantics	EC2/Semantics.lean	34	public	yes	yes	added	2861	2901	130	134	2622	2662	27	27
+EC2.Closed.formation_tensor_power	EC2.ClosedCore	EC2/ClosedCore.lean	83	public	yes	yes	added	2904	2942	135	136	2663	2701	28	28
+EC2.Closed.gap_two	EC2.CanonicalExact	EC2/CanonicalExact.lean	14	public	yes	yes	added	2945	3087	137	145	2702	2844	29	29
+EC2.Closed.general_block_entropy	EC2.ClosedCore	EC2/ClosedCore.lean	38	public	yes	yes	added	3090	3142	146	153	2845	2898	30	30
+EC2.Closed.hanner	EC2.BlockExact	EC2/BlockExact.lean	14	public	yes	yes	added	3145	3180	154	159	2899	2934	31	31
+EC2.Closed.log_norm_derivative	EC2.BlockExact	EC2/BlockExact.lean	48	public	yes	yes	added	3183	3283	160	163	2935	3035	32	32
+EC2.Closed.log_norm_derivative._simp_1_1	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	3286	3292						
+EC2.Closed.log_norm_derivative._simp_1_2	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	3295	3301						
+EC2.Closed.log_norm_derivative._simp_1_3	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	3304	3310						
+EC2.Closed.log_norm_derivative._simp_1_4	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	3313	3319						
+EC2.Closed.log_norm_derivative._simp_1_5	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	3322	3343						
+EC2.Closed.log_norm_derivative._simp_1_6	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	3346	3364						
+EC2.Closed.log_norm_derivative._simp_1_7	EC2.BlockExact	EC2/BlockExact.lean		other	no	no	added	3367	3381						
+EC2.Closed.measurement_chain	EC2.MeasurementExact	EC2/MeasurementExact.lean	50	public	yes	yes	added	3384	3585	164	175	3036	3238	33	33
+EC2.Closed.operational_regularization	EC2.Closed	EC2/Closed.lean	7	public	yes	yes	added	3588	3588	176	176	3239	3239	34	34
+EC2.Closed.orderedRoots._proof_1	EC2.SpectralReadback	EC2/SpectralReadback.lean		other	no	no	added	3591	3593						
+EC2.Closed.orderedRoots.eq_1	EC2.SpectralReadback	EC2/SpectralReadback.lean		other	no	no	added	3596	3627						
+EC2.Closed.orderedRoots_eq	EC2.SpectralReadback	EC2/SpectralReadback.lean	19	public	yes	yes	added	3630	3699	177	181	3240	3309	35	35
+EC2.Closed.orderedRoots_eq._simp_1_2	EC2.SpectralReadback	EC2/SpectralReadback.lean		other	no	no	added	3702	3704						
+EC2.Closed.padding	EC2.BlockExact	EC2/BlockExact.lean	20	public	yes	yes	added	3707	3722	182	184	3310	3325	36	36
+EC2.Closed.pauli.eq_1	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	3725	3726						
+EC2.Closed.pauli_y_pair	EC2.Semantics	EC2/Semantics.lean	64	public	yes	yes	added	3729	3743	185	187	3326	3340	37	37
+EC2.Closed.phase_rows	EC2.CanonicalForm	EC2/CanonicalForm.lean	51	public	yes	no	added	3746	3846	188	196	3341	3441	38	38
+EC2.Closed.physical_AB	EC2.Semantics	EC2/Semantics.lean	51	public	yes	yes	added	3849	3899	197	199	3442	3493	39	39
+EC2.Closed.physical_aux	EC2.Semantics	EC2/Semantics.lean	55	public	yes	yes	added	3902	3950	200	202	3494	3543	40	40
+EC2.Closed.physical_product	EC2.Semantics	EC2/Semantics.lean	59	public	yes	yes	added	3953	4003	203	205	3544	3595	41	41
+EC2.Closed.positive_maximizer	EC2.MeasurementExact	EC2/MeasurementExact.lean	10	public	yes	yes	added	4006	4040	206	212	3596	3630	42	42
+EC2.Closed.positive_measurement	EC2.MeasurementExact	EC2/MeasurementExact.lean	22	public	yes	yes	added	4043	4118	213	215	3631	3706	43	43
+EC2.Closed.pure_entropy	EC2.ClosedCore	EC2/ClosedCore.lean	61	public	yes	yes	added	4121	4208	216	219	3707	3794	44	44
+EC2.Closed.real_state_concurrence	EC2.RealRoot	EC2/RealRoot.lean	54	public	yes	yes	added	4211	4277	220	224	3795	3861	45	45
+EC2.Closed.real_state_concurrence._simp_1_2	EC2.RealRoot	EC2/RealRoot.lean		other	no	no	added	4280	4282						
+EC2.Closed.real_state_root	EC2.RealRoot	EC2/RealRoot.lean	20	public	yes	yes	added	4285	4309	225	228	3862	3886	46	46
+EC2.Closed.regularized_limit	EC2.ClosedCore	EC2/ClosedCore.lean	87	public	yes	yes	added	4312	4343	229	231	3887	3918	47	47
+EC2.Closed.roots_unique	EC2.SpectralReadback	EC2/SpectralReadback.lean	39	public	yes	yes	added	4346	4415	232	236	3919	3988	48	48
+EC2.Closed.signedSpin_mat	EC2.RealRoot	EC2/RealRoot.lean	15	public	yes	no	added	4418	4507	237	240	3989	4078	49	49
+EC2.Closed.signedSpin_real_symmetric	EC2.SpectralReadback	EC2/SpectralReadback.lean	72	public	yes	yes	added	4510	4554	241	244	4079	4123	50	50
+EC2.Closed.signed_trace	EC2.RealRoot	EC2/RealRoot.lean	45	public	yes	no	added	4557	4609	245	246	4124	4176	51	51
+EC2.Closed.spectral_readback	EC2.SpectralReadback	EC2/SpectralReadback.lean	50	public	yes	yes	added	4612	4682	247	258	4177	4247	52	52
+EC2.Closed.split_balance	EC2.BlockExact	EC2/BlockExact.lean	90	public	yes	yes	added	4685	4735	259	270	4248	4298	53	53
+EC2.Closed.split_entropy	EC2.BlockExact	EC2/BlockExact.lean	76	public	yes	yes	added	4738	4780	271	280	4299	4341	54	54
+EC2.Closed.strong_superadditivity	EC2.ClosedCore	EC2/ClosedCore.lean	69	public	yes	yes	added	4783	4836	281	283	4342	4395	55	55
+EC2.Closed.tensorPowerStrong	EC2.ClosedCore	EC2/ClosedCore.lean	80	public	yes	no	added	4839	4839	284	284	4396	4396	56	56
+EC2.Closed.transverse_max	EC2.Semantics	EC2/Semantics.lean	72	public	yes	yes	added	4842	4852	285	286	4397	4407	57	57
+EC2.Closed.transverse_z_exact	EC2.CanonicalExact	EC2/CanonicalExact.lean	79	public	yes	yes	added	4855	4918	287	288	4408	4471	58	58
+EC2.Closed.von_neumann_bits	EC2.Semantics	EC2/Semantics.lean	30	public	yes	yes	added	4921	4946	289	290	4472	4498	59	59
+EC2.Closed.wBits_strict	EC2.Semantics	EC2/Semantics.lean	77	public	yes	yes	added	4949	4951	291	291	4499	4501	60	60
+EC2.Closed.zero_face_form	EC2.CanonicalForm	EC2/CanonicalForm.lean	107	public	yes	yes	added	4954	5156	292	302	4502	4704	61	61
+EC2.ConcurrenceAlgebra.canonicalFactor.eq_1	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean		other	no	no	upstream	5159	5215						
+EC2.ConcurrenceAlgebra.canonical_spin_flip	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean	49	public	yes	yes	upstream	5218	5304	303	306	4705	4791	62	62
+EC2.ConcurrenceAlgebra.productKernelMatrix.eq_1	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean		other	no	no	upstream	5307	5372						
+EC2.ConcurrenceAlgebra.product_kernel_characteristic	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean	68	public	no	no	upstream	5375	5441	307	312	4792	4858	63	63
+EC2.ConcurrenceAlgebra.product_kernel_quadratic_factor	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean	83	public	no	no	upstream	5444	5482	313	315	4859	4897	64	64
+EC2.ConcurrenceAlgebra.product_kernel_root_difference	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean	96	public	no	no	upstream	5485	5509	316	317	4898	4922	65	65
+EC2.ConcurrenceAlgebra.spinFlipJ.eq_1	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean		other	no	no	upstream	5512	5587						
+EC2.ConcurrenceAlgebra.spinFlipJ_squared	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean	36	public	no	no	upstream	5590	5607	318	318	4923	4940	66	66
+EC2.ConcurrenceAlgebra.traceless_four_concurrence_zero	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean	109	public	no	no	upstream	5610	5669	319	320	4941	5001	67	67
+EC2.ConcurrenceAlgebra.transposeSpinFlip.eq_1	EC2.ConcurrenceAlgebra	EC2/ConcurrenceAlgebra.lean		other	no	no	upstream	5672	5700						
+EC2.ConcurrenceBloch.blochA.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	5703	5716						
+EC2.ConcurrenceBloch.blochB.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	5719	5732						
+EC2.ConcurrenceBloch.canonicalA._proof_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	5735	5737						
+EC2.ConcurrenceBloch.canonicalA.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	5740	5765						
+EC2.ConcurrenceBloch.canonicalB.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	5768	5798						
+EC2.ConcurrenceBloch.canonicalDensity.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	5801	5837						
+EC2.ConcurrenceBloch.canonicalDensity_blochA	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean	59	public	no	yes	upstream	5840	5842	321	323	5002	5004	68	68
+EC2.ConcurrenceBloch.canonicalDensity_blochB	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean	69	public	no	yes	upstream	5845	5847	324	326	5005	5007	69	69
+EC2.ConcurrenceBloch.canonicalDensity_correlation	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean	79	public	no	yes	upstream	5850	5971	327	331	5008	5129	70	70
+EC2.ConcurrenceBloch.canonicalDensity_trace	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean	51	public	no	yes	upstream	5974	5979	332	333	5130	5135	71	71
+EC2.ConcurrenceBloch.canonicalMass.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	5982	6006						
+EC2.ConcurrenceBloch.canonical_correlation_action	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean	94	public	no	yes	upstream	6009	6029	334	337	5136	5156	72	72
+EC2.ConcurrenceBloch.canonical_fixed_axes_correlation	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean	106	public	no	yes	upstream	6032	6078	338	353	5157	5203	73	73
+EC2.ConcurrenceBloch.correlation.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	6081	6107						
+EC2.ConcurrenceBloch.pauliA.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	6110	6335						
+EC2.ConcurrenceBloch.pauliB.eq_1	EC2.ConcurrenceBloch	EC2/ConcurrenceBloch.lean		other	no	no	upstream	6338	6563						
+EC2.ConcurrenceCompact.continuous_dot_left	EC2.ConcurrenceCompact	EC2/ConcurrenceCompact.lean	18	public	no	no	upstream	6566	6585	354	355	5204	5223	74	74
+EC2.ConcurrenceCompact.correlationValue_continuous	EC2.ConcurrenceCompact	EC2/ConcurrenceCompact.lean	41	public	no	no	upstream	6588	6611	356	357	5224	5247	75	75
+EC2.ConcurrenceCompact.exists_maximal_unit_correlation	EC2.ConcurrenceCompact	EC2/ConcurrenceCompact.lean	49	public	no	no	upstream	6614	6662	358	370	5248	5296	76	76
+EC2.ConcurrenceCompact.transverseUnits.eq_1	EC2.ConcurrenceCompact	EC2/ConcurrenceCompact.lean		other	no	no	upstream	6665	6690						
+EC2.ConcurrenceCompact.transverseUnits_compact	EC2.ConcurrenceCompact	EC2/ConcurrenceCompact.lean	23	public	no	no	upstream	6693	6703	371	372	5297	5307	77	77
+EC2.ConcurrenceCompact.transverseUnits_compact._simp_1_2	EC2.ConcurrenceCompact	EC2/ConcurrenceCompact.lean		other	no	no	upstream	6706	6708						
+EC2.ConcurrenceCompact.transverseUnits_nonempty	EC2.ConcurrenceCompact	EC2/ConcurrenceCompact.lean	34	public	no	no	upstream	6711	6712	373	374	5308	5309	78	78
+EC2.ConcurrenceGeometry.asEuclidean._proof_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	6715	6717						
+EC2.ConcurrenceGeometry.asEuclidean.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	6720	6729						
+EC2.ConcurrenceGeometry.asEuclidean_norm_sq	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	35	public	no	no	upstream	6732	6747	375	376	5310	5325	79	79
+EC2.ConcurrenceGeometry.canonical_concurrence_le_trace	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	275	public	no	no	upstream	6750	6782	377	378	5326	5358	80	80
+EC2.ConcurrenceGeometry.common_perpendicular	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	90	public	no	yes	upstream	6785	6794	379	381	5359	5368	81	81
+EC2.ConcurrenceGeometry.coord_sq_le_sqLength	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	342	public	no	no	upstream	6797	6802	382	383	5369	5375	82	82
+EC2.ConcurrenceGeometry.correctedAction.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	6805	6825						
+EC2.ConcurrenceGeometry.corrections_vanish	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	238	public	no	yes	upstream	6828	6834	384	388	5376	5382	83	83
+EC2.ConcurrenceGeometry.cross3.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	6837	6899						
+EC2.ConcurrenceGeometry.cross3_perp_left	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	80	public	no	no	upstream	6902	6904	389	390	5383	5385	84	84
+EC2.ConcurrenceGeometry.cross3_perp_right	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	84	public	no	no	upstream	6907	6909	391	392	5386	5388	85	85
+EC2.ConcurrenceGeometry.diagAction.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	6912	6932						
+EC2.ConcurrenceGeometry.diagAction_dot_comm	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	184	public	no	no	upstream	6935	6937	393	395	5389	5391	86	86
+EC2.ConcurrenceGeometry.diagAction_normalize	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	189	public	no	no	upstream	6940	6944	396	398	5392	5396	87	87
+EC2.ConcurrenceGeometry.diagAction_sqLength_lower	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	177	public	no	yes	upstream	6947	6957	399	404	5397	5407	88	88
+EC2.ConcurrenceGeometry.dot3._proof_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	6960	6963						
+EC2.ConcurrenceGeometry.dot3.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	6966	6996						
+EC2.ConcurrenceGeometry.dot3_comm	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	56	public	no	no	upstream	6999	7000	405	406	5408	5409	89	89
+EC2.ConcurrenceGeometry.dot3_div_left	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	154	public	no	no	upstream	7003	7011	407	408	5410	5418	90	90
+EC2.ConcurrenceGeometry.dot3_div_right	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	149	public	no	no	upstream	7014	7020	409	410	5419	5425	91	91
+EC2.ConcurrenceGeometry.dot3_eq_dotProduct	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	32	public	no	no	upstream	7023	7027	411	412	5426	5430	92	92
+EC2.ConcurrenceGeometry.exists_unit_perpendicular	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	279	public	no	no	upstream	7030	7036	413	414	5431	5437	93	93
+EC2.ConcurrenceGeometry.fixed_axes_canonical_abs_lower	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	286	public	no	no	upstream	7039	7063	415	426	5438	5462	94	94
+EC2.ConcurrenceGeometry.fixed_axes_canonical_lower	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	260	public	no	no	upstream	7066	7089	427	438	5463	5486	95	95
+EC2.ConcurrenceGeometry.fixed_axes_diagonal_lower	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	197	public	no	yes	upstream	7092	7111	439	448	5487	5506	96	96
+EC2.ConcurrenceGeometry.normalize.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	7114	7117						
+EC2.ConcurrenceGeometry.normalize_perp	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	170	public	no	no	upstream	7120	7124	449	450	5507	5511	97	97
+EC2.ConcurrenceGeometry.normalize_unit	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	164	public	no	no	upstream	7127	7131	451	452	5512	5516	98	98
+EC2.ConcurrenceGeometry.sqLength.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	7134	7135						
+EC2.ConcurrenceGeometry.sqLength_div	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	159	public	no	no	upstream	7138	7147	453	454	5517	5526	99	99
+EC2.ConcurrenceGeometry.sqLength_eq_one_iff_norm	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	40	public	no	yes	upstream	7150	7165	455	456	5527	5542	100	100
+EC2.ConcurrenceGeometry.sqLength_nonneg	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	60	public	no	no	upstream	7168	7170	457	457	5543	5545	101	101
+EC2.ConcurrenceGeometry.sqLength_pos_of_coord	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	64	public	no	no	upstream	7173	7176	458	459	5546	5550	102	102
+EC2.ConcurrenceGeometry.transverseGauge._proof_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	7179	7182						
+EC2.ConcurrenceGeometry.transverseGauge.eq_1	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean		other	no	no	upstream	7185	7215						
+EC2.ConcurrenceGeometry.transverse_gauge_attains	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	338	public	no	no	upstream	7218	7239	460	461	5551	5572	103	103
+EC2.ConcurrenceGeometry.transverse_gauge_bound	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	309	public	no	no	upstream	7242	7289	462	466	5573	5620	104	104
+EC2.ConcurrenceGeometry.transverse_parallel	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	250	public	no	yes	upstream	7292	7298	467	468	5621	5627	105	105
+EC2.ConcurrenceGeometry.unit_coord_abs_le	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	354	public	no	no	upstream	7301	7306	469	470	5628	5633	106	106
+EC2.ConcurrenceGeometry.unit_correlation_bounded	EC2.ConcurrenceGeometry	EC2/ConcurrenceGeometry.lean	362	public	no	no	upstream	7309	7337	471	474	5634	5662	107	107
+EC2.ConcurrenceProductKernel.density.eq_1	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean		other	no	no	upstream	7340	7362						
+EC2.ConcurrenceProductKernel.density_blochA	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean	24	public	no	no	upstream	7365	7367	475	477	5663	5665	108	108
+EC2.ConcurrenceProductKernel.density_blochB	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean	32	public	no	no	upstream	7370	7372	478	480	5666	5668	109	109
+EC2.ConcurrenceProductKernel.density_correlation	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean	40	public	no	no	upstream	7375	7469	481	483	5669	5763	110	110
+EC2.ConcurrenceProductKernel.density_correlation_action	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean	49	public	no	no	upstream	7472	7491	484	487	5764	5784	111	111
+EC2.ConcurrenceProductKernel.fixed_axes_correlation	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean	60	public	no	no	upstream	7494	7545	488	503	5785	5836	112	112
+EC2.ConcurrenceProductKernel.marginalA._proof_1	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean		other	no	no	upstream	7548	7550						
+EC2.ConcurrenceProductKernel.marginalA.eq_1	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean		other	no	no	upstream	7553	7570						
+EC2.ConcurrenceProductKernel.marginalB.eq_1	EC2.ConcurrenceProductKernel	EC2/ConcurrenceProductKernel.lean		other	no	no	upstream	7573	7590						
+EC2.ConcurrenceProductVector.complex_quadratic_has_root	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean	27	public	no	no	upstream	7593	7607	504	504	5837	5851	113	113
+EC2.ConcurrenceProductVector.exists_nonzero_singular_combination	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean	36	public	no	no	upstream	7610	7670	505	506	5852	5912	114	116
+EC2.ConcurrenceProductVector.singular_nonzero_is_product	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean	56	public	no	no	upstream	7673	7702	507	508	5913	5942	117	117
+EC2.ConcurrenceProductVector.singular_nonzero_is_product._simp_1_1	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean		other	no	no	upstream	7705	7711						
+EC2.ConcurrenceProductVector.singular_nonzero_is_product._simp_1_2	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean		other	no	no	upstream	7714	7720						
+EC2.ConcurrenceProductVector.singular_nonzero_is_product._simp_1_3	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean		other	no	no	upstream	7723	7729						
+EC2.ConcurrenceProductVector.singular_nonzero_is_product._simp_1_4	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean		other	no	no	upstream	7732	7738						
+EC2.ConcurrenceProductVector.singular_nonzero_is_product._simp_1_5	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean		other	no	no	upstream	7741	7762						
+EC2.ConcurrenceProductVector.singular_nonzero_is_product._simp_1_6	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean		other	no	no	upstream	7765	7783						
+EC2.ConcurrenceProductVector.singular_nonzero_is_product._simp_1_7	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean		other	no	no	upstream	7786	7800						
+EC2.ConcurrenceProductVector.two_dimensional_span_contains_product	EC2.ConcurrenceProductVector	EC2/ConcurrenceProductVector.lean	101	public	no	no	upstream	7803	7854	509	510	5943	5994	118	120
+EC2.ConcurrenceReduction.activeSign.eq_1	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	7857	8118						
+EC2.ConcurrenceReduction.all_rank_fixedSlice_bound	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	155	public	no	no	upstream	8121	8717	511	520	5995	6591	121	121
+EC2.ConcurrenceReduction.all_zero_signs_preserved	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	157	public	no	no	upstream	8720	9336	521	524	6592	7208	122	122
+EC2.ConcurrenceReduction.augmentedConstraints._proof_1	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	9339	10192						
+EC2.ConcurrenceReduction.augmentedConstraints._proof_2	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	10195	11048						
+EC2.ConcurrenceReduction.augmentedConstraints_eq_zero_iff	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	137	public	no	no	upstream	11051	11428	525	527	7209	7586	123	123
+EC2.ConcurrenceReduction.blochA_hermitian	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	17	public	no	no	upstream	11431	11675	528	530	7587	7831	124	124
+EC2.ConcurrenceReduction.blochB_hermitian	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	26	public	no	no	upstream	11678	11922	531	533	7832	8076	125	125
+EC2.ConcurrenceReduction.concurrence_continuous	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	87	public	no	no	upstream	11925	11943	534	535	8077	8095	126	126
+EC2.ConcurrenceReduction.concurrence_sliceState	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	71	public	no	no	upstream	11946	11983	536	538	8096	8133	127	127
+EC2.ConcurrenceReduction.conj_injective_of_leftInverse	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	73	public	no	no	upstream	11986	12270	539	541	8134	8420	128	128
+EC2.ConcurrenceReduction.continuous_hermitianSpinFlip	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	47	public	no	no	upstream	12273	12314	542	542	8421	8462	129	129
+EC2.ConcurrenceReduction.continuous_hermitianTranspose	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	27	public	no	no	upstream	12317	12546	543	544	8463	8693	130	130
+EC2.ConcurrenceReduction.continuous_hermitian_lin	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	31	public	no	no	upstream	12549	12908	545	546	8694	9054	131	131
+EC2.ConcurrenceReduction.continuous_hermitian_trace	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	38	public	no	no	upstream	12911	12961	547	548	9055	9106	132	132
+EC2.ConcurrenceReduction.continuous_qubitHermitian	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	76	public	no	no	upstream	12964	12999	549	549	9107	9142	133	133
+EC2.ConcurrenceReduction.continuous_signCoordinates	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	17	public	no	no	upstream	13002	13142	550	550	9143	9283	134	134
+EC2.ConcurrenceReduction.continuous_sliceEqualities	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	14	public	no	no	upstream	13145	13285	551	551	9284	9424	135	135
+EC2.ConcurrenceReduction.continuous_sliceWitness	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	82	public	no	no	upstream	13288	13422	552	552	9425	9559	136	136
+EC2.ConcurrenceReduction.continuous_spectralConcurrence	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	65	public	no	no	upstream	13425	13448	553	553	9560	9583	137	137
+EC2.ConcurrenceReduction.continuous_woottersRoot	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	55	public	no	no	upstream	13451	13492	554	554	9584	9625	138	138
+EC2.ConcurrenceReduction.convexOn_spectralConcurrence	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	103	public	no	no	upstream	13495	13544	555	556	9626	9675	139	139
+EC2.ConcurrenceReduction.convex_fixedSlice	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	30	public	no	yes	upstream	13547	13593	557	557	9676	9722	140	140
+EC2.ConcurrenceReduction.endpoint_convex_identity	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	176	public	no	no	upstream	13596	13993	558	559	9723	10121	141	141
+EC2.ConcurrenceReduction.exists_affine_nonnegative_radius	EC2.ConcurrencePerturbation	EC2/ConcurrencePerturbation.lean	55	public	no	no	upstream	13996	14009	560	561	10122	10135	142	142
+EC2.ConcurrenceReduction.exists_feasible_supported_perturbation	EC2.ConcurrencePerturbation	EC2/ConcurrencePerturbation.lean	104	public	no	yes	upstream	14012	15720	562	572	10136	11845	143	145
+EC2.ConcurrenceReduction.exists_nonzero_hermitian_kernel	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	55	public	no	no	upstream	15723	15962	573	574	11846	12086	146	146
+EC2.ConcurrenceReduction.exists_nonzero_hermitian_kernel_eight	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	65	public	no	yes	upstream	15965	16209	575	576	12087	12332	147	149
+EC2.ConcurrenceReduction.exists_nonzero_supported_perturbation	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	83	public	no	no	upstream	16212	17071	577	581	12333	13194	150	152
+EC2.ConcurrenceReduction.exists_positive_identity_perturbation_radius	EC2.ConcurrencePerturbation	EC2/ConcurrencePerturbation.lean	17	public	no	no	upstream	17074	17295	582	583	13195	13417	153	155
+EC2.ConcurrenceReduction.exists_positive_supported_perturbation_radius	EC2.ConcurrencePerturbation	EC2/ConcurrencePerturbation.lean	43	public	no	no	upstream	17298	18085	584	586	13418	14206	156	158
+EC2.ConcurrenceReduction.exists_rank_factor	EC2.ConcurrenceFactor	EC2/ConcurrenceFactor.lean	14	public	no	no	upstream	18088	18265	587	588	14207	14384	159	159
+EC2.ConcurrenceReduction.exists_rank_le_factor	EC2.ConcurrenceFactor	EC2/ConcurrenceFactor.lean	47	public	no	yes	upstream	18268	18392	589	590	14385	14510	160	160
+EC2.ConcurrenceReduction.exists_slice_sign_radius	EC2.ConcurrencePerturbation	EC2/ConcurrencePerturbation.lean	86	public	no	no	upstream	18395	19061	591	595	14511	15177	161	161
+EC2.ConcurrenceReduction.extendColumns.eq_1	EC2.ConcurrenceFactor	EC2/ConcurrenceFactor.lean		other	no	no	upstream	19064	19072						
+EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean	111	public	yes	yes	upstream	19075	19417	596	598	15178	15520	162	162
+EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero._proof_1_1	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean		other	no	no	upstream	19420	19456						
+EC2.ConcurrenceReduction.finrank_hermitian	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	39	public	no	yes	upstream	19459	19507	599	600	15521	15570	163	163
+EC2.ConcurrenceReduction.finrank_hermitian._proof_1_1	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	19510	19655						
+EC2.ConcurrenceReduction.fixedSlice._proof_1	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	19658	19661						
+EC2.ConcurrenceReduction.fixedSlice_bound_of_terminals	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	124	public	no	yes	upstream	19664	20473	601	608	15571	16380	164	164
+EC2.ConcurrenceReduction.fixedSlice_trace	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	20	public	no	no	upstream	20476	20542	609	610	16381	16447	165	165
+EC2.ConcurrenceReduction.fixedSlice_zero_concurrence	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	140	public	no	no	upstream	20545	20827	611	614	16448	16730	166	166
+EC2.ConcurrenceReduction.gram_extendColumns	EC2.ConcurrenceFactor	EC2/ConcurrenceFactor.lean	26	public	no	no	upstream	20830	20871	615	618	16731	16773	167	167
+EC2.ConcurrenceReduction.hermitianTranspose._proof_1	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean		other	no	no	upstream	20874	20899						
+EC2.ConcurrenceReduction.hermitianTranspose._proof_2	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean		other	no	no	upstream	20902	20975						
+EC2.ConcurrenceReduction.hermitianTranspose._proof_3	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean		other	no	no	upstream	20978	21214						
+EC2.ConcurrenceReduction.hermitianTranspose._proof_4	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean		other	no	no	upstream	21217	21382						
+EC2.ConcurrenceReduction.hermitianTranspose._proof_5	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean		other	no	no	upstream	21385	21783						
+EC2.ConcurrenceReduction.hermitian_add_apply	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean	96	public	no	no	upstream	21786	21890	619	620	16774	16879	168	168
+EC2.ConcurrenceReduction.hermitian_entry_conj	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	14	public	no	no	upstream	21893	21948	621	622	16880	16935	169	169
+EC2.ConcurrenceReduction.instFintypeSpectralSupport._proof_3	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean		other	no	no	upstream	21951	21965						
+EC2.ConcurrenceReduction.isClosed_fixedSlice	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	23	public	no	no	upstream	21968	21989	623	623	16936	16957	170	170
+EC2.ConcurrenceReduction.isCompact_fixedSlice	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	39	public	no	yes	upstream	21992	22013	624	624	16958	16979	171	171
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_1	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	22016	22027						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_10	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	22030	22552						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_11	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	22555	23495						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_2	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	23498	23543						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_3	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	23546	23559						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_4	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	23562	23617						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_5	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	23620	23651						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_6	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	23654	25674						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_7	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	25677	28139						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_8	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	28142	28197						
+EC2.ConcurrenceReduction.matrixHermitianDecomposition._proof_9	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	28200	28231						
+EC2.ConcurrenceReduction.mem_fixedSlice_of_axes_gauge	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	84	public	no	no	upstream	28234	28307	625	632	16980	17053	172	172
+EC2.ConcurrenceReduction.not_extreme_of_fullRank_support	EC2.ConcurrencePerturbation	EC2/ConcurrencePerturbation.lean	129	public	no	no	upstream	28310	29794	633	640	17054	18539	173	173
+EC2.ConcurrenceReduction.qubitHermitian._proof_1	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean		other	no	no	upstream	29797	29835						
+EC2.ConcurrenceReduction.qubitHermitianLinear._proof_1	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	29838	29868						
+EC2.ConcurrenceReduction.qubitHermitianLinear._proof_2	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	29871	29959						
+EC2.ConcurrenceReduction.qubitHermitianLinear._proof_3	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	29962	30303						
+EC2.ConcurrenceReduction.qubitHermitianLinear._proof_4	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	30306	30502						
+EC2.ConcurrenceReduction.qubitHermitianLinear._proof_5	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	30505	31013						
+EC2.ConcurrenceReduction.qubitHermitian_injective	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	69	public	no	no	upstream	31016	31031	641	641	18540	18555	174	174
+EC2.ConcurrenceReduction.qubitHermitian_mat	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean	73	public	no	no	upstream	31034	31054	642	643	18556	18576	175	175
+EC2.ConcurrenceReduction.qubitHermitian_mix	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	90	public	no	no	upstream	31057	31182	644	646	18577	18702	176	176
+EC2.ConcurrenceReduction.qubitHermitian_sliceState	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	63	public	no	no	upstream	31185	31228	647	649	18703	18746	177	177
+EC2.ConcurrenceReduction.qubitIndexEquiv._proof_1	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	31231	31234						
+EC2.ConcurrenceReduction.qubitIndexEquiv._proof_2	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	31237	31273						
+EC2.ConcurrenceReduction.qubitIndexEquiv._proof_3	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	31276	31313						
+EC2.ConcurrenceReduction.qubitIndexEquiv_apply	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean	53	public	no	no	upstream	31316	31327	650	651	18747	18759	178	178
+EC2.ConcurrenceReduction.signCoordinates._proof_1	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	31330	31618						
+EC2.ConcurrenceReduction.signCoordinates._proof_2	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	31621	32107						
+EC2.ConcurrenceReduction.sliceEqualities._proof_1	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	32110	32113						
+EC2.ConcurrenceReduction.sliceEqualities._proof_2	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	32116	33711						
+EC2.ConcurrenceReduction.sliceEqualities._proof_3	EC2.ConcurrenceReduction	EC2/ConcurrenceReduction.lean		other	no	no	upstream	33714	36317						
+EC2.ConcurrenceReduction.sliceState._proof_1	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	36320	36443						
+EC2.ConcurrenceReduction.sliceState._proof_2	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	36446	36516						
+EC2.ConcurrenceReduction.sliceState.congr_simp	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	36519	36609	652	654	18760	18850	179	179
+EC2.ConcurrenceReduction.sliceState_axisA	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	45	public	no	no	upstream	36612	36647	655	657	18851	18886	180	180
+EC2.ConcurrenceReduction.sliceState_axisB	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	58	public	no	no	upstream	36650	36685	658	660	18887	18922	181	181
+EC2.ConcurrenceReduction.sliceState_qubitHermitian	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	78	public	no	no	upstream	36688	36731	661	663	18923	18966	182	182
+EC2.ConcurrenceReduction.sliceState_rank	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	39	public	no	no	upstream	36734	36792	664	665	18967	19025	183	183
+EC2.ConcurrenceReduction.sliceWitness._proof_1	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	36795	36797						
+EC2.ConcurrenceReduction.sliceWitness._proof_2	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	36800	36803						
+EC2.ConcurrenceReduction.sliceWitness._proof_3	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	36806	37674						
+EC2.ConcurrenceReduction.sliceWitness._proof_4	EC2.ConcurrenceSlice	EC2/ConcurrenceSlice.lean		other	no	no	upstream	37677	38535						
+EC2.ConcurrenceReduction.spectralConcurrence._proof_1	EC2.ConcurrenceContinuity	EC2/ConcurrenceContinuity.lean		other	no	no	upstream	38538	38540						
+EC2.ConcurrenceReduction.spectralConcurrence.eq_1	EC2.RealRoot	EC2/RealRoot.lean		other	no	no	added	38543	38848						
+EC2.ConcurrenceReduction.spectralSupport._proof_1	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean		other	no	no	upstream	38851	38875						
+EC2.ConcurrenceReduction.spectralSupportFactor.eq_1	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean		other	no	no	upstream	38878	38981						
+EC2.ConcurrenceReduction.spectralSupportLeftInverse.eq_1	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean		other	no	no	upstream	38984	39098						
+EC2.ConcurrenceReduction.spectralSupport_card	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean	29	public	no	no	upstream	39101	39119	666	667	19026	19045	184	184
+EC2.ConcurrenceReduction.spectralSupport_conj_one	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean	102	public	no	no	upstream	39122	39499	668	669	19046	19424	185	185
+EC2.ConcurrenceReduction.spectralSupport_factorization	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean	61	public	no	no	upstream	39502	39619	670	675	19425	19543	186	186
+EC2.ConcurrenceReduction.spectralSupport_leftInverse	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean	39	public	no	no	upstream	39622	39732	676	678	19544	19655	187	187
+EC2.ConcurrenceReduction.spectralSupport_sqrt_ne_zero	EC2.ConcurrenceSupport	EC2/ConcurrenceSupport.lean	33	public	no	no	upstream	39735	39856	679	680	19656	19778	188	188
+EC2.ConcurrenceReduction.twoQubitMatrix_sliceState	EC2.ConcurrenceSliceGeometry	EC2/ConcurrenceSliceGeometry.lean	35	public	no	no	upstream	39859	39902	681	682	19779	19822	189	189
+EC2.ConcurrenceZeroFace.concurrence_zero_of_diagonal_marginals_antidiagonal	EC2.ConcurrenceZeroFacePhase	EC2/ConcurrenceZeroFacePhase.lean	29	public	yes	yes	upstream	39905	39966	683	686	19823	19884	190	192
+EC2.ConcurrenceZeroFace.concurrence_zero_of_real_antidiagonal	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean	74	public	no	no	upstream	39969	39999	687	689	19885	19915	193	195
+EC2.ConcurrenceZeroFace.exists_orthogonal_zero_diagonal	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	59	public	no	no	upstream	40002	40238	690	691	19916	20152	196	196
+EC2.ConcurrenceZeroFace.exists_real_zero_determinant_factor	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	104	public	no	yes	upstream	40241	40322	692	695	20153	20234	197	197
+EC2.ConcurrenceZeroFace.exists_real_zero_face_factor	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	144	public	no	no	upstream	40325	40410	696	698	20235	20320	198	198
+EC2.ConcurrenceZeroFace.flattenPair._proof_1	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean		other	no	no	upstream	40413	40416						
+EC2.ConcurrenceZeroFace.flattenPair.eq_1	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean		other	no	no	upstream	40419	40493						
+EC2.ConcurrenceZeroFace.flattenPair_index	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean	33	public	no	no	upstream	40496	40498	699	699	20321	20323	199	199
+EC2.ConcurrenceZeroFace.hadamard4._proof_1	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean		other	no	no	upstream	40501	40503						
+EC2.ConcurrenceZeroFace.hadamard4.eq_1	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean		other	no	no	upstream	40506	40658						
+EC2.ConcurrenceZeroFace.hadamard4_entry_sq	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	34	public	no	no	upstream	40661	40671	700	700	20324	20335	200	200
+EC2.ConcurrenceZeroFace.hadamard4_mul_adjoint	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	38	public	no	no	upstream	40674	40708	701	703	20336	20370	201	201
+EC2.ConcurrenceZeroFace.hadamardUnitary._proof_1	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean		other	no	no	upstream	40711	40759						
+EC2.ConcurrenceZeroFace.hadamard_diagonal_average	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	49	public	no	no	upstream	40762	40818	704	706	20371	20428	202	202
+EC2.ConcurrenceZeroFace.hermitian4_real_of_upper	EC2.ConcurrenceZeroFacePhase	EC2/ConcurrenceZeroFacePhase.lean	17	public	no	no	upstream	40821	40900	707	711	20429	20508	203	203
+EC2.ConcurrenceZeroFace.index_flattenPair	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean	36	public	no	no	upstream	40903	40904	712	713	20509	20510	204	204
+EC2.ConcurrenceZeroFace.realFactorKet._proof_1	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean		other	no	no	upstream	40907	40945						
+EC2.ConcurrenceZeroFace.realFactorKet.congr_simp	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean		other	no	no	upstream	40948	40991	714	716	20511	20555	205	205
+EC2.ConcurrenceZeroFace.realFactorKet.eq_1	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean		other	no	no	upstream	40994	41032						
+EC2.ConcurrenceZeroFace.realFactorKet_matrix	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean	59	public	no	no	upstream	41035	41111	717	719	20556	20632	206	206
+EC2.ConcurrenceZeroFace.realPart_posSemidef	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean	20	public	no	no	upstream	41114	41117	720	721	20633	20637	207	207
+EC2.ConcurrenceZeroFace.realSpinJ.eq_1	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean		other	no	no	upstream	41120	41193						
+EC2.ConcurrenceZeroFace.realSpinJ_column	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	94	public	no	no	upstream	41196	41268	722	723	20638	20711	208	208
+EC2.ConcurrenceZeroFace.realSpinJ_hermitian	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	88	public	no	no	upstream	41271	41286	724	724	20712	20728	209	209
+EC2.ConcurrenceZeroFace.spin_trace_zero_of_antidiagonal	EC2.ConcurrenceZeroFace	EC2/ConcurrenceZeroFace.lean	137	public	no	yes	upstream	41289	41337	725	726	20729	20777	210	210
+EC2.ConcurrenceZeroFace.sum_flattenPair	EC2.ConcurrenceZeroFaceQuantum	EC2/ConcurrenceZeroFaceQuantum.lean	40	public	no	no	upstream	41340	41350	727	727	20778	20789	211	211
+EC2.Consequences.finite_tensor_cost	EC2.Consequences	EC2/Consequences.lean	21	public	no	no	upstream	41353	41366	728	729	20790	20803	212	212
+EC2.Consequences.operational_cost_of_regularization	EC2.Consequences	EC2/Consequences.lean	50	public	no	no	upstream	41369	41384	730	732	20804	20819	213	213
+EC2.Consequences.regularized_tensor_cost	EC2.Consequences	EC2/Consequences.lean	42	public	no	no	upstream	41387	41400	733	734	20820	20833	214	214
+EC2.Consequences.tensor_cost_div_eq	EC2.Consequences	EC2/Consequences.lean	33	public	no	no	upstream	41403	41414	735	736	20834	20845	215	215
+EC2.ConvexRoof.convexOn_roof	EC2.ConvexRoof	EC2/ConvexRoof.lean	132	public	no	no	upstream	41417	41441	737	739	20846	20871	216	216
+EC2.ConvexRoof.convex_lower_bound	EC2.ConvexRoof	EC2/ConvexRoof.lean	158	public	no	no	upstream	41444	41469	740	743	20872	20898	217	217
+EC2.ConvexRoof.exists_cost_lt	EC2.ConvexRoof	EC2/ConvexRoof.lean	125	public	no	no	upstream	41472	41485	744	747	20899	20913	218	218
+EC2.ConvexRoof.mem_values_iff	EC2.ConvexRoof	EC2/ConvexRoof.lean	40	public	no	no	upstream	41488	41530	748	751	20914	20957	219	219
+EC2.ConvexRoof.roof_finite_jensen	EC2.ConvexRoof	EC2/ConvexRoof.lean	174	public	no	no	upstream	41533	41575	752	759	20958	21001	220	220
+EC2.ConvexRoof.roof_le_of_mem	EC2.ConvexRoof	EC2/ConvexRoof.lean	112	public	no	no	upstream	41578	41587	760	763	21002	21012	221	221
+EC2.ConvexRoof.roof_le_pure	EC2.ConvexRoof	EC2/ConvexRoof.lean	183	public	no	no	upstream	41590	41596	764	765	21013	21020	222	222
+EC2.ConvexRoof.roof_nonneg	EC2.ConvexRoof	EC2/ConvexRoof.lean	118	public	no	no	upstream	41599	41609	766	768	21021	21032	223	223
+EC2.ConvexRoof.strong_superadditivity_of_pure	EC2.ConvexRoof	EC2/ConvexRoof.lean	198	public	no	no	upstream	41612	41712	769	785	21033	21134	224	224
+EC2.ConvexRoof.sum_mem_values	EC2.ConvexRoof	EC2/ConvexRoof.lean	66	public	no	no	upstream	41715	41746	786	789	21135	21167	225	225
+EC2.ConvexRoof.values_bddBelow	EC2.ConvexRoof	EC2/ConvexRoof.lean	107	public	no	no	upstream	41749	41755	790	791	21168	21175	226	226
+EC2.ConvexRoof.values_nonempty_iff	EC2.ConvexRoof	EC2/ConvexRoof.lean	82	public	no	no	upstream	41758	41763	792	793	21176	21182	227	227
+EC2.ConvexRoof.values_nonneg	EC2.ConvexRoof	EC2/ConvexRoof.lean	100	public	no	no	upstream	41766	41775	794	796	21183	21193	228	228
+EC2.Entropy.RectangularHanner._proof_1	EC2.EntropyMatrix	EC2/EntropyMatrix.lean		other	no	no	upstream	41778	41780						
+EC2.Entropy.balanced_classical_entropy	EC2.EntropyScalar	EC2/EntropyScalar.lean	123	public	no	no	upstream	41783	41815	797	798	21194	21226	229	229
+EC2.Entropy.balanced_qubit_rectangular_entropy_nats	EC2.EntropyBlocks	EC2/EntropyBlocks.lean	17	public	no	no	upstream	41818	41999	799	813	21227	21409	230	230
+EC2.Entropy.balanced_rectangular_entropy_nats	EC2.EntropyMatrix	EC2/EntropyMatrix.lean	45	public	no	no	upstream	42002	42057	814	826	21410	21467	231	231
+EC2.Entropy.balanced_rectangular_entropy_nats._simp_1_4	EC2.EntropyMatrix	EC2/EntropyMatrix.lean		other	no	no	upstream	42060	42077						
+EC2.Entropy.entropy.eq_1	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	42080	42082						
+EC2.Entropy.entropyBits._proof_1	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	42085	42087						
+EC2.Entropy.entropy_directSum	EC2.EntropyScalar	EC2/EntropyScalar.lean	75	public	no	no	upstream	42090	42107	827	832	21468	21486	232	232
+EC2.Entropy.entropy_eq_neg_sum	EC2.EntropyScalar	EC2/EntropyScalar.lean	47	public	no	no	upstream	42110	42114	833	834	21487	21491	233	233
+EC2.Entropy.entropy_eq_neg_sum._simp_1_2	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	42117	42129						
+EC2.Entropy.entropy_equal_directSum	EC2.EntropyScalar	EC2/EntropyScalar.lean	133	public	no	no	upstream	42132	42166	835	840	21492	21528	234	234
+EC2.Entropy.entropy_le_from_hanner	EC2.EntropySpectral	EC2/EntropySpectral.lean	68	public	no	no	upstream	42169	42226	841	857	21529	21587	235	235
+EC2.Entropy.entropy_normalize	EC2.EntropyScalar	EC2/EntropyScalar.lean	83	public	no	no	upstream	42229	42236	858	860	21588	21595	236	236
+EC2.Entropy.entropy_normalize_nonneg	EC2.EntropyScalar	EC2/EntropyScalar.lean	106	public	no	no	upstream	42239	42246	861	863	21596	21603	237	237
+EC2.Entropy.entropy_of_nonneg_mass_zero	EC2.EntropyScalar	EC2/EntropyScalar.lean	101	public	no	no	upstream	42249	42255	864	865	21604	21610	238	238
+EC2.Entropy.entropy_product	EC2.EntropyScalar	EC2/EntropyScalar.lean	64	public	no	no	upstream	42258	42267	866	869	21611	21622	239	239
+EC2.Entropy.entropy_product._simp_1_3	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	42270	42277						
+EC2.Entropy.entropy_product._simp_1_4	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	42280	42287						
+EC2.Entropy.entropy_scale	EC2.EntropyScalar	EC2/EntropyScalar.lean	52	public	no	no	upstream	42290	42297	870	871	21623	21630	240	240
+EC2.Entropy.entropy_sum	EC2.EntropyScalar	EC2/EntropyScalar.lean	59	public	no	no	upstream	42300	42305	872	873	21631	21638	241	241
+EC2.Entropy.entropy_zero	EC2.EntropyScalar	EC2/EntropyScalar.lean	44	public	no	no	upstream	42308	42312	874	874	21639	21643	242	242
+EC2.Entropy.eq_zero_of_nonneg_mass_zero	EC2.EntropyScalar	EC2/EntropyScalar.lean	94	public	no	no	upstream	42315	42322						
+EC2.Entropy.four_block_entropy_of_hanner	EC2.BlockGeneral	EC2/BlockGeneral.lean	18	public	no	no	added	42325	42378	875	887	21644	21698	243	243
+EC2.Entropy.four_block_entropy_of_hanner._simp_1_1	EC2.BlockGeneral	EC2/BlockGeneral.lean		other	no	no	added	42381	42398						
+EC2.Entropy.gap_deriv	EC2.WScalar	EC2/WScalar.lean	25	public	no	no	added	42401	42443	888	888	21699	21741	244	244
+EC2.Entropy.gap_props	EC2.WScalar	EC2/WScalar.lean	19	public	no	no	added	42446	42464	889	890	21742	21760	245	245
+EC2.Entropy.gramEntropy.congr_simp	EC2.BlockEntropy	EC2/BlockEntropy.lean		other	no	no	upstream	42467	42471	891	893	21761	21766	246	246
+EC2.Entropy.gramEntropy.eq_1	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	42474	42477						
+EC2.Entropy.gramEntropy_decomposition	EC2.EntropyMatrixDefs	EC2/EntropyMatrixDefs.lean	27	public	no	no	upstream	42480	42485	894	896	21767	21773	247	247
+EC2.Entropy.gramEntropy_reindex	EC2.EntropyReindex	EC2/EntropyReindex.lean	32	public	no	no	upstream	42488	42507	897	900	21774	21794	248	248
+EC2.Entropy.gramMass.congr_simp	EC2.EntropyMatrix	EC2/EntropyMatrix.lean		other	no	no	upstream	42510	42514	901	903	21795	21800	249	249
+EC2.Entropy.gramMass_reindex	EC2.EntropyReindex	EC2/EntropyReindex.lean	28	public	no	no	upstream	42517	42536	904	907	21801	21821	250	250
+EC2.Entropy.gramSpectrum._proof_1	EC2.EntropyMatrixDefs	EC2/EntropyMatrixDefs.lean		other	no	no	upstream	42539	42579						
+EC2.Entropy.gramSpectrum.congr_simp	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	42582	42588	908	910	21822	21829	251	251
+EC2.Entropy.gramSpectrum_fromBlocks_neg	EC2.EntropyMatrixAlgebra	EC2/EntropyMatrixAlgebra.lean	85	public	yes	yes	upstream	42591	42608	911	915	21830	21849	252	252
+EC2.Entropy.gramSpectrum_nonneg	EC2.EntropyMatrixDefs	EC2/EntropyMatrixDefs.lean	24	public	no	no	upstream	42611	42614	916	917	21850	21854	253	253
+EC2.Entropy.gramSpectrum_sum_fromBlocks_offDiagonal	EC2.EntropyMatrixAlgebra	EC2/EntropyMatrixAlgebra.lean	60	public	no	no	upstream	42617	42641	918	922	21855	21880	254	254
+EC2.Entropy.gramSpectrum_sum_fromBlocks_zero	EC2.EntropyMatrixAlgebra	EC2/EntropyMatrixAlgebra.lean	36	public	no	no	upstream	42644	42668	923	927	21881	21906	255	255
+EC2.Entropy.gramSpectrum_sum_reindex	EC2.EntropyReindex	EC2/EntropyReindex.lean	20	public	no	no	upstream	42671	42694	928	931	21907	21932	256	256
+EC2.Entropy.gram_reindex	EC2.EntropyReindex	EC2/EntropyReindex.lean	14	public	no	no	upstream	42697	42772	932	935	21933	22008	257	257
+EC2.Entropy.hanner_logarithmic_identity	EC2.EntropyScalar	EC2/EntropyScalar.lean	189	public	no	yes	upstream	42775	42817	936	940	22009	22051	258	258
+EC2.Entropy.hasDerivAt_logSpectralNorm_two	EC2.EntropyScalar	EC2/EntropyScalar.lean	241	public	no	no	upstream	42820	42870	941	943	22052	22102	259	259
+EC2.Entropy.hasDerivAt_moment_two	EC2.EntropyScalar	EC2/EntropyScalar.lean	231	public	no	no	upstream	42873	42920	944	945	22103	22150	260	260
+EC2.Entropy.hasDerivAt_rpow_half	EC2.EntropyScalar	EC2/EntropyScalar.lean	220	public	no	no	upstream	42923	42976	946	946	22151	22204	261	261
+EC2.Entropy.hasDerivAt_spectralNorm_two	EC2.EntropySpectral	EC2/EntropySpectral.lean	35	public	no	yes	upstream	42979	43077	947	949	22205	22303	262	262
+EC2.Entropy.hasDerivAt_w'	EC2.WScalar	EC2/WScalar.lean	67	public	no	no	added	43080	43119	950	950	22304	22343	263	263
+EC2.Entropy.hasDerivAt_wNats	EC2.WScalar	EC2/WScalar.lean	57	public	no	no	added	43122	43161	951	951	22344	22383	264	264
+EC2.Entropy.hasDerivWithinAt_abs_rpow_self	EC2.EntropyHanner	EC2/EntropyHanner.lean	46	public	no	no	upstream	43164	43366	952	953	22384	22586	265	265
+EC2.Entropy.hasDerivWithinAt_abs_rpow_self_zero	EC2.EntropyHanner	EC2/EntropyHanner.lean	21	public	yes	yes	upstream	43369	43551	954	955	22587	22769	266	266
+EC2.Entropy.hasDerivWithinAt_hanner_entropy_rhs	EC2.EntropyHanner	EC2/EntropyHanner.lean	78	public	yes	no	upstream	43554	43902	956	965	22770	23118	267	267
+EC2.Entropy.hasDerivWithinAt_hanner_rhs	EC2.EntropyHanner	EC2/EntropyHanner.lean	62	public	no	no	upstream	43905	44267	966	973	23119	23481	268	268
+EC2.Entropy.logGap._proof_1	EC2.WScalar	EC2/WScalar.lean		other	no	no	added	44270	44272						
+EC2.Entropy.logGap.eq_1	EC2.WScalar	EC2/WScalar.lean		other	no	no	added	44275	44289						
+EC2.Entropy.logGap_deriv	EC2.WScalar	EC2/WScalar.lean	34	public	no	no	added	44292	44342	974	974	23482	23532	269	269
+EC2.Entropy.logGap_lower	EC2.WScalar	EC2/WScalar.lean	47	public	no	no	added	44345	44357	975	975	23533	23545	270	270
+EC2.Entropy.logSpectralNorm.eq_1	EC2.EntropySpectral	EC2/EntropySpectral.lean		other	no	no	upstream	44360	44363						
+EC2.Entropy.mass.eq_1	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	44366	44368						
+EC2.Entropy.mass_nonneg	EC2.EntropySpectral	EC2/EntropySpectral.lean	22	public	no	no	upstream	44371	44375	976	977	23546	23550	271	271
+EC2.Entropy.moment.eq_1	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	44378	44384						
+EC2.Entropy.moment_two	EC2.EntropyScalar	EC2/EntropyScalar.lean	216	public	no	no	upstream	44387	44394	978	978	23551	23558	272	272
+EC2.Entropy.negMulLog_half	EC2.EntropyScalar	EC2/EntropyScalar.lean	114	public	no	no	upstream	44397	44415	979	979	23559	23577	273	273
+EC2.Entropy.normalizedEntropy.eq_1	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	44418	44422						
+EC2.Entropy.qubitSumEquiv_symm_inl	EC2.EntropyReindex	EC2/EntropyReindex.lean	48	public	no	no	upstream	44425	44446	980	981	23578	23599	274	274
+EC2.Entropy.qubitSumEquiv_symm_inr	EC2.EntropyReindex	EC2/EntropyReindex.lean	51	public	no	no	upstream	44449	44470	982	983	23600	23621	275	275
+EC2.Entropy.rectSchattenNorm.eq_1	EC2.EntropyMatrix	EC2/EntropyMatrix.lean		other	no	no	upstream	44473	44476						
+EC2.Entropy.rectSchattenNorm_rpow	EC2.EntropyMatrix	EC2/EntropyMatrix.lean	25	public	no	no	upstream	44479	44485	984	986	23622	23629	276	276
+EC2.Entropy.reindex_qubitSum	EC2.EntropyReindex	EC2/EntropyReindex.lean	54	public	no	no	upstream	44488	44567	987	991	23630	23711	277	277
+EC2.Entropy.right_derivative_le_of_le	EC2.EntropyScalar	EC2/EntropyScalar.lean	256	public	no	yes	upstream	44570	44644	992	994	23712	23786	278	278
+EC2.Entropy.spectralNorm.eq_1	EC2.EntropySpectral	EC2/EntropySpectral.lean		other	no	no	upstream	44647	44652						
+EC2.Entropy.spectralNorm_two	EC2.EntropySpectral	EC2/EntropySpectral.lean	26	public	no	no	upstream	44655	44662	995	996	23787	23794	279	279
+EC2.Entropy.spectralNorm_two_sq	EC2.EntropySpectral	EC2/EntropySpectral.lean	30	public	no	yes	upstream	44665	44677	997	998	23795	23807	280	280
+EC2.Entropy.sum_function_eigenvalues_eq_roots	EC2.EntropyMatrixAlgebra	EC2/EntropyMatrixAlgebra.lean	16	public	no	no	upstream	44680	44704	999	1001	23808	23833	281	281
+EC2.Entropy.sum_function_eigenvalues_fromBlocks	EC2.EntropyMatrixAlgebra	EC2/EntropyMatrixAlgebra.lean	23	public	no	no	upstream	44707	44781	1002	1005	23834	23910	282	282
+EC2.Entropy.w''.eq_1	EC2.WScalar	EC2/WScalar.lean		other	no	no	added	44784	44797						
+EC2.Entropy.w'.eq_1	EC2.WScalar	EC2/WScalar.lean		other	no	no	added	44800	44807						
+EC2.Entropy.wBits.eq_1	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	44810	44816						
+EC2.Entropy.wBits_convexOn	EC2.WScalar	EC2/WScalar.lean	99	public	no	no	added	44819	44823	1006	1006	23911	23915	283	283
+EC2.Entropy.wBits_monotoneOn	EC2.EntropyScalar	EC2/EntropyScalar.lean	182	public	yes	no	upstream	44826	44828	1007	1007	23916	23918	284	284
+EC2.Entropy.wBits_one	EC2.EntropyScalar	EC2/EntropyScalar.lean	152	public	no	yes	upstream	44831	44832	1008	1008	23919	23921	285	285
+EC2.Entropy.wBits_zero	EC2.EntropyScalar	EC2/EntropyScalar.lean	151	public	no	yes	upstream	44835	44836	1009	1009	23922	23924	286	286
+EC2.Entropy.wNats.eq_1	EC2.EntropyScalar	EC2/EntropyScalar.lean		other	no	no	upstream	44839	44851						
+EC2.Entropy.wNats_convexOn	EC2.WScalar	EC2/WScalar.lean	83	public	no	no	added	44854	44858	1010	1010	23925	23929	287	287
+EC2.Entropy.wNats_monotoneOn	EC2.EntropyScalar	EC2/EntropyScalar.lean	164	public	no	no	upstream	44861	44863	1011	1011	23930	23932	288	288
+EC2.Entropy.wNats_nonneg	EC2.EntropyScalar	EC2/EntropyScalar.lean	156	public	no	no	upstream	44866	44872	1012	1012	23933	23939	289	289
+EC2.Entropy.wNats_one	EC2.EntropyScalar	EC2/EntropyScalar.lean	147	public	no	no	upstream	44875	44880	1013	1013	23940	23946	290	290
+EC2.Entropy.wNats_zero	EC2.EntropyScalar	EC2/EntropyScalar.lean	146	public	no	no	upstream	44883	44884	1014	1014	23947	23949	291	291
+EC2.Entropy.weightedGramEntropy.congr_simp	EC2.BlockEntropy	EC2/BlockEntropy.lean		other	no	no	upstream	44887	44891	1015	1017	23950	23955	292	292
+EC2.Entropy.weightedGramEntropy_reindex	EC2.EntropyReindex	EC2/EntropyReindex.lean	36	public	no	no	upstream	44894	44913	1018	1021	23956	23976	293	293
+EC2.EoF_eq_formationPureCostNats	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean	37	public	no	no	upstream	44916	44925	1022	1024	23977	23986	294	294
+EC2.Error.align	EC2.FBures	EC2/FBures.lean	54	public	no	no	added	44928	44999	1025	1027	23987	24058	295	295
+EC2.Error.bures._proof_1	EC2.FBures	EC2/FBures.lean		other	no	no	added	45002	45004						
+EC2.Error.bures.eq_1	EC2.HHMetric	EC2/HHMetric.lean		other	no	no	added	45007	45015						
+EC2.Error.bures_le_sqrt	EC2.FFuchs	EC2/FFuchs.lean	67	public	no	no	added	45018	45025	1028	1029	24059	24067	296	296
+EC2.Error.diff_bound	EC2.FBures	EC2/FBures.lean	85	public	no	no	added	45028	45081	1030	1031	24068	24121	297	297
+EC2.Error.diff_bound._abel_1_1	EC2.FBures	EC2/FBures.lean		other	no	no	added	45084	45426						
+EC2.Error.distance_triangle	EC2.HHMetric	EC2/HHMetric.lean	62	public	no	no	added	45429	45432	1032	1033	24122	24126	298	298
+EC2.Error.error_equivalence	EC2.FFuchs	EC2/FFuchs.lean	71	public	yes	yes	added	45435	45447	1034	1037	24127	24139	299	299
+EC2.Error.hht25	EC2.HHMetric	EC2/HHMetric.lean	28	public	yes	yes	added	45450	45503	1038	1042	24140	24193	300	300
+EC2.Error.hhtBures._proof_1	EC2.HHMetric	EC2/HHMetric.lean		other	no	no	added	45506	45508						
+EC2.Error.hhtBures.eq_1	EC2.HHMetric	EC2/HHMetric.lean		other	no	no	added	45511	45518						
+EC2.Error.hht_error_equivalence	EC2.HHMetric	EC2/HHMetric.lean	47	public	yes	yes	added	45521	45533	1043	1046	24194	24206	301	301
+EC2.Error.hht_sq	EC2.HHMetric	EC2/HHMetric.lean	23	public	no	no	added	45536	45548	1047	1048	24207	24219	302	302
+EC2.Error.lower	EC2.FFuchs	EC2/FFuchs.lean	57	public	yes	yes	added	45551	45556	1049	1050	24220	24225	303	303
+EC2.Error.mass.eq_1	EC2.FBures	EC2/FBures.lean		other	no	no	added	45559	45580						
+EC2.Error.mass_add	EC2.FBures	EC2/FBures.lean	73	public	no	no	added	45583	45616	1051	1052	24226	24259	304	304
+EC2.Error.mass_entries	EC2.FBures	EC2/FBures.lean	34	public	no	no	added	45619	45626	1053	1054	24260	24267	305	305
+EC2.Error.mass_entries._simp_1_2	EC2.FBures	EC2/FBures.lean		other	no	no	added	45629	45640						
+EC2.Error.mass_nonneg	EC2.FBures	EC2/FBures.lean	39	public	no	no	added	45643	45645	1055	1055	24268	24270	306	306
+EC2.Error.mass_sub	EC2.FBures	EC2/FBures.lean	79	public	no	no	added	45648	45681	1056	1057	24271	24304	307	307
+EC2.Error.mass_trace	EC2.FBures	EC2/FBures.lean	24	public	no	no	added	45684	45706	1058	1059	24305	24328	308	308
+EC2.Error.mass_unitary	EC2.FBures	EC2/FBures.lean	28	public	no	no	added	45709	45766	1060	1061	24329	24386	309	309
+EC2.Error.positive_diff_diagonal	EC2.FFuchs	EC2/FFuchs.lean	16	public	no	no	added	45769	45805	1062	1066	24387	24424	310	310
+EC2.Error.positive_diff_diagonal._abel_1_1	EC2.FFuchs	EC2/FFuchs.lean		other	no	no	added	45808	45891						
+EC2.Error.product_bound	EC2.FBures	EC2/FBures.lean	42	public	no	no	added	45894	45916	1067	1068	24425	24447	311	311
+EC2.Error.rootFidelity_le_one	EC2.HHMetric	EC2/HHMetric.lean	18	public	no	no	added	45919	45921	1069	1070	24448	24451	312	312
+EC2.Error.rootFidelity_nonneg	EC2.FBures	EC2/FBures.lean	95	public	no	no	added	45924	45926	1071	1072	24452	24455	313	313
+EC2.Error.rotate_square	EC2.FFuchs	EC2/FFuchs.lean	36	public	no	no	added	45929	46174	1073	1074	24456	24701	314	314
+EC2.Error.sqrt_trace_bound	EC2.FFuchs	EC2/FFuchs.lean	41	public	no	no	added	46177	46198	1075	1076	24702	24724	315	315
+EC2.Error.trDistance_le_bures	EC2.FBures	EC2/FBures.lean	114	public	no	no	added	46201	46202	1077	1078	24725	24727	316	316
+EC2.Error.trDistance_le_hht	EC2.HHMetric	EC2/HHMetric.lean	39	public	no	no	added	46205	46206	1079	1080	24728	24730	317	317
+EC2.Error.trace_cross	EC2.FBures	EC2/FBures.lean	69	public	no	no	added	46209	46250	1081	1082	24731	24772	318	318
+EC2.Error.upper	EC2.FBures	EC2/FBures.lean	98	public	yes	yes	added	46253	46260	1083	1084	24773	24780	319	319
+EC2.Hanner.Factors.bound	EC2.HFactors	EC2/HFactors.lean	68	public	no	no	added	46263	46283	1085	1086	24781	24801	320	320
+EC2.Hanner.Factors.congr_simp	EC2.HFactors	EC2/HFactors.lean		other	no	no	added	46286	46293	1087	1091	24802	24809	321	321
+EC2.Hanner.Factors.log	EC2.HFactors	EC2/HFactors.lean	123	public	no	no	added	46296	46330	1092	1097	24810	24845	322	322
+EC2.Hanner.Factors.root	EC2.HFactors	EC2/HFactors.lean	63	public	no	no	added	46333	46350	1098	1099	24846	24864	323	323
+EC2.Hanner.Factors.shift	EC2.HFactors	EC2/HFactors.lean	77	public	no	no	added	46353	46376	1100	1101	24865	24889	324	324
+EC2.Hanner.Factors.shift._abel_1_1	EC2.HFactors	EC2/HFactors.lean		other	no	no	added	46379	46472						
+EC2.Hanner.Regular.congr_simp	EC2.HFubini	EC2/HFubini.lean		other	no	no	added	46475	46480	1102	1104	24890	24895	325	325
+EC2.Hanner.Regular.endpoints	EC2.HLimit	EC2/HLimit.lean	94	public	no	no	added	46483	46551	1105	1112	24896	24965	326	326
+EC2.Hanner.Regular.endpoints._abel_1_1	EC2.HLimit	EC2/HLimit.lean		other	no	no	added	46554	46597						
+EC2.Hanner.Regular.left	EC2.HLimit	EC2/HLimit.lean	68	public	no	no	added	46600	46603	1113	1114	24966	24969	327	327
+EC2.Hanner.Regular.line	EC2.HLimit	EC2/HLimit.lean	72	public	no	no	added	46606	46630	1115	1116	24970	24994	328	328
+EC2.Hanner.Regular.line_herm	EC2.HLimit	EC2/HLimit.lean	74	public	no	no	added	46633	46668	1117	1118	24995	25031	329	329
+EC2.Hanner.Regular.right	EC2.HLimit	EC2/HLimit.lean	70	public	no	no	added	46671	46674	1119	1120	25032	25035	330	330
+EC2.Hanner.Regular.shear	EC2.HLimit	EC2/HLimit.lean	80	public	no	no	added	46677	46700	1121	1122	25036	25059	331	331
+EC2.Hanner.Regular.swap	EC2.HLimit	EC2/HLimit.lean	76	public	no	no	added	46703	46704	1123	1124	25060	25061	332	332
+EC2.Hanner.absPow_deriv	EC2.HScalar	EC2/HScalar.lean	49	public	no	no	added	46707	46758	1125	1126	25062	25113	333	333
+EC2.Hanner.ae_no_roots	EC2.HFactors	EC2/HFactors.lean	134	public	no	no	added	46761	46772	1127	1128	25114	25125	334	334
+EC2.Hanner.affine_intervals	EC2.HStrip	EC2/HStrip.lean	14	public	no	no	added	46775	46793	1129	1131	25126	25144	335	335
+EC2.Hanner.arc.eq_1	EC2.HKernels	EC2/HKernels.lean		other	no	no	added	46796	46803						
+EC2.Hanner.arcBound_nonneg	EC2.HKernels	EC2/HKernels.lean	142	public	no	no	added	46806	46807	1132	1132	25145	25146	336	336
+EC2.Hanner.arc_continuous_seq	EC2.HKernels	EC2/HKernels.lean	52	public	no	no	added	46810	46826	1133	1137	25147	25163	337	337
+EC2.Hanner.arc_data	EC2.HKernels	EC2/HKernels.lean	14	public	no	no	added	46829	46853	1138	1140	25164	25188	338	338
+EC2.Hanner.arc_real	EC2.HKernels	EC2/HKernels.lean	37	public	no	no	added	46856	46862	1141	1141	25189	25195	339	339
+EC2.Hanner.baseMass._proof_1	EC2.HKernels	EC2/HKernels.lean		other	no	no	added	46865	46867						
+EC2.Hanner.baseMass.eq_1	EC2.HKernels	EC2/HKernels.lean		other	no	no	added	46870	46883						
+EC2.Hanner.baseMass_nonneg	EC2.HKernels	EC2/HKernels.lean	140	public	no	no	added	46886	46887	1142	1142	25196	25197	340	340
+EC2.Hanner.both.congr_simp	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	46890	46895	1143	1145	25198	25203	341	341
+EC2.Hanner.both.eq_1	EC2.HLine	EC2/HLine.lean		other	no	no	added	46898	46902						
+EC2.Hanner.both_even	EC2.HLine	EC2/HLine.lean	142	public	no	no	added	46905	46909	1146	1147	25204	25208	342	342
+EC2.Hanner.both_neg_left	EC2.HPlane	EC2/HPlane.lean	46	public	no	no	added	46912	46916	1148	1149	25209	25213	343	343
+EC2.Hanner.both_nonneg	EC2.HLine	EC2/HLine.lean	132	public	no	no	added	46919	46939	1150	1151	25214	25234	344	344
+EC2.Hanner.both_scale	EC2.HLine	EC2/HLine.lean	139	public	no	no	added	46942	46965	1152	1153	25235	25259	345	345
+EC2.Hanner.both_shift	EC2.HLine	EC2/HLine.lean	135	public	no	no	added	46968	47008	1154	1156	25260	25300	346	346
+EC2.Hanner.both_strip	EC2.HFubini	EC2/HFubini.lean	87	public	no	no	added	47011	47065	1157	1159	25301	25356	347	347
+EC2.Hanner.cap.eq_1	EC2.HLine	EC2/HLine.lean		other	no	no	added	47068	47075						
+EC2.Hanner.cap_formula	EC2.HLine	EC2/HLine.lean	102	public	no	no	added	47078	47106	1160	1162	25357	25386	348	348
+EC2.Hanner.cap_interval	EC2.HFubini	EC2/HFubini.lean	62	public	no	no	added	47109	47139	1163	1167	25387	25418	349	349
+EC2.Hanner.cap_meas	EC2.HPlane	EC2/HPlane.lean	23	public	no	no	added	47142	47148	1168	1169	25419	25425	350	350
+EC2.Hanner.cap_nonneg	EC2.HLine	EC2/HLine.lean	113	public	no	no	added	47151	47171	1170	1171	25426	25446	351	351
+EC2.Hanner.cap_scale	EC2.HLine	EC2/HLine.lean	124	public	no	no	added	47174	47197	1172	1173	25447	25471	352	352
+EC2.Hanner.cap_shift	EC2.HLine	EC2/HLine.lean	118	public	no	no	added	47200	47240	1174	1175	25472	25512	353	353
+EC2.Hanner.cap_strip	EC2.HFubini	EC2/HFubini.lean	66	public	no	no	added	47243	47297	1176	1178	25513	25568	354	354
+EC2.Hanner.charpoly_factor	EC2.HFactors	EC2/HFactors.lean	27	public	no	no	added	47300	47308	1179	1180	25569	25577	355	355
+EC2.Hanner.charpoly_factor._simp_1_1	EC2.HFactors	EC2/HFactors.lean		other	no	no	added	47311	47319						
+EC2.Hanner.charpoly_factor._simp_1_2	EC2.HFactors	EC2/HFactors.lean		other	no	no	added	47322	47324						
+EC2.Hanner.corner_unit	EC2.HExtension	EC2/HExtension.lean	18	public	no	no	added	47327	47350	1181	1182	25578	25602	356	356
+EC2.Hanner.cross._proof_1	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	47353	47394						
+EC2.Hanner.curve.congr_simp	EC2.HLine	EC2/HLine.lean		other	no	no	added	47397	47404	1183	1187	25603	25610	357	357
+EC2.Hanner.curve.eq_1	EC2.HLine	EC2/HLine.lean		other	no	no	added	47407	47487						
+EC2.Hanner.curve_data	EC2.HLine	EC2/HLine.lean	160	public	no	no	added	47490	47554	1188	1194	25611	25676	358	358
+EC2.Hanner.curve_expansion	EC2.HLine	EC2/HLine.lean	39	public	no	no	added	47557	47581	1195	1199	25677	25702	359	359
+EC2.Hanner.curve_product	EC2.HFubini	EC2/HFubini.lean	39	public	no	no	added	47584	47632	1200	1205	25703	25752	360	360
+EC2.Hanner.curve_strip	EC2.HStrip	EC2/HStrip.lean	89	public	no	no	added	47635	47772	1206	1211	25753	25890	361	361
+EC2.Hanner.det_line	EC2.HFactors	EC2/HFactors.lean	47	public	no	no	added	47775	47809	1212	1215	25891	25925	362	362
+EC2.Hanner.det_line._abel_1_1	EC2.HFactors	EC2/HFactors.lean		other	no	no	added	47812	47877						
+EC2.Hanner.det_shift_ne	EC2.HProjection	EC2/HProjection.lean	33	public	no	no	added	47880	47928	1216	1217	25926	25975	363	363
+EC2.Hanner.dilation._proof_1	EC2.HRect	EC2/HRect.lean		other	no	no	added	47931	47967						
+EC2.Hanner.dilation.eq_1	EC2.HRect	EC2/HRect.lean		other	no	no	added	47970	48026						
+EC2.Hanner.dilation_add	EC2.HRect	EC2/HRect.lean	32	public	no	no	added	48029	48093	1218	1219	25976	26040	364	364
+EC2.Hanner.dilation_mag	EC2.HRect	EC2/HRect.lean	61	public	no	no	added	48096	48115	1220	1222	26041	26060	365	365
+EC2.Hanner.dilation_square	EC2.HRect	EC2/HRect.lean	40	public	no	no	added	48118	48210	1223	1225	26061	26153	366	366
+EC2.Hanner.dilation_stat	EC2.HRect	EC2/HRect.lean	45	public	yes	no	added	48213	48229	1226	1228	26154	26170	367	367
+EC2.Hanner.dilation_sub	EC2.HRect	EC2/HRect.lean	36	public	no	no	added	48232	48293	1229	1230	26171	26232	368	368
+EC2.Hanner.direction	EC2.HPlane	EC2/HPlane.lean	35	public	no	no	added	48296	48388	1231	1232	26233	26325	369	369
+EC2.Hanner.edge.congr_simp	EC2.HLine	EC2/HLine.lean		other	no	no	added	48391	48398	1233	1236	26326	26333	370	370
+EC2.Hanner.edge.eq_1	EC2.HLine	EC2/HLine.lean		other	no	no	added	48401	48445						
+EC2.Hanner.edge_data	EC2.HLine	EC2/HLine.lean	60	public	no	no	added	48448	48477	1237	1241	26334	26363	371	371
+EC2.Hanner.edge_expansion	EC2.HLine	EC2/HLine.lean	32	public	no	no	added	48480	48496	1242	1243	26364	26381	372	372
+EC2.Hanner.edge_product	EC2.HFubini	EC2/HFubini.lean	31	public	no	no	added	48499	48546	1244	1248	26382	26429	373	373
+EC2.Hanner.eig_ne_zero	EC2.HFactors	EC2/HFactors.lean	87	public	no	no	added	48549	48570	1249	1250	26430	26451	374	374
+EC2.Hanner.embed._proof_1	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	48573	48607						
+EC2.Hanner.embed.eq_1	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	48610	48667						
+EC2.Hanner.embed_add	EC2.HExtension	EC2/HExtension.lean	116	public	no	no	added	48670	48787	1251	1252	26452	26569	375	375
+EC2.Hanner.embed_sub	EC2.HExtension	EC2/HExtension.lean	120	public	no	no	added	48790	48903	1253	1254	26570	26683	376	376
+EC2.Hanner.endPair.congr_simp	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	48906	48916	1255	1261	26684	26694	377	377
+EC2.Hanner.endPair_bound	EC2.HFubini	EC2/HFubini.lean	98	public	no	no	added	48919	48929	1262	1263	26695	26705	378	378
+EC2.Hanner.endPair_interval	EC2.HFubini	EC2/HFubini.lean	82	public	no	no	added	48932	48940	1264	1266	26706	26715	379	379
+EC2.Hanner.endPair_limit	EC2.HProjection	EC2/HProjection.lean	48	public	no	no	added	48943	49050	1267	1271	26716	26823	380	380
+EC2.Hanner.endpoint.congr_simp	EC2.HFubini	EC2/HFubini.lean		other	no	no	added	49053	49063	1272	1278	26824	26834	381	381
+EC2.Hanner.endpoint_interval	EC2.HFubini	EC2/HFubini.lean	56	public	no	no	added	49066	49074	1279	1281	26835	26844	382	382
+EC2.Hanner.endpoint_limit	EC2.HProjection	EC2/HProjection.lean	42	public	no	no	added	49077	49260	1282	1286	26845	27028	383	383
+EC2.Hanner.ends.congr_simp	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	49263	49275	1287	1295	27029	27041	384	384
+EC2.Hanner.ends.eq_1	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	49278	49396						
+EC2.Hanner.ends_eq	EC2.HStrip	EC2/HStrip.lean	63	public	no	no	added	49399	49482	1296	1298	27042	27126	385	385
+EC2.Hanner.ends_eq._abel_1_2	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	49485	49667						
+EC2.Hanner.ends_eq._abel_1_3	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	49670	49853						
+EC2.Hanner.ends_interval	EC2.HStrip	EC2/HStrip.lean	76	public	no	no	added	49856	49866	1299	1302	27127	27137	386	386
+EC2.Hanner.even_tail	EC2.HAtoms	EC2/HAtoms.lean	71	public	no	no	added	49869	49920	1303	1308	27138	27189	387	387
+EC2.Hanner.factors_exist	EC2.HFactors	EC2/HFactors.lean	56	public	no	no	added	49923	49927	1309	1310	27190	27194	388	388
+EC2.Hanner.factors_limit	EC2.HLimit	EC2/HLimit.lean	22	public	no	no	added	49930	49953	1311	1314	27195	27218	389	389
+EC2.Hanner.first.eq_1	EC2.HAtoms	EC2/HAtoms.lean		other	no	no	added	49956	49961						
+EC2.Hanner.first_bound	EC2.HFirst	EC2/HFirst.lean	118	public	no	no	added	49964	49974	1315	1316	27219	27229	390	390
+EC2.Hanner.first_bound_posside	EC2.HFirst	EC2/HFirst.lean	95	public	no	no	added	49977	49985	1317	1318	27230	27238	391	391
+EC2.Hanner.first_even	EC2.HAtoms	EC2/HAtoms.lean	29	public	no	no	added	49988	49988	1319	1319	27239	27240	392	392
+EC2.Hanner.first_neg	EC2.HAtoms	EC2/HAtoms.lean	38	public	no	no	added	49991	49993	1320	1320	27241	27243	393	393
+EC2.Hanner.first_one_bound	EC2.HFirst	EC2/HFirst.lean	17	public	no	no	added	49996	50011	1321	1321	27244	27259	394	394
+EC2.Hanner.first_one_integrable	EC2.HFirst	EC2/HFirst.lean	32	public	no	no	added	50014	50026	1322	1322	27260	27272	395	395
+EC2.Hanner.first_one_integrable._simp_1_2	EC2.HFirst	EC2/HFirst.lean		other	no	no	added	50029	50031						
+EC2.Hanner.first_one_posside	EC2.HFirst	EC2/HFirst.lean	8	public	no	no	added	50034	50039	1323	1323	27273	27278	396	396
+EC2.Hanner.first_one_tail	EC2.HSecond	EC2/HSecond.lean	50	public	no	no	added	50042	50060	1324	1324	27279	27297	397	397
+EC2.Hanner.first_scale	EC2.HAtoms	EC2/HAtoms.lean	111	public	no	no	added	50063	50083	1325	1326	27298	27318	398	398
+EC2.Hanner.first_sum_integrable	EC2.HLine	EC2/HLine.lean	49	public	no	no	added	50086	50100	1327	1328	27319	27333	399	399
+EC2.Hanner.first_unit_integrable	EC2.HFirst	EC2/HFirst.lean	125	public	no	no	added	50103	50117	1329	1330	27334	27348	400	400
+EC2.Hanner.first_zero	EC2.HAtoms	EC2/HAtoms.lean	41	public	no	no	added	50120	50122	1331	1331	27349	27351	401	401
+EC2.Hanner.fst_nonzero	EC2.HRegular	EC2/HRegular.lean	17	public	no	no	added	50125	50142	1332	1332	27352	27369	402	402
+EC2.Hanner.halfCurve.congr_simp	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	50145	50157	1333	1342	27370	27382	403	403
+EC2.Hanner.halfCurve.eq_1	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	50160	50257						
+EC2.Hanner.halfCurve_ends	EC2.HStrip	EC2/HStrip.lean	84	public	no	no	added	50260	50279	1343	1346	27383	27402	404	404
+EC2.Hanner.halfCurve_eq	EC2.HStrip	EC2/HStrip.lean	58	public	no	no	added	50282	50360	1347	1350	27403	27482	405	405
+EC2.Hanner.halfCurve_eq._abel_1_2	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	50363	50545						
+EC2.Hanner.halfCurve_eq._abel_1_3	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	50548	50655						
+EC2.Hanner.halfCurve_interval	EC2.HStrip	EC2/HStrip.lean	68	public	no	no	added	50658	50670	1351	1354	27483	27496	406	406
+EC2.Hanner.hermitian_det	EC2.HFactors	EC2/HFactors.lean	92	public	no	no	added	50673	50705	1355	1356	27497	27529	407	407
+EC2.Hanner.hermitian_factors	EC2.HFactors	EC2/HFactors.lean	104	public	no	no	added	50708	50750	1357	1358	27530	27572	408	408
+EC2.Hanner.hermitian_factors._abel_1_1	EC2.HFactors	EC2/HFactors.lean		other	no	no	added	50753	50841						
+EC2.Hanner.hermitian_hanner	EC2.HExtension	EC2/HExtension.lean	124	public	yes	no	added	50844	50968	1359	1363	27573	27698	409	409
+EC2.Hanner.inverse_cont	EC2.HLimit	EC2/HLimit.lean	16	public	no	no	added	50971	50990	1364	1365	27699	27718	410	410
+EC2.Hanner.jump.congr_simp	EC2.HLimit	EC2/HLimit.lean		other	no	no	added	50993	50998	1366	1368	27719	27724	411	411
+EC2.Hanner.jump.eq_1	EC2.HLine	EC2/HLine.lean		other	no	no	added	51001	51008						
+EC2.Hanner.jump_bound	EC2.HLine	EC2/HLine.lean	79	public	no	no	added	51011	51018	1369	1370	27725	27732	412	412
+EC2.Hanner.jump_formula	EC2.HLine	EC2/HLine.lean	54	public	no	no	added	51021	51027	1371	1372	27733	27740	413	413
+EC2.Hanner.jump_limit	EC2.HLimit	EC2/HLimit.lean	34	public	no	no	added	51030	51064	1373	1379	27741	27775	414	414
+EC2.Hanner.jump_neg	EC2.HLine	EC2/HLine.lean	95	public	no	no	added	51067	51071	1380	1381	27776	27780	415	415
+EC2.Hanner.jump_scale	EC2.HLine	EC2/HLine.lean	83	public	no	no	added	51074	51096	1382	1383	27781	27804	416	416
+EC2.Hanner.jump_scale._simp_1_3	EC2.HLine	EC2/HLine.lean		other	no	no	added	51099	51105						
+EC2.Hanner.jump_scale._simp_1_4	EC2.HLine	EC2/HLine.lean		other	no	no	added	51108	51114						
+EC2.Hanner.jump_scale._simp_1_5	EC2.HLine	EC2/HLine.lean		other	no	no	added	51117	51123						
+EC2.Hanner.jump_scale._simp_1_6	EC2.HLine	EC2/HLine.lean		other	no	no	added	51126	51132						
+EC2.Hanner.jump_scale._simp_1_7	EC2.HLine	EC2/HLine.lean		other	no	no	added	51135	51156						
+EC2.Hanner.jump_scale._simp_1_8	EC2.HLine	EC2/HLine.lean		other	no	no	added	51159	51177						
+EC2.Hanner.jump_scale._simp_1_9	EC2.HLine	EC2/HLine.lean		other	no	no	added	51180	51194						
+EC2.Hanner.kappa.eq_1	EC2.HFirst	EC2/HFirst.lean		other	no	no	added	51197	51205						
+EC2.Hanner.kappa_pos	EC2.HFirst	EC2/HFirst.lean	78	public	no	no	added	51208	51208	1384	1384	27805	27806	417	417
+EC2.Hanner.liftMass.eq_1	EC2.HKernels	EC2/HKernels.lean		other	no	no	added	51211	51218						
+EC2.Hanner.liftMass_nonneg	EC2.HKernels	EC2/HKernels.lean	139	public	no	no	added	51221	51222	1385	1385	27807	27808	418	418
+EC2.Hanner.logAt.eq_1	EC2.HAtoms	EC2/HAtoms.lean		other	no	no	added	51225	51229						
+EC2.Hanner.logAt_interval	EC2.HAtoms	EC2/HAtoms.lean	53	public	no	no	added	51232	51237	1386	1387	27809	27814	419	419
+EC2.Hanner.logAt_neg	EC2.HAtoms	EC2/HAtoms.lean	23	public	no	no	added	51240	51244	1388	1388	27815	27819	420	420
+EC2.Hanner.logAt_neg_arg	EC2.HAtoms	EC2/HAtoms.lean	26	public	no	no	added	51247	51249	1389	1389	27820	27822	421	421
+EC2.Hanner.logAt_real	EC2.HAtoms	EC2/HAtoms.lean	20	public	no	no	added	51252	51254	1390	1390	27823	27825	422	422
+EC2.Hanner.log_imag_neg	EC2.HKernels	EC2/HKernels.lean	84	public	no	no	added	51257	51264	1391	1391	27826	27833	423	423
+EC2.Hanner.mag.congr_simp	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	51267	51285	1392	1393	27834	27853	424	424
+EC2.Hanner.mag.eq_1	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	51288	51299						
+EC2.Hanner.mag_cont	EC2.HExtension	EC2/HExtension.lean	95	public	no	no	added	51302	51331	1394	1395	27854	27883	425	425
+EC2.Hanner.mag_embed	EC2.HExtension	EC2/HExtension.lean	113	public	no	no	added	51334	51352	1396	1397	27884	27902	426	426
+EC2.Hanner.magnitude.eq_1	EC2.HRegular	EC2/HRegular.lean		other	no	no	added	51355	51376						
+EC2.Hanner.magnitude_pow	EC2.HRegular	EC2/HRegular.lean	63	public	no	no	added	51379	51404	1398	1399	27903	27929	427	427
+EC2.Hanner.measurable_first	EC2.HAtoms	EC2/HAtoms.lean	50	public	no	no	added	51407	51407	1400	1400	27930	27931	428	428
+EC2.Hanner.measurable_logAt	EC2.HAtoms	EC2/HAtoms.lean	46	public	no	no	added	51410	51410	1401	1401	27932	27933	429	429
+EC2.Hanner.measurable_second	EC2.HAtoms	EC2/HAtoms.lean	48	public	no	no	added	51413	51413	1402	1402	27934	27935	430	430
+EC2.Hanner.moment_add	EC2.HRegular	EC2/HRegular.lean	42	public	no	no	added	51416	51660	1403	1404	27936	28180	431	431
+EC2.Hanner.moment_change	EC2.HRegular	EC2/HRegular.lean	22	public	no	no	added	51663	51691	1405	1409	28181	28209	432	432
+EC2.Hanner.moment_fst	EC2.HMoments	EC2/HMoments.lean	94	public	yes	no	added	51694	51777	1410	1411	28210	28293	433	433
+EC2.Hanner.moment_snd	EC2.HRegular	EC2/HRegular.lean	37	public	no	no	added	51780	51921	1412	1413	28294	28435	434	434
+EC2.Hanner.moment_sub	EC2.HRegular	EC2/HRegular.lean	51	public	no	no	added	51924	52158	1414	1415	28436	28670	435	435
+EC2.Hanner.normalization.eq_1	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	52161	52168						
+EC2.Hanner.normalization_pos	EC2.HMoments	EC2/HMoments.lean	33	public	no	no	added	52171	52179	1416	1416	28671	28679	436	436
+EC2.Hanner.oddPow.eq_1	EC2.HScalar	EC2/HScalar.lean		other	no	no	added	52182	52190						
+EC2.Hanner.oddPow_deriv	EC2.HScalar	EC2/HScalar.lean	32	public	no	no	added	52193	52237	1417	1417	28680	28724	437	437
+EC2.Hanner.oddPow_mul	EC2.HScalar	EC2/HScalar.lean	23	public	no	no	added	52240	52245	1418	1418	28725	28730	438	438
+EC2.Hanner.oddPow_neg	EC2.HScalar	EC2/HScalar.lean	16	public	no	no	added	52248	52254	1419	1419	28731	28737	439	439
+EC2.Hanner.oddPow_nonneg	EC2.HScalar	EC2/HScalar.lean	21	public	no	no	added	52257	52260	1420	1420	28738	28741	440	440
+EC2.Hanner.perturb.eq_1	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	52263	52389						
+EC2.Hanner.perturb_cont	EC2.HExtension	EC2/HExtension.lean	38	public	no	no	added	52392	52422	1421	1422	28742	28772	441	441
+EC2.Hanner.perturb_entries	EC2.HExtension	EC2/HExtension.lean	48	public	no	no	added	52425	52476	1423	1424	28773	28824	442	442
+EC2.Hanner.perturb_regular	EC2.HExtension	EC2/HExtension.lean	54	public	yes	no	added	52479	52507	1425	1426	28825	28853	443	443
+EC2.Hanner.perturb_regular._simp_1_1	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	52510	52554						
+EC2.Hanner.perturb_zero	EC2.HExtension	EC2/HExtension.lean	41	public	no	no	added	52557	52574	1427	1428	28854	28871	444	444
+EC2.Hanner.plane.congr_simp	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52577	52584	1429	1433	28872	28879	445	445
+EC2.Hanner.plane.eq_1	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52587	52648						
+EC2.Hanner.plane_line	EC2.HPlane	EC2/HPlane.lean	72	public	no	no	added	52651	52697	1434	1435	28880	28927	446	446
+EC2.Hanner.plane_line._simp_1_1	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52700	52706						
+EC2.Hanner.plane_line._simp_1_2	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52709	52715						
+EC2.Hanner.plane_line._simp_1_3	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52718	52724						
+EC2.Hanner.plane_line._simp_1_4	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52727	52733						
+EC2.Hanner.plane_line._simp_1_5	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52736	52757						
+EC2.Hanner.plane_line._simp_1_6	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52760	52778						
+EC2.Hanner.plane_line._simp_1_7	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52781	52795						
+EC2.Hanner.plane_meas	EC2.HPlane	EC2/HPlane.lean	30	public	no	no	added	52798	52801	1436	1437	28928	28931	447	447
+EC2.Hanner.plane_nonneg	EC2.HPlane	EC2/HPlane.lean	39	public	no	no	added	52804	52808	1438	1439	28932	28936	448	448
+EC2.Hanner.plane_projection	EC2.HPlane	EC2/HPlane.lean	82	public	yes	no	added	52811	52912	1440	1444	28937	29038	449	449
+EC2.Hanner.plane_shear	EC2.HPlane	EC2/HPlane.lean	60	public	no	no	added	52915	52949	1445	1448	29039	29073	450	450
+EC2.Hanner.plane_shear._simp_1_1	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52952	52958						
+EC2.Hanner.plane_shear._simp_1_2	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52961	52967						
+EC2.Hanner.plane_shear._simp_1_3	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52970	52976						
+EC2.Hanner.plane_shear._simp_1_4	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52979	52985						
+EC2.Hanner.plane_shear._simp_1_5	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	52988	53009						
+EC2.Hanner.plane_shear._simp_1_6	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	53012	53030						
+EC2.Hanner.plane_shear._simp_1_7	EC2.HPlane	EC2/HPlane.lean		other	no	no	added	53033	53047						
+EC2.Hanner.plane_swap	EC2.HPlane	EC2/HPlane.lean	49	public	no	no	added	53050	53056	1449	1450	29074	29080	451	451
+EC2.Hanner.potential.congr_simp	EC2.HLine	EC2/HLine.lean		other	no	no	added	53059	53062	1451	1452	29081	29084	452	452
+EC2.Hanner.potential.eq_1	EC2.HFactors	EC2/HFactors.lean		other	no	no	added	53065	53075						
+EC2.Hanner.potential_interval	EC2.HStrip	EC2/HStrip.lean	41	public	no	no	added	53078	53108	1453	1456	29085	29116	453	453
+EC2.Hanner.potential_interval._simp_1_1	EC2.HStrip	EC2/HStrip.lean		other	no	no	added	53111	53114						
+EC2.Hanner.potential_measurable	EC2.HLine	EC2/HLine.lean	26	public	no	no	added	53117	53119	1457	1458	29117	29119	454	454
+EC2.Hanner.power.eq_1	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53122	53144						
+EC2.Hanner.power_pos	EC2.HMoments	EC2/HMoments.lean	72	public	no	no	added	53147	53168	1459	1460	29120	29142	455	455
+EC2.Hanner.product_integrable	EC2.HFubini	EC2/HFubini.lean	15	public	no	no	added	53171	53228	1461	1468	29143	29200	456	456
+EC2.Hanner.profile.congr_simp	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	53231	53269	1469	1471	29201	29239	457	457
+EC2.Hanner.profile.eq_1	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	53272	53301						
+EC2.Hanner.profile_power	EC2.HMoments	EC2/HMoments.lean	77	public	no	no	added	53304	53363	1472	1477	29240	29300	458	458
+EC2.Hanner.radial._proof_1	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53366	53368						
+EC2.Hanner.radial.eq_1	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53371	53387						
+EC2.Hanner.radial_data	EC2.HMoments	EC2/HMoments.lean	58	public	no	no	added	53390	53453	1478	1484	29301	29364	459	459
+EC2.Hanner.radial_data._simp_1_2	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53456	53462						
+EC2.Hanner.radial_data._simp_1_3	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53465	53471						
+EC2.Hanner.radial_data._simp_1_4	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53474	53480						
+EC2.Hanner.radial_data._simp_1_5	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53483	53489						
+EC2.Hanner.radial_data._simp_1_6	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53492	53513						
+EC2.Hanner.radial_data._simp_1_7	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53516	53534						
+EC2.Hanner.radial_data._simp_1_8	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53537	53551						
+EC2.Hanner.radial_integrable	EC2.HMoments	EC2/HMoments.lean	18	public	no	no	added	53554	53572	1485	1486	29365	29383	460	460
+EC2.Hanner.radial_scale	EC2.HMoments	EC2/HMoments.lean	44	public	no	no	added	53575	53607	1487	1492	29384	29416	461	461
+EC2.Hanner.radial_scale._simp_1_2	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53610	53616						
+EC2.Hanner.radial_scale._simp_1_3	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53619	53625						
+EC2.Hanner.radial_scale._simp_1_4	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53628	53634						
+EC2.Hanner.radial_scale._simp_1_5	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53637	53643						
+EC2.Hanner.radial_scale._simp_1_6	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53646	53667						
+EC2.Hanner.radial_scale._simp_1_7	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53670	53688						
+EC2.Hanner.radial_scale._simp_1_8	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	53691	53705						
+EC2.Hanner.radius_limit	EC2.HLimit	EC2/HLimit.lean	90	public	no	no	added	53708	53709	1493	1493	29417	29418	462	462
+EC2.Hanner.radius_pos	EC2.HLimit	EC2/HLimit.lean	89	public	no	no	added	53712	53714	1494	1494	29419	29421	463	463
+EC2.Hanner.real_cut	EC2.HSecond	EC2/HSecond.lean	58	public	no	no	added	53717	53741	1495	1496	29422	29446	464	464
+EC2.Hanner.real_scale	EC2.HExtension	EC2/HExtension.lean	44	public	no	no	added	53744	53774	1497	1497	29447	29477	465	465
+EC2.Hanner.real_spectral_factors	EC2.HFactors	EC2/HFactors.lean	119	public	no	no	added	53777	53801	1498	1499	29478	29503	466	466
+EC2.Hanner.rect_hanner_nonempty	EC2.HRect	EC2/HRect.lean	71	public	no	no	added	53804	53839	1500	1505	29504	29540	467	467
+EC2.Hanner.rect_nonneg	EC2.HRect	EC2/HRect.lean	68	public	no	no	added	53842	53845	1506	1507	29541	29544	468	468
+EC2.Hanner.regular_hanner	EC2.HRegular	EC2/HRegular.lean	67	public	yes	no	added	53848	54776	1508	1513	29545	30473	469	469
+EC2.Hanner.rise.eq_1	EC2.HKernels	EC2/HKernels.lean		other	no	no	added	54779	54784						
+EC2.Hanner.rise_integral	EC2.HKernels	EC2/HKernels.lean	92	public	no	no	added	54787	54821	1514	1516	30474	30508	470	470
+EC2.Hanner.scalar.eq_1	EC2.HScalar	EC2/HScalar.lean		other	no	no	added	54824	54834						
+EC2.Hanner.scalar_abs	EC2.HScalar	EC2/HScalar.lean	94	public	no	no	added	54837	54841	1517	1517	30509	30513	471	471
+EC2.Hanner.scalar_deriv	EC2.HScalar	EC2/HScalar.lean	104	public	no	no	added	54844	54904	1518	1524	30514	30574	472	472
+EC2.Hanner.scalar_hom	EC2.HScalar	EC2/HScalar.lean	89	public	no	no	added	54907	54914	1525	1526	30575	30582	473	473
+EC2.Hanner.scalar_smul	EC2.HFactors	EC2/HFactors.lean	43	public	no	no	added	54917	54935	1527	1527	30583	30601	474	474
+EC2.Hanner.second._proof_1	EC2.HAtoms	EC2/HAtoms.lean		other	no	no	added	54938	54940						
+EC2.Hanner.second.eq_1	EC2.HAtoms	EC2/HAtoms.lean		other	no	no	added	54943	54951						
+EC2.Hanner.second_data	EC2.HKernels	EC2/HKernels.lean	144	public	no	no	added	54954	54993	1528	1531	30602	30641	475	475
+EC2.Hanner.second_even	EC2.HAtoms	EC2/HAtoms.lean	32	public	no	no	added	54996	54997	1532	1532	30642	30643	476	476
+EC2.Hanner.second_neg	EC2.HAtoms	EC2/HAtoms.lean	35	public	no	no	added	55000	55001	1533	1533	30644	30645	477	477
+EC2.Hanner.second_one_integral	EC2.HSecond	EC2/HSecond.lean	80	public	no	no	added	55004	55012	1534	1534	30646	30654	478	478
+EC2.Hanner.second_real	EC2.HSecond	EC2/HSecond.lean	98	public	no	no	added	55015	55056	1535	1538	30655	30696	479	479
+EC2.Hanner.second_scale	EC2.HAtoms	EC2/HAtoms.lean	92	public	no	no	added	55059	55076	1539	1540	30697	30714	480	480
+EC2.Hanner.second_split	EC2.HKernels	EC2/HKernels.lean	127	public	no	no	added	55079	55095	1541	1544	30715	30731	481	481
+EC2.Hanner.second_sum_integrable	EC2.HLine	EC2/HLine.lean	51	public	no	no	added	55098	55112	1545	1546	30732	30746	482	482
+EC2.Hanner.second_sum_norm	EC2.HLine	EC2/HLine.lean	145	public	no	no	added	55115	55147	1547	1550	30747	30779	483	483
+EC2.Hanner.second_tail	EC2.HSecond	EC2/HSecond.lean	12	public	no	no	added	55150	55169	1551	1551	30780	30799	484	484
+EC2.Hanner.second_unit_integrable	EC2.HSecond	EC2/HSecond.lean	42	public	no	no	added	55172	55186	1552	1553	30800	30814	485	485
+EC2.Hanner.second_unit_integrable._simp_1_2	EC2.HSecond	EC2/HSecond.lean		other	no	no	added	55189	55191						
+EC2.Hanner.second_zero	EC2.HAtoms	EC2/HAtoms.lean	43	public	no	no	added	55194	55197	1554	1554	30815	30818	486	486
+EC2.Hanner.shift_interval	EC2.HStrip	EC2/HStrip.lean	21	public	no	no	added	55200	55238	1555	1558	30819	30857	487	487
+EC2.Hanner.slopeQ.eq_1	EC2.HScalar	EC2/HScalar.lean		other	no	no	added	55241	55253						
+EC2.Hanner.slopeQ_mono	EC2.HScalar	EC2/HScalar.lean	71	public	no	no	added	55256	55264	1559	1559	30858	30866	488	488
+EC2.Hanner.slope_projection	EC2.HProjection	EC2/HProjection.lean	86	public	no	no	added	55267	55443	1560	1564	30867	31043	489	489
+EC2.Hanner.small_log	EC2.HAtoms	EC2/HAtoms.lean	59	public	no	no	added	55446	55465	1565	1565	31044	31063	490	490
+EC2.Hanner.snd_nonzero	EC2.HRegular	EC2/HRegular.lean	19	public	no	no	added	55468	55485	1566	1566	31064	31081	491	491
+EC2.Hanner.square_stat	EC2.HRect	EC2/HRect.lean	19	public	no	no	added	55488	55595	1567	1568	31082	31189	492	492
+EC2.Hanner.stat._proof_1	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	55598	55622						
+EC2.Hanner.stat.congr_simp	EC2.HExtension	EC2/HExtension.lean		other	no	no	added	55625	55643	1569	1570	31190	31209	493	493
+EC2.Hanner.stat_cont	EC2.HExtension	EC2/HExtension.lean	88	public	no	no	added	55646	55675	1571	1572	31210	31239	494	494
+EC2.Hanner.stat_embed	EC2.HExtension	EC2/HExtension.lean	100	public	no	no	added	55678	55696	1573	1574	31240	31258	495	495
+EC2.Hanner.stat_nonneg	EC2.HExtension	EC2/HExtension.lean	85	public	no	no	added	55699	55708	1575	1576	31259	31268	496	496
+EC2.Hanner.stat_trace	EC2.HExtension	EC2/HExtension.lean	82	public	no	no	added	55711	55764	1577	1578	31269	31322	497	497
+EC2.Hanner.step._proof_1	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	55767	55769						
+EC2.Hanner.step.eq_1	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	55772	55779						
+EC2.Hanner.step_arc	EC2.HProjection	EC2/HProjection.lean	16	public	no	no	added	55782	55802	1579	1580	31323	31343	498	498
+EC2.Hanner.step_arc._proof_1_4	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	55805	55847						
+EC2.Hanner.step_arc._proof_1_5	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	55850	55907						
+EC2.Hanner.step_arc._proof_1_6	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	55910	55943						
+EC2.Hanner.step_arc._proof_1_7	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	55946	55997						
+EC2.Hanner.step_arc._proof_1_8	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	56000	56042						
+EC2.Hanner.step_arc._simp_1_2	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	56045	56047						
+EC2.Hanner.step_arc._simp_1_3	EC2.HProjection	EC2/HProjection.lean		other	no	no	added	56050	56099						
+EC2.Hanner.step_integrable	EC2.HProjection	EC2/HProjection.lean	22	public	no	no	added	56102	56116	1581	1582	31344	31358	499	499
+EC2.Hanner.step_integral	EC2.HProjection	EC2/HProjection.lean	26	public	no	no	added	56119	56142	1583	1584	31359	31382	500	500
+EC2.Hanner.strip_limit	EC2.HProjection	EC2/HProjection.lean	70	public	no	no	added	56145	56273	1585	1590	31383	31511	501	501
+EC2.Hanner.supporting_form	EC2.HScalar	EC2/HScalar.lean	160	public	yes	no	added	56276	56315	1591	1599	31512	31551	502	502
+EC2.Hanner.tangent	EC2.HScalar	EC2/HScalar.lean	124	public	no	no	added	56318	56341	1600	1607	31552	31575	503	503
+EC2.Hanner.unitDir.eq_1	EC2.HKernels	EC2/HKernels.lean		other	no	no	added	56344	56348						
+EC2.Hanner.unitDir_norm	EC2.HKernels	EC2/HKernels.lean	11	public	no	no	added	56351	56354	1608	1608	31576	31579	504	504
+EC2.Hanner.weighted.congr_simp	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	56357	56369	1609	1618	31580	31592	505	505
+EC2.Hanner.weighted.eq_1	EC2.HMoments	EC2/HMoments.lean		other	no	no	added	56372	56378						
+EC2.Literature.WoottersFormation._proof_1	EC2.Literature	EC2/Literature.lean		other	no	no	upstream	56381	56381						
+EC2.Operational.FiniteLOCC.bell_rank	EC2.ARank	EC2/ARank.lean	122	public	yes	no	added	56384	56445	1619	1620	31593	31654	506	506
+EC2.Operational.FiniteLOCC.brecOn	EC2.ConsequencesLOCC	EC2/ConsequencesLOCC.lean		other	no	no	upstream	56448	56458	1621	1630	31655	31665	507	507
+EC2.Operational.FiniteLOCC.formation_le_bells	EC2.ARankEntropy	EC2/ARankEntropy.lean	103	public	no	no	added	56461	56530	1631	1633	31666	31736	508	508
+EC2.Operational.FiniteLOCC.preserves_posSemidef	EC2.ConsequencesLOCC	EC2/ConsequencesLOCC.lean	63	public	yes	no	upstream	56533	56538	1634	1635	31737	31743	509	509
+EC2.Operational.FiniteLOCC.preserves_trace	EC2.ConsequencesLOCCSoundness	EC2/ConsequencesLOCCSoundness.lean	54	public	yes	no	upstream	56541	56547	1636	1637	31744	31751	510	510
+EC2.Operational.FiniteLOCC.rank_decomp	EC2.ARank	EC2/ARank.lean	74	public	no	no	added	56550	56556	1638	1641	31752	31759	511	511
+EC2.Operational.RankDecomp.formation	EC2.ARankEntropy	EC2/ARankEntropy.lean	72	public	yes	no	added	56559	56576	1642	1644	31760	31777	512	512
+EC2.Operational.RankDecomp.formation._simp_1_1	EC2.ARankEntropy	EC2/ARankEntropy.lean		other	no	no	added	56579	56579						
+EC2.Operational.RankDecomp.relabel	EC2.ARank	EC2/ARank.lean	64	public	no	no	added	56582	56598	1645	1648	31778	31794	513	513
+EC2.Operational.RankDecomp.single	EC2.ARank	EC2/ARank.lean	49	public	no	no	added	56601	56603	1649	1650	31795	31797	514	514
+EC2.Operational.RankDecomp.sum	EC2.ARank	EC2/ARank.lean	53	public	no	no	added	56606	56612	1651	1653	31798	31804	515	515
+EC2.Operational.achievable_above	EC2.ADirect	EC2/ADirect.lean	68	public	yes	yes	added	56615	56639	1654	1655	31805	31829	516	516
+EC2.Operational.achievable_formation	EC2.Rate	EC2/Rate.lean	29	public	yes	no	added	56642	56662	1656	1657	31830	31850	517	517
+EC2.Operational.achievable_ge_formation	EC2.AConverse	EC2/AConverse.lean	63	public	yes	no	added	56665	56689	1658	1659	31851	31875	518	518
+EC2.Operational.achievable_one	EC2.ADirect	EC2/ADirect.lean	35	public	yes	yes	added	56692	56701	1660	1660	31876	31885	519	519
+EC2.Operational.aliceBranch.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	56704	56743						
+EC2.Operational.aliceK.eq_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	56746	56756						
+EC2.Operational.aliceK_sum	EC2.APrepare	EC2/APrepare.lean	115	public	no	no	added	56759	56796	1661	1662	31886	31923	520	520
+EC2.Operational.aliceK_sum._simp_1_2	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	56799	56821						
+EC2.Operational.alice_kraus_complete	EC2.ConsequencesLOCCSoundness	EC2/ConsequencesLOCCSoundness.lean	24	public	no	no	upstream	56824	56894	1663	1668	31924	31994	521	521
+EC2.Operational.alice_kraus_complete._simp_1_1	EC2.ConsequencesLOCCSoundness	EC2/ConsequencesLOCCSoundness.lean		other	no	no	upstream	56897	56944						
+EC2.Operational.alice_many	EC2.APrepare	EC2/APrepare.lean	146	public	no	no	added	56947	56980	1669	1673	31995	32029	522	522
+EC2.Operational.alice_outer	EC2.ARank	EC2/ARank.lean	37	public	no	no	added	56983	56991	1674	1675	32030	32039	523	523
+EC2.Operational.averageNats.congr_simp	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	56994	56999	1676	1678	32040	32046	524	524
+EC2.Operational.averageNats.eq_1	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	57002	57023						
+EC2.Operational.averageNats_eq	EC2.AVariance	EC2/AVariance.lean	72	public	no	no	added	57026	57054	1679	1682	32047	32075	525	525
+EC2.Operational.average_sqrt	EC2.AClose	EC2/AClose.lean	76	public	no	no	added	57057	57094	1683	1684	32076	32113	526	526
+EC2.Operational.bellPair._proof_1	EC2.ConsequencesLOCC	EC2/ConsequencesLOCC.lean		other	no	no	upstream	57097	57097						
+EC2.Operational.bellPair.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	57100	57117						
+EC2.Operational.bellPairs._proof_1	EC2.ConsequencesLOCC	EC2/ConsequencesLOCC.lean		other	no	no	upstream	57120	57120						
+EC2.Operational.bellPairs_succ	EC2.ConsequencesLOCC	EC2/ConsequencesLOCC.lean	96	public	no	no	upstream	57123	57194	1685	1686	32114	32185	527	527
+EC2.Operational.bell_mes	EC2.ARank	EC2/ARank.lean	105	public	yes	no	added	57197	57311	1687	1687	32186	32300	528	528
+EC2.Operational.bell_outer	EC2.ARank	EC2/ARank.lean	116	public	no	no	added	57314	57395	1688	1689	32301	32382	529	529
+EC2.Operational.bell_tensor	EC2.ARank	EC2/ARank.lean	97	public	no	no	added	57398	57410	1690	1691	32383	32395	530	530
+EC2.Operational.bobBranch.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	57413	57454						
+EC2.Operational.bob_kraus_complete	EC2.ConsequencesLOCCSoundness	EC2/ConsequencesLOCCSoundness.lean	39	public	no	no	upstream	57457	57527	1692	1697	32396	32466	531	531
+EC2.Operational.bob_kraus_complete._simp_1_1	EC2.ConsequencesLOCCSoundness	EC2/ConsequencesLOCCSoundness.lean		other	no	no	upstream	57530	57577						
+EC2.Operational.bob_outer	EC2.ARank	EC2/ARank.lean	41	public	no	no	added	57580	57588	1698	1699	32467	32476	532	532
+EC2.Operational.ceil_rate_tendsto	EC2.ADirect	EC2/ADirect.lean	49	public	no	no	added	57591	57609	1700	1701	32477	32495	533	533
+EC2.Operational.code_branch	EC2.APrepare	EC2/APrepare.lean	130	public	no	no	added	57612	57637	1702	1707	32496	32521	534	534
+EC2.Operational.complete_kraus_trace	EC2.ConsequencesLOCCSoundness	EC2/ConsequencesLOCCSoundness.lean	11	public	no	no	upstream	57640	57696	1708	1710	32522	32578	535	535
+EC2.Operational.conditional_rank	EC2.ARankEntropy	EC2/ARankEntropy.lean	50	public	no	no	added	57699	57712	1711	1713	32579	32593	536	536
+EC2.Operational.continuous_distance	EC2.ADistance	EC2/ADistance.lean	22	public	no	no	added	57715	57718	1714	1715	32594	32598	537	537
+EC2.Operational.cost_ge_formation	EC2.AConverse	EC2/AConverse.lean	74	public	yes	no	added	57721	57744	1716	1717	32599	32622	538	538
+EC2.Operational.cost_le_formation	EC2.ADirect	EC2/ADirect.lean	106	public	yes	no	added	57747	57768	1718	1719	32623	32644	539	539
+EC2.Operational.cost_of_strong	EC2.ACost	EC2/ACost.lean	13	public	no	no	added	57771	57793	1720	1721	32645	32667	540	540
+EC2.Operational.cutoff_variance	EC2.AVariance	EC2/AVariance.lean	125	public	no	no	added	57796	57816	1722	1724	32668	32688	541	541
+EC2.Operational.devSq.eq_1	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	57819	57846						
+EC2.Operational.devSq_nonneg	EC2.AVariance	EC2/AVariance.lean	20	public	no	no	added	57849	57851	1725	1726	32689	32692	542	542
+EC2.Operational.devSq_prod	EC2.AVariance	EC2/AVariance.lean	30	public	no	no	added	57854	57873	1727	1730	32693	32713	543	543
+EC2.Operational.devSq_prod._simp_1_2	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	57876	57883						
+EC2.Operational.devSq_prod._simp_1_3	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	57886	57893						
+EC2.Operational.direct_error	EC2.ADirect	EC2/ADirect.lean	61	public	no	no	added	57896	57925	1731	1731	32714	32743	544	544
+EC2.Operational.discarded.eq_1	EC2.ATruncate	EC2/ATruncate.lean		other	no	no	added	57928	57963						
+EC2.Operational.discarded_nonneg	EC2.ATruncate	EC2/ATruncate.lean	23	public	no	no	added	57966	57968	1732	1733	32744	32747	545	545
+EC2.Operational.dispersion.congr_simp	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	57971	57978	1734	1737	32748	32756	546	546
+EC2.Operational.dispersion.eq_1	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	57981	58004						
+EC2.Operational.dispersion_nonneg	EC2.AVariance	EC2/AVariance.lean	66	public	no	no	added	58007	58011	1738	1740	32757	32761	547	547
+EC2.Operational.dispersion_partner	EC2.AVariance	EC2/AVariance.lean	80	public	no	no	added	58014	58053	1741	1745	32762	32802	548	548
+EC2.Operational.dispersion_partner._simp_1_1	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	58056	58063						
+EC2.Operational.dispersion_partner._simp_1_5	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	58066	58073						
+EC2.Operational.distance_mixture_le	EC2.AClose	EC2/AClose.lean	56	public	no	no	added	58076	58096	1746	1749	32803	32823	549	549
+EC2.Operational.distance_mixture_le._simp_1_1	EC2.AClose	EC2/AClose.lean		other	no	no	added	58099	58144						
+EC2.Operational.ensemble_rank	EC2.AFactor	EC2/AFactor.lean	78	public	no	no	added	58147	58162	1750	1752	32824	32839	550	550
+EC2.Operational.ensemble_rank._simp_1_1	EC2.AFactor	EC2/AFactor.lean		other	no	no	added	58165	58171						
+EC2.Operational.entanglementCost_eq_formationBits	EC2.ConsequencesOperational	EC2/ConsequencesOperational.lean	34	public	no	no	upstream	58174	58198	1753	1755	32840	32864	551	551
+EC2.Operational.entanglementCost_eq_of_formation_formula	EC2.ConsequencesOperational	EC2/ConsequencesOperational.lean	40	public	no	no	upstream	58201	58227	1756	1759	32865	32891	552	552
+EC2.Operational.entanglementCost_le_of_achievable	EC2.ConsequencesLOCC	EC2/ConsequencesLOCC.lean	118	public	no	no	upstream	58230	58241	1760	1761	32892	32903	553	553
+EC2.Operational.entropy_le_log_rank	EC2.ARankEntropy	EC2/ARankEntropy.lean	26	public	yes	no	added	58244	58255	1762	1763	32904	32916	554	554
+EC2.Operational.entropy_tangent	EC2.ARankEntropy	EC2/ARankEntropy.lean	16	public	no	no	added	58258	58271	1764	1765	32917	32930	555	555
+EC2.Operational.errorMass.eq_1	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	58274	58296						
+EC2.Operational.errorMass_nonneg	EC2.AVariance	EC2/AVariance.lean	69	public	no	no	added	58299	58303	1766	1767	32931	32935	556	556
+EC2.Operational.errorMass_variance	EC2.AVariance	EC2/AVariance.lean	142	public	yes	no	added	58306	58326	1768	1771	32936	32956	557	557
+EC2.Operational.eventually_good	EC2.Rate	EC2/Rate.lean	16	public	no	no	added	58329	58340	1772	1773	32957	32968	558	558
+EC2.Operational.factor_rank	EC2.AFactor	EC2/AFactor.lean	16	public	no	no	added	58343	58379	1774	1775	32969	33005	559	559
+EC2.Operational.factor_rank._simp_1_1	EC2.AFactor	EC2/AFactor.lean		other	no	no	added	58382	58382						
+EC2.Operational.flip._proof_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	58385	58391						
+EC2.Operational.flip.eq_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	58394	58399						
+EC2.Operational.goodBlock._proof_1	EC2.Rate	EC2/Rate.lean		other	no	no	added	58402	58402						
+EC2.Operational.isometry_weight	EC2.APrepare	EC2/APrepare.lean	94	public	no	no	added	58405	58437	1776	1777	33006	33039	560	560
+EC2.Operational.limitRate_iff	EC2.OperationalLimits	EC2/OperationalLimits.lean	33	public	yes	yes	added	58440	58449	1778	1779	33040	33049	561	561
+EC2.Operational.limitRate_least	EC2.OperationalLimits	EC2/OperationalLimits.lean	49	public	yes	yes	added	58452	58462	1780	1781	33050	33060	562	562
+EC2.Operational.limitRate_least._simp_1_1	EC2.OperationalLimits	EC2/OperationalLimits.lean		other	no	no	added	58465	58474						
+EC2.Operational.matrixWeight_unitary	EC2.ATruncate	EC2/ATruncate.lean	52	public	no	no	added	58477	58534	1782	1783	33061	33119	563	563
+EC2.Operational.mesCoeff.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	58537	58549						
+EC2.Operational.mes_grouped	EC2.ARank	EC2/ARank.lean	90	public	no	no	added	58552	58572	1784	1785	33120	33140	564	564
+EC2.Operational.one_shot	EC2.ADirect	EC2/ADirect.lean	15	public	yes	no	added	58575	58887	1786	1792	33141	33453	565	565
+EC2.Operational.optimal_rate	EC2.Rate	EC2/Rate.lean	66	public	yes	yes	added	58890	58900	1793	1794	33454	33464	566	566
+EC2.Operational.outer.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	58903	58916						
+EC2.Operational.outer_mass	EC2.ARankEntropy	EC2/ARankEntropy.lean	63	public	no	no	added	58919	58934	1795	1797	33465	33481	567	567
+EC2.Operational.outer_mul	EC2.ARank	EC2/ARank.lean	18	public	no	no	added	58937	58978	1798	1802	33482	33523	568	568
+EC2.Operational.outer_scale	EC2.APrepare	EC2/APrepare.lean	124	public	no	no	added	58981	59003	1803	1804	33524	33546	569	569
+EC2.Operational.phase.eq_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	59006	59011						
+EC2.Operational.phase_average	EC2.APrepare	EC2/APrepare.lean	31	public	no	no	added	59014	59027	1805	1807	33547	33560	570	570
+EC2.Operational.phase_conj	EC2.APrepare	EC2/APrepare.lean	18	public	no	no	added	59030	59041	1808	1809	33561	33572	571	571
+EC2.Operational.phase_sq	EC2.APrepare	EC2/APrepare.lean	20	public	no	no	added	59044	59048	1810	1811	33573	33577	572	572
+EC2.Operational.prepare_factored	EC2.APrepare	EC2/APrepare.lean	157	public	yes	no	added	59051	59092	1812	1817	33578	33619	573	573
+EC2.Operational.prepare_factored._simp_1_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	59095	59122						
+EC2.Operational.prepare_factored._simp_1_2	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	59125	59127						
+EC2.Operational.prepare_rank	EC2.AFactor	EC2/AFactor.lean	65	public	yes	no	added	59130	59205	1818	1819	33620	33695	574	574
+EC2.Operational.pure_distance	EC2.AClose	EC2/AClose.lean	38	public	no	no	added	59208	59214	1820	1821	33696	33703	575	575
+EC2.Operational.reachable.limit	EC2.OperationalLimits	EC2/OperationalLimits.lean	23	public	no	no	added	59217	59217	1822	1823	33704	33705	576	576
+EC2.Operational.regularization_of_strong	EC2.ACost	EC2/ACost.lean	17	public	no	no	added	59220	59220	1824	1824	33706	33706	577	577
+EC2.Operational.row_decomposition	EC2.ATruncate	EC2/ATruncate.lean	58	public	no	no	added	59223	59310	1825	1828	33707	33795	578	578
+EC2.Operational.row_mask_weight	EC2.ATruncate	EC2/ATruncate.lean	82	public	no	no	added	59313	59355	1829	1832	33796	33839	579	579
+EC2.Operational.row_mask_weight._simp_1_1	EC2.ATruncate	EC2/ATruncate.lean		other	no	no	added	59358	59365						
+EC2.Operational.scale.eq_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	59368	59373						
+EC2.Operational.scale_conj	EC2.APrepare	EC2/APrepare.lean	106	public	no	no	added	59376	59387	1833	1833	33840	33851	580	580
+EC2.Operational.scale_square	EC2.APrepare	EC2/APrepare.lean	107	public	no	no	added	59390	59395	1834	1834	33852	33857	581	581
+EC2.Operational.single_bob	EC2.APrepare	EC2/APrepare.lean	140	public	no	no	added	59398	59422	1835	1837	33858	33882	582	582
+EC2.Operational.spectrum_center	EC2.AVariance	EC2/AVariance.lean	23	public	no	no	added	59425	59450	1838	1839	33883	33909	583	583
+EC2.Operational.spectrum_center._simp_1_1	EC2.AVariance	EC2/AVariance.lean		other	no	no	added	59453	59460						
+EC2.Operational.survive.eq_1	EC2.ATruncate	EC2/ATruncate.lean		other	no	no	added	59463	59490						
+EC2.Operational.survive_card	EC2.ATruncate	EC2/ATruncate.lean	40	public	no	no	added	59493	59494	1840	1841	33910	33912	584	584
+EC2.Operational.survive_mass	EC2.ATruncate	EC2/ATruncate.lean	30	public	no	no	added	59497	59510	1842	1843	33913	33927	585	585
+EC2.Operational.tensorTarget.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	59513	59692						
+EC2.Operational.tensor_dispersion	EC2.AVariance	EC2/AVariance.lean	107	public	yes	no	added	59695	59788	1844	1851	33928	34021	586	586
+EC2.Operational.tensor_lower_near	EC2.AConverse	EC2/AConverse.lean	16	public	no	no	added	59791	59857	1852	1856	34022	34088	587	587
+EC2.Operational.trDistance_AB	EC2.ADistance	EC2/ADistance.lean	119	public	yes	no	added	59860	59901	1857	1859	34089	34131	588	588
+EC2.Operational.trDistance_aux	EC2.ADistance	EC2/ADistance.lean	123	public	yes	no	added	59904	59941	1860	1862	34132	34170	589	589
+EC2.Operational.trDistance_eq_zero	EC2.ADistance	EC2/ADistance.lean	16	public	no	no	added	59944	59948	1863	1864	34171	34176	590	590
+EC2.Operational.trDistance_eq_zero._simp_1_1	EC2.ADistance	EC2/ADistance.lean		other	no	no	added	59951	59960						
+EC2.Operational.trDistance_eq_zero._simp_1_2	EC2.ADistance	EC2/ADistance.lean		other	no	no	added	59963	59979						
+EC2.Operational.trDistance_eq_zero._simp_1_3	EC2.ADistance	EC2/ADistance.lean		other	no	no	added	59982	59992						
+EC2.Operational.trDistance_left	EC2.ADistance	EC2/ADistance.lean	111	public	no	no	added	59995	60003	1865	1866	34177	34186	591	591
+EC2.Operational.trDistance_open_lower	EC2.ADistance	EC2/ADistance.lean	48	public	no	no	added	60006	60016	1867	1868	34187	34198	592	592
+EC2.Operational.trDistance_relabel_le	EC2.ADistance	EC2/ADistance.lean	70	public	no	no	added	60019	60024	1869	1870	34199	34204	593	593
+EC2.Operational.trDistance_right	EC2.ADistance	EC2/ADistance.lean	103	public	no	no	added	60027	60035	1871	1872	34205	34214	594	594
+EC2.Operational.traceNorm_left	EC2.ADistance	EC2/ADistance.lean	88	public	no	no	added	60038	60044	1873	1874	34215	34221	595	595
+EC2.Operational.traceNorm_outer_bound	EC2.AClose	EC2/AClose.lean	25	public	no	no	added	60047	60067	1875	1876	34222	34242	596	596
+EC2.Operational.traceNorm_relabel_le	EC2.ADistance	EC2/ADistance.lean	54	public	no	no	added	60070	60079	1877	1878	34243	34252	597	597
+EC2.Operational.traceNorm_right	EC2.ADistance	EC2/ADistance.lean	74	public	no	no	added	60082	60088	1879	1880	34253	34259	598	598
+EC2.Operational.trace_gram_weight	EC2.APrepare	EC2/APrepare.lean	88	public	no	no	added	60091	60112	1881	1882	34260	34282	599	599
+EC2.Operational.truncate	EC2.ATruncate	EC2/ATruncate.lean	90	public	yes	no	added	60115	60141	1883	1889	34283	34309	600	600
+EC2.Operational.truncate._simp_1_1	EC2.ATruncate	EC2/ATruncate.lean		other	no	no	added	60144	60154						
+EC2.Operational.twirl.eq_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	60157	60162						
+EC2.Operational.twirl_gram	EC2.APrepare	EC2/APrepare.lean	48	public	no	no	added	60165	60209	1890	1893	34310	34354	601	601
+EC2.Operational.twirl_isometry	EC2.APrepare	EC2/APrepare.lean	58	public	no	no	added	60212	60260	1894	1897	34355	34403	602	602
+EC2.Operational.twirl_pair	EC2.APrepare	EC2/APrepare.lean	64	public	no	no	added	60263	60277	1898	1900	34404	34418	603	603
+EC2.Operational.twirl_sum	EC2.APrepare	EC2/APrepare.lean	75	public	no	no	added	60280	60341	1901	1903	34419	34480	604	604
+EC2.Operational.twirl_sum._simp_1_1	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	60344	60351						
+EC2.Operational.twirl_sum._simp_1_2	EC2.APrepare	EC2/APrepare.lean		other	no	no	added	60354	60361						
+EC2.Operational.twoTolerance.limit	EC2.OperationalLimits	EC2/OperationalLimits.lean	62	public	no	no	added	60364	60373	1904	1905	34481	34490	605	605
+EC2.Operational.twoTolerance_converse	EC2.OperationalLimits	EC2/OperationalLimits.lean	70	public	yes	no	added	60376	60399	1906	1907	34491	34514	606	606
+EC2.Operational.twoTolerance_direct	EC2.OperationalLimits	EC2/OperationalLimits.lean	81	public	yes	no	added	60402	60422	1908	1909	34515	34535	607	607
+EC2.Operational.twoTolerance_least	EC2.OperationalLimits	EC2/OperationalLimits.lean	91	public	yes	yes	added	60425	60438	1910	1912	34536	34549	608	608
+EC2.Operational.uniform_converse	EC2.AConverse	EC2/AConverse.lean	39	public	yes	yes	added	60441	60740	1913	1920	34550	34849	609	609
+EC2.Operational.weight_dot	EC2.AClose	EC2/AClose.lean	16	public	no	no	added	60743	60761	1921	1922	34850	34868	610	610
+EC2.Operational.weight_unitary	EC2.AClose	EC2/AClose.lean	19	public	no	no	added	60764	60823	1923	1924	34869	34928	611	611
+EC2.Pauli.coordinates._proof_1	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean		other	no	no	upstream	60826	60829						
+EC2.Pauli.coordinates.eq_1	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean		other	no	no	upstream	60832	60859						
+EC2.Pauli.coordinates_observable	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	45	public	no	no	upstream	60862	60863	1925	1926	34929	34930	612	612
+EC2.Pauli.det_unitary_conjugate	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	96	public	no	no	upstream	60866	60991	1927	1928	34931	35056	613	613
+EC2.Pauli.exists_axis_measurement_basis	EC2.ConcurrenceAxes	EC2/ConcurrenceAxes.lean	77	public	no	no	upstream	60994	61154	1929	1930	35057	35217	614	614
+EC2.Pauli.exists_axis_unitary	EC2.ConcurrenceAxes	EC2/ConcurrenceAxes.lean	22	public	no	no	upstream	61157	61191	1931	1932	35218	35252	615	615
+EC2.Pauli.observable._proof_1	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean		other	no	no	upstream	61194	61197						
+EC2.Pauli.observable.eq_1	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean		other	no	no	upstream	61200	61269						
+EC2.Pauli.observable_add	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	113	public	no	no	upstream	61272	61283	1933	1934	35253	35264	616	616
+EC2.Pauli.observable_coordinates	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	50	public	no	no	upstream	61286	61305	1935	1936	35265	35284	617	617
+EC2.Pauli.observable_determinant	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	34	public	no	no	upstream	61308	61313	1937	1938	35285	35290	618	618
+EC2.Pauli.observable_hermitian	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	26	public	no	no	upstream	61316	61330	1939	1939	35291	35305	619	619
+EC2.Pauli.observable_injective	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	80	public	no	no	upstream	61333	61333	1940	1940	35306	35307	620	620
+EC2.Pauli.observable_rotation	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	89	public	no	no	upstream	61336	61457	1941	1942	35308	35429	621	621
+EC2.Pauli.observable_smul	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	118	public	no	no	upstream	61460	61471	1943	1944	35430	35441	622	622
+EC2.Pauli.observable_squared	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	38	public	no	no	upstream	61474	61490	1945	1946	35442	35458	623	623
+EC2.Pauli.observable_trace	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	31	public	no	no	upstream	61493	61497	1947	1947	35459	35463	624	624
+EC2.Pauli.observable_zAxis	EC2.ConcurrenceAxes	EC2/ConcurrenceAxes.lean	15	public	no	no	upstream	61500	61532	1948	1948	35464	35496	625	625
+EC2.Pauli.rotation_add	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	124	public	no	no	upstream	61535	61579	1949	1950	35497	35541	626	626
+EC2.Pauli.rotation_comp	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	148	public	no	no	upstream	61582	61751	1951	1952	35542	35711	627	627
+EC2.Pauli.rotation_dot	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	134	public	no	no	upstream	61754	61788	1953	1954	35712	35746	628	628
+EC2.Pauli.rotation_inverse	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	157	public	no	no	upstream	61791	62008	1955	1956	35747	35964	629	629
+EC2.Pauli.rotation_inverse'	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	161	public	no	no	upstream	62011	62232	1957	1958	35965	36186	630	630
+EC2.Pauli.rotation_one	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	144	public	no	no	upstream	62235	62313	1959	1959	36187	36265	631	631
+EC2.Pauli.rotation_smul	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	129	public	no	no	upstream	62316	62360	1960	1961	36266	36310	632	632
+EC2.Pauli.rotation_sqLength	EC2.ConcurrencePauli	EC2/ConcurrencePauli.lean	107	public	no	no	upstream	62363	62396	1962	1963	36311	36344	633	633
+EC2.Pauli.zAxis.eq_1	EC2.ConcurrenceAxes	EC2/ConcurrenceAxes.lean		other	no	no	upstream	62399	62405						
+EC2.TensorPowerStrong._proof_1	EC2.ConsequencesQuantum	EC2/ConsequencesQuantum.lean		other	no	no	upstream	62408	62408						
+EC2.TensorPowerStrong._proof_2	EC2.ConsequencesQuantum	EC2/ConsequencesQuantum.lean		other	no	no	upstream	62411	62411						
+EC2.Wootters.H_nonneg	EC2.WSpectrum	EC2/WSpectrum.lean	60	public	no	no	added	62414	62513	1964	1964	36345	36444	634	634
+EC2.Wootters.J_adj	EC2.WSpectrum	EC2/WSpectrum.lean	28	public	no	no	added	62516	62534	1965	1965	36445	36463	635	635
+EC2.Wootters.J_transpose	EC2.WSpectrum	EC2/WSpectrum.lean	25	public	no	no	added	62537	62542	1966	1966	36464	36469	636	636
+EC2.Wootters.MaximalTurn.diag_order	EC2.WTakagi	EC2/WTakagi.lean	107	public	no	no	added	62545	62547	1967	1968	36470	36472	637	637
+EC2.Wootters.MaximalTurn.diag_positive	EC2.WTakagi	EC2/WTakagi.lean	78	public	no	no	added	62550	62552	1969	1970	36473	36475	638	638
+EC2.Wootters.MaximalTurn.off	EC2.WTakagi	EC2/WTakagi.lean	113	public	no	no	added	62555	62560	1971	1972	36476	36481	639	639
+EC2.Wootters.MaximalTurn.pair	EC2.WTakagi	EC2/WTakagi.lean	97	public	no	no	added	62563	62690	1973	1982	36482	36609	640	640
+EC2.Wootters.arc.eq_1	EC2.WPolygon	EC2/WPolygon.lean		other	no	no	added	62693	62702						
+EC2.Wootters.arc_norm	EC2.WPolygon	EC2/WPolygon.lean	17	public	no	no	added	62705	62712	1983	1983	36610	36617	641	641
+EC2.Wootters.arc_norm._simp_1_2	EC2.WPolygon	EC2/WPolygon.lean		other	no	no	added	62715	62721						
+EC2.Wootters.charpoly_turn	EC2.WSpectrum	EC2/WSpectrum.lean	50	public	no	no	added	62724	62789	1984	1985	36618	36684	642	642
+EC2.Wootters.colVector.eq_1	EC2.WEqualize	EC2/WEqualize.lean		other	no	no	added	62792	62807						
+EC2.Wootters.column_sum_sq	EC2.WLower	EC2/WLower.lean	21	public	no	no	added	62810	62840	1986	1987	36685	36716	643	643
+EC2.Wootters.column_sum_sq._simp_1_1	EC2.WLower	EC2/WLower.lean		other	no	no	added	62843	62863						
+EC2.Wootters.column_sum_sq._simp_1_2	EC2.WLower	EC2/WLower.lean		other	no	no	added	62866	62868						
+EC2.Wootters.columns.eq_1	EC2.WLower	EC2/WLower.lean		other	no	no	added	62871	62911						
+EC2.Wootters.columns_cost	EC2.WLower	EC2/WLower.lean	92	public	no	no	added	62914	62942	1988	1989	36717	36745	644	644
+EC2.Wootters.columns_gram	EC2.WLower	EC2/WLower.lean	76	public	no	no	added	62945	63002	1990	1992	36746	36803	645	645
+EC2.Wootters.common_ensemble	EC2.WEqualize	EC2/WEqualize.lean	136	public	yes	no	added	63005	63084	1993	1999	36804	36883	646	646
+EC2.Wootters.common_factor	EC2.WEqualize	EC2/WEqualize.lean	94	public	no	no	added	63087	63142	2000	2004	36884	36939	647	647
+EC2.Wootters.complexify_apply	EC2.WHollow	EC2/WHollow.lean	86	public	no	no	added	63145	63146	2005	2006	36940	36941	648	648
+EC2.Wootters.complexify_mem	EC2.WHollow	EC2/WHollow.lean	89	public	no	no	added	63149	63191	2007	2008	36942	36985	649	649
+EC2.Wootters.complexify_mem._simp_1_1	EC2.WHollow	EC2/WHollow.lean		other	no	no	added	63194	63196						
+EC2.Wootters.complexify_mem._simp_1_2	EC2.WHollow	EC2/WHollow.lean		other	no	no	added	63199	63201						
+EC2.Wootters.diag_after_takagi	EC2.WLower	EC2/WLower.lean	40	public	no	no	added	63204	63251	2009	2013	36986	37034	650	650
+EC2.Wootters.entropy_pure	EC2.WPure	EC2/WPure.lean	59	public	yes	no	added	63254	63275	2014	2015	37035	37056	651	651
+EC2.Wootters.equalize_signed	EC2.WEqualize	EC2/WEqualize.lean	57	public	no	no	added	63278	63337	2016	2021	37057	37116	652	652
+EC2.Wootters.equalize_signed._simp_1_1	EC2.WEqualize	EC2/WEqualize.lean		other	no	no	added	63340	63350						
+EC2.Wootters.exists_maximal	EC2.WTakagi	EC2/WTakagi.lean	57	public	no	no	added	63353	63380	2022	2023	37117	37144	653	653
+EC2.Wootters.formation_of_common	EC2.WPure	EC2/WPure.lean	93	public	no	no	added	63383	63461	2024	2028	37145	37223	654	654
+EC2.Wootters.formula_of_factor	EC2.WSpectrum	EC2/WSpectrum.lean	139	public	yes	no	added	63464	63649	2029	2038	37224	37410	655	655
+EC2.Wootters.gram_unitary	EC2.WSpectrum	EC2/WSpectrum.lean	45	public	no	no	added	63652	63720	2039	2040	37411	37479	656	656
+EC2.Wootters.hollow	EC2.WHollow	EC2/WHollow.lean	58	public	yes	no	added	63723	63751	2041	2042	37480	37508	657	657
+EC2.Wootters.hollow_complex	EC2.WPolygon	EC2/WPolygon.lean	83	public	no	no	added	63754	63841	2043	2046	37509	37596	658	658
+EC2.Wootters.homogeneous_cost	EC2.WEqualize	EC2/WEqualize.lean	87	public	no	no	added	63844	63861	2047	2049	37597	37614	659	659
+EC2.Wootters.largeRoot._proof_1	EC2.WPure	EC2/WPure.lean		other	no	no	added	63864	63866						
+EC2.Wootters.largeRoot.eq_1	EC2.WPure	EC2/WPure.lean		other	no	no	added	63869	63880						
+EC2.Wootters.linear_term_zero	EC2.WTakagi	EC2/WTakagi.lean	17	public	no	no	added	63883	63910	2050	2050	37615	37642	660	660
+EC2.Wootters.linear_term_zero._simp_1_1	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	63913	63919						
+EC2.Wootters.linear_term_zero._simp_1_2	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	63922	63928						
+EC2.Wootters.linear_term_zero._simp_1_3	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	63931	63937						
+EC2.Wootters.linear_term_zero._simp_1_4	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	63940	63946						
+EC2.Wootters.linear_term_zero._simp_1_5	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	63949	63970						
+EC2.Wootters.linear_term_zero._simp_1_6	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	63973	63991						
+EC2.Wootters.linear_term_zero._simp_1_7	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	63994	64008						
+EC2.Wootters.mean_rotation	EC2.WHollow	EC2/WHollow.lean	19	public	no	no	added	64011	64064	2051	2054	37643	37696	661	661
+EC2.Wootters.min_diag_pair	EC2.WHollow	EC2/WHollow.lean	44	public	no	no	added	64067	64092	2055	2057	37697	37723	662	662
+EC2.Wootters.mixed_lower	EC2.WPure	EC2/WPure.lean	70	public	yes	no	added	64095	64115	2058	2058	37724	37744	663	663
+EC2.Wootters.norm_lin_le	EC2.WSpectrum	EC2/WSpectrum.lean	123	public	no	no	added	64118	64392	2059	2060	37745	38019	664	664
+EC2.Wootters.norm_sum_lower	EC2.WLower	EC2/WLower.lean	30	public	no	no	added	64395	64407	2061	2062	38020	38032	665	665
+EC2.Wootters.norm_sum_lower._abel_1_1	EC2.WLower	EC2/WLower.lean		other	no	no	added	64410	64424						
+EC2.Wootters.pair.eq_1	EC2.WSpectrum	EC2/WSpectrum.lean		other	no	no	added	64427	64448						
+EC2.Wootters.pair_diag	EC2.WSpectrum	EC2/WSpectrum.lean	40	public	no	no	added	64451	64482	2063	2064	38033	38064	666	666
+EC2.Wootters.pair_gram	EC2.WSpectrum	EC2/WSpectrum.lean	78	public	no	no	added	64485	64589	2065	2069	38065	38169	667	667
+EC2.Wootters.pair_mul	EC2.WSpectrum	EC2/WSpectrum.lean	36	public	no	no	added	64592	64605	2070	2071	38170	38183	668	668
+EC2.Wootters.pair_symm	EC2.WSpectrum	EC2/WSpectrum.lean	33	public	no	no	added	64608	64611	2072	2073	38184	38187	669	669
+EC2.Wootters.phase_align	EC2.WTakagi	EC2/WTakagi.lean	69	public	no	no	added	64614	64622	2074	2074	38188	38196	670	670
+EC2.Wootters.plane.congr_simp	EC2.WPlane	EC2/WPlane.lean		other	no	no	added	64625	64638	2075	2087	38197	38211	671	671
+EC2.Wootters.plane.eq_1	EC2.WPlane	EC2/WPlane.lean		other	no	no	added	64641	64759						
+EC2.Wootters.plane_col_i	EC2.WPlane	EC2/WPlane.lean	56	public	no	no	added	64762	64811	2088	2089	38212	38261	672	672
+EC2.Wootters.plane_col_j	EC2.WPlane	EC2/WPlane.lean	60	public	no	no	added	64814	64900	2090	2091	38262	38349	673	673
+EC2.Wootters.plane_col_k	EC2.WPlane	EC2/WPlane.lean	64	public	no	no	added	64903	64926	2092	2093	38350	38374	674	674
+EC2.Wootters.plane_mem	EC2.WPlane	EC2/WPlane.lean	68	public	no	no	added	64929	65060	2094	2096	38375	38507	675	675
+EC2.Wootters.plane_mem._simp_1_2	EC2.WPlane	EC2/WPlane.lean		other	no	no	added	65063	65069						
+EC2.Wootters.plane_mem._simp_1_4	EC2.WPlane	EC2/WPlane.lean		other	no	no	added	65072	65072						
+EC2.Wootters.polygon_phases	EC2.WPolygon	EC2/WPolygon.lean	24	public	yes	no	added	65075	65114	2097	2099	38508	38547	676	676
+EC2.Wootters.polygon_phases._simp_1_2	EC2.WPolygon	EC2/WPolygon.lean		other	no	no	added	65117	65125						
+EC2.Wootters.polygon_phases._simp_1_3	EC2.WPolygon	EC2/WPolygon.lean		other	no	no	added	65128	65130						
+EC2.Wootters.polygon_phases._simp_1_4	EC2.WPolygon	EC2/WPolygon.lean		other	no	no	added	65133	65135						
+EC2.Wootters.pure_marginal_gram	EC2.WPure	EC2/WPure.lean	17	public	no	no	added	65138	65162	2100	2102	38548	38573	677	677
+EC2.Wootters.pure_roots	EC2.WPure	EC2/WPure.lean	38	public	no	no	added	65165	65245	2103	2107	38574	38654	678	678
+EC2.Wootters.raw_spectrum	EC2.WSpectrum	EC2/WSpectrum.lean	85	public	no	no	added	65248	65453	2108	2115	38655	38860	679	679
+EC2.Wootters.realGram.eq_1	EC2.WEqualize	EC2/WEqualize.lean		other	no	no	added	65456	65482						
+EC2.Wootters.realGram_diag	EC2.WEqualize	EC2/WEqualize.lean	80	public	no	no	added	65485	65491	2116	2117	38861	38867	680	680
+EC2.Wootters.realGram_diag._simp_1_2	EC2.WEqualize	EC2/WEqualize.lean		other	no	no	added	65494	65514						
+EC2.Wootters.realGram_trace	EC2.WEqualize	EC2/WEqualize.lean	25	public	no	no	added	65517	65563	2118	2120	38868	38914	681	681
+EC2.Wootters.realGram_turn	EC2.WEqualize	EC2/WEqualize.lean	33	public	no	no	added	65566	65579	2121	2123	38915	38928	682	682
+EC2.Wootters.real_diag_turn	EC2.WEqualize	EC2/WEqualize.lean	45	public	no	no	added	65582	65587	2124	2126	38929	38935	683	683
+EC2.Wootters.root_spectrum	EC2.WSpectrum	EC2/WSpectrum.lean	105	public	yes	no	added	65590	65792	2127	2135	38936	39138	684	684
+EC2.Wootters.roots_of_trace_det	EC2.WPure	EC2/WPure.lean	25	public	no	no	added	65795	65818	2136	2140	39139	39162	685	685
+EC2.Wootters.sandwich_charpoly	EC2.WSpectrum	EC2/WSpectrum.lean	73	public	no	no	added	65821	65970	2141	2142	39163	39312	686	686
+EC2.Wootters.spectral_le_concurrence	EC2.WLower	EC2/WLower.lean	112	public	yes	no	added	65973	65983	2143	2144	39313	39323	687	687
+EC2.Wootters.spin_flip_mat	EC2.WSpectrum	EC2/WSpectrum.lean	68	public	no	no	added	65986	66040	2145	2147	39324	39378	688	688
+EC2.Wootters.sqrt_phase	EC2.WPlane	EC2/WPlane.lean	159	public	no	no	added	66043	66056	2148	2148	39379	39392	689	689
+EC2.Wootters.sum_pair_le	EC2.WPlane	EC2/WPlane.lean	32	public	no	no	added	66059	66066	2149	2150	39393	39400	690	690
+EC2.Wootters.sum_positive_excess_iff	EC2.WSpectrum	EC2/WSpectrum.lean	132	public	no	no	added	66069	66077	2151	2152	39401	39410	691	691
+EC2.Wootters.sum_positive_excess_iff._simp_1_1	EC2.WSpectrum	EC2/WSpectrum.lean		other	no	no	added	66080	66095						
+EC2.Wootters.sum_positive_excess_iff._simp_1_2	EC2.WSpectrum	EC2/WSpectrum.lean		other	no	no	added	66098	66114						
+EC2.Wootters.takagi	EC2.WTakagi	EC2/WTakagi.lean	145	public	yes	no	added	66117	66155	2153	2155	39411	39449	692	692
+EC2.Wootters.takagi_bound	EC2.WLower	EC2/WLower.lean	56	public	no	no	added	66158	66200	2156	2161	39450	39493	693	693
+EC2.Wootters.takagi_bound._simp_1_1	EC2.WLower	EC2/WLower.lean		other	no	no	added	66203	66210						
+EC2.Wootters.turn.eq_1	EC2.WPlane	EC2/WPlane.lean		other	no	no	added	66213	66246						
+EC2.Wootters.turn_diag_diag	EC2.WPlane	EC2/WPlane.lean	143	public	no	no	added	66249	66299	2162	2163	39494	39545	694	694
+EC2.Wootters.turn_diagonal	EC2.WPlane	EC2/WPlane.lean	139	public	no	no	added	66302	66335	2164	2165	39546	39579	695	695
+EC2.Wootters.turn_entry	EC2.WPlane	EC2/WPlane.lean	115	public	no	no	added	66338	66376	2166	2167	39580	39618	696	696
+EC2.Wootters.turn_i	EC2.WPlane	EC2/WPlane.lean	123	public	no	no	added	66379	66472	2168	2170	39619	39712	697	697
+EC2.Wootters.turn_j	EC2.WPlane	EC2/WPlane.lean	129	public	no	no	added	66475	66621	2171	2176	39713	39860	698	698
+EC2.Wootters.turn_k	EC2.WPlane	EC2/WPlane.lean	135	public	no	no	added	66624	66628	2177	2179	39861	39866	699	699
+EC2.Wootters.turn_mul	EC2.WPlane	EC2/WPlane.lean	109	public	no	no	added	66631	66651	2180	2181	39867	39887	700	700
+EC2.Wootters.turn_symm	EC2.WPlane	EC2/WPlane.lean	112	public	no	no	added	66654	66658	2182	2183	39888	39893	701	701
+EC2.Wootters.unitary_compact	EC2.WPlane	EC2/WPlane.lean	23	public	no	no	added	66661	66697	2184	2185	39894	39931	702	702
+EC2.Wootters.unitary_diag	EC2.WPlane	EC2/WPlane.lean	152	public	no	no	added	66700	66726	2186	2187	39932	39958	703	703
+EC2.Wootters.walsh._proof_1	EC2.WPolygon	EC2/WPolygon.lean		other	no	no	added	66729	66731						
+EC2.Wootters.walsh.eq_1	EC2.WPolygon	EC2/WPolygon.lean		other	no	no	added	66734	66880						
+EC2.Wootters.walsh_mem	EC2.WPolygon	EC2/WPolygon.lean	72	public	no	no	added	66883	66932	2188	2188	39959	40008	704	704
+EC2.Wootters.walsh_square	EC2.WPolygon	EC2/WPolygon.lean	80	public	no	no	added	66935	66947	2189	2189	40009	40021	705	705
+EC2.Wootters.wt.eq_1	EC2.WTakagi	EC2/WTakagi.lean		other	no	no	added	66950	66953						
+EC2.Wootters.wt_lt	EC2.WTakagi	EC2/WTakagi.lean	43	public	no	no	added	66956	66957	2190	2190	40022	40023	706	706
+EC2.Wootters.wt_ne	EC2.WTakagi	EC2/WTakagi.lean	47	public	no	no	added	66960	66960	2191	2191	40024	40025	707	707
+EC2.Wootters.wt_pos	EC2.WTakagi	EC2/WTakagi.lean	40	public	no	no	added	66963	66965	2192	2192	40026	40028	708	708
+EC2.arbitrary_partner_additivity	EC2.Targets	EC2/Targets.lean	35	public	no	yes	upstream	66968	67024	2193	2199	40029	40085	709	709
+EC2.balanced_complex_rectangular_block_entropy	EC2.BlockEntropy	EC2/BlockEntropy.lean	28	public	no	yes	upstream	67027	67134	2200	2210	40086	40194	710	710
+EC2.blockEnsemble.congr_simp	EC2.BlockEnsemble	EC2/BlockEnsemble.lean		other	no	no	upstream	67137	67166	2211	2213	40195	40224	711	711
+EC2.blockEnsemble_cost	EC2.BlockEnsemble	EC2/BlockEnsemble.lean	54	public	yes	yes	upstream	67169	67225	2214	2219	40225	40281	712	712
+EC2.blockEnsemble_cost_entry	EC2.BlockEnsemble	EC2/BlockEnsemble.lean	36	public	no	no	upstream	67228	67276	2220	2225	40282	40330	713	713
+EC2.blockEnsemble_mix	EC2.BlockEnsemble	EC2/BlockEnsemble.lean	28	public	yes	yes	upstream	67279	67324	2226	2229	40331	40376	714	714
+EC2.blockEnsemble_weight	EC2.BlockEnsemble	EC2/BlockEnsemble.lean	23	public	no	no	upstream	67327	67362	2230	2233	40377	40412	715	715
+EC2.canonicalKet._proof_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	67365	67481						
+EC2.canonicalKet._simp_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	67484	67495						
+EC2.canonicalKet.eq_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	67498	67613						
+EC2.canonicalMass_eq_one_of_matrix	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean	98	public	no	no	upstream	67616	67628	2234	2236	40413	40425	716	716
+EC2.canonicalState.congr_simp	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	67631	67676	2237	2240	40426	40471	717	717
+EC2.canonicalState.eq_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	67679	67715						
+EC2.canonicalState_matrix	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean	32	public	no	no	upstream	67718	67723	2241	2242	40472	40477	718	718
+EC2.canonical_fixed_axis_concurrence	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean	57	public	no	no	upstream	67726	67737	2243	2250	40478	40489	719	719
+EC2.coefficientMatrix.eq_1	EC2.AFactor	EC2/AFactor.lean		other	no	no	added	67740	67745						
+EC2.coefficientMatrix_weight	EC2.BasisTransport	EC2/BasisTransport.lean	30	public	no	no	upstream	67748	67751	2251	2252	40490	40493	720	720
+EC2.complex_rectangular_hanner	EC2.HRect	EC2/HRect.lean	93	public	yes	yes	added	67754	67754	2253	2253	40494	40494	721	721
+EC2.componentWeight.eq_1	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	67757	67763						
+EC2.componentWeight_sum	EC2.Measurements	EC2/Measurements.lean	56	public	no	no	upstream	67766	67771	2254	2255	40495	40500	722	722
+EC2.concurrence._proof_1	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean		other	no	no	upstream	67774	67774						
+EC2.concurrence.eq_1	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean		other	no	no	upstream	67777	67795						
+EC2.concurrence_canonical_le	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean	46	public	no	no	upstream	67798	67813	2256	2260	40501	40516	723	723
+EC2.concurrence_finite_jensen	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	79	public	no	no	upstream	67816	67866	2261	2262	40517	40567	724	724
+EC2.concurrence_le_gram_columns	EC2.ConcurrenceGram	EC2/ConcurrenceGram.lean	20	public	no	no	upstream	67869	67962	2263	2265	40568	40661	725	725
+EC2.concurrence_le_one	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	84	public	yes	no	upstream	67965	67975	2266	2266	40662	40672	726	726
+EC2.concurrence_le_twice_coherence_of_zero_diagonal	EC2.ConcurrenceGram	EC2/ConcurrenceGram.lean	63	public	no	no	upstream	67978	68057	2267	2268	40673	40752	727	727
+EC2.concurrence_localConj	EC2.ConcurrenceCovariance	EC2/ConcurrenceCovariance.lean	48	public	no	no	upstream	68060	68106	2269	2270	40753	40799	728	728
+EC2.concurrence_nonneg	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	49	public	yes	no	upstream	68109	68119	2271	2271	40800	40810	729	729
+EC2.concurrence_pure	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	52	public	yes	yes	upstream	68122	68218	2272	2273	40811	40907	730	730
+EC2.concurrence_pure_product	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	69	public	no	no	upstream	68221	68233	2274	2274	40908	40921	731	731
+EC2.concurrence_traceLeft_le_column_determinants	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean	55	public	no	no	upstream	68236	68366	2275	2277	40922	41052	732	732
+EC2.concurrence_zero_fixed_axis_bound	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	184	public	no	no	upstream	68369	68379	2278	2279	41053	41063	733	733
+EC2.conditionalEnsemble._proof_1	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	68382	68388						
+EC2.conditionalEnsemble.congr_simp	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	68391	68395	2280	2281	41064	41069	734	734
+EC2.conditionalEnsemble_mix	EC2.Measurements	EC2/Measurements.lean	64	public	no	no	upstream	68398	68405	2282	2284	41070	41078	735	735
+EC2.conditionalKet.congr_simp	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	68408	68410	2285	2286	41079	41081	736	736
+EC2.conditionalKet.eq_1	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	68413	68428						
+EC2.conj_phaseOf_mul	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean	27	public	no	no	upstream	68431	68444	2287	2287	41082	41095	737	737
+EC2.continuous_formation_twoQubit	EC2.Wootters	EC2/Wootters.lean	50	public	yes	no	added	68447	68473	2288	2288	41096	41122	738	738
+EC2.convex_roof_finite_jensen	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	182	public	no	no	upstream	68476	68490	2289	2291	41123	41138	739	739
+EC2.convex_roof_le_any_ensemble	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	110	public	no	no	upstream	68493	68499	2292	2294	41139	41146	740	740
+EC2.convex_roof_le_quantumRoof	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	122	public	no	no	upstream	68502	68504	2295	2296	41147	41149	741	741
+EC2.convex_roof_unitary_invariant	EC2.LocalUnitary	EC2/LocalUnitary.lean	115	public	no	no	upstream	68507	68538	2297	2300	41150	41181	742	742
+EC2.convex_roof_unitary_le	EC2.LocalUnitary	EC2/LocalUnitary.lean	97	public	no	no	upstream	68541	68573	2301	2304	41182	41214	743	743
+EC2.correlationMatrix.eq_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	68576	68588						
+EC2.correlation_localConj	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	65	public	no	no	upstream	68591	68654	2305	2308	41215	41278	744	744
+EC2.density_mem_pureMatrix_domain	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	38	public	no	no	upstream	68657	68729	2309	2310	41279	41352	745	745
+EC2.diagonalMass._proof_1	EC2.BlockGeneral	EC2/BlockGeneral.lean		other	no	no	added	68732	68735						
+EC2.diagonalMass.eq_1	EC2.BlockGeneral	EC2/BlockGeneral.lean		other	no	no	added	68738	68757						
+EC2.distance_le_one	EC2.TraceDual	EC2/TraceDual.lean	38	public	no	no	added	68760	68762	2311	2311	41353	41355	746	746
+EC2.distance_nonneg	EC2.TraceDual	EC2/TraceDual.lean	35	public	no	no	added	68765	68767	2312	2312	41356	41358	747	747
+EC2.distance_symm	EC2.TraceDual	EC2/TraceDual.lean	43	public	no	no	added	68770	68771	2313	2314	41359	41360	748	748
+EC2.distance_trace	EC2.TraceDual	EC2/TraceDual.lean	27	public	no	no	added	68774	68874	2315	2316	41361	41461	749	749
+EC2.dot3_ext	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	109	public	no	no	upstream	68877	68880	2317	2318	41462	41465	750	750
+EC2.dual_unitary	EC2.TraceDual	EC2/TraceDual.lean	13	public	no	no	added	68883	68947	2319	2320	41466	41530	751	751
+EC2.entanglement_cost_finite	EC2.Targets	EC2/Targets.lean	78	public	no	no	upstream	68950	68964	2321	2324	41531	41545	752	752
+EC2.entanglement_cost_formula	EC2.Targets	EC2/Targets.lean	66	public	no	yes	upstream	68967	68981	2325	2330	41546	41560	753	753
+EC2.entanglement_cost_real_formula	EC2.Targets	EC2/Targets.lean	88	public	no	no	upstream	68984	68998	2331	2336	41561	41575	754	754
+EC2.entropyBits._proof_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	69001	69003						
+EC2.entropyBits.eq_1	EC2.LocalUnitary	EC2/LocalUnitary.lean		other	no	no	upstream	69006	69012						
+EC2.entropyBits_nonneg	EC2.Quantum	EC2/Quantum.lean	22	public	no	no	upstream	69015	69017	2337	2338	41576	41579	755	755
+EC2.entropyBits_prod	EC2.QuantumProductEntropy	EC2/QuantumProductEntropy.lean	10	public	no	no	upstream	69020	69027	2339	2341	41580	41589	756	756
+EC2.entropyBits_prod._simp_1_1	EC2.QuantumProductEntropy	EC2/QuantumProductEntropy.lean		other	no	no	upstream	69030	69037						
+EC2.entropyBits_prod._simp_1_2	EC2.QuantumProductEntropy	EC2/QuantumProductEntropy.lean		other	no	no	upstream	69040	69047						
+EC2.entropyBits_uConj	EC2.LocalUnitary	EC2/LocalUnitary.lean	71	public	no	no	upstream	69050	69076	2342	2343	41590	41617	757	757
+EC2.exists_antidiagonal_phases	EC2.ConcurrenceAntidiagonalPhase	EC2/ConcurrenceAntidiagonalPhase.lean	25	public	no	no	upstream	69079	69106	2344	2345	41618	41645	758	758
+EC2.exists_balanced_maximizing_measurement	EC2.MeasurementBalance	EC2/MeasurementBalance.lean	27	public	no	no	upstream	69109	69187	2346	2349	41646	41724	759	759
+EC2.exists_local_unitary_kernel_face	EC2.ConcurrenceKernelTransport	EC2/ConcurrenceKernelTransport.lean	59	public	no	no	upstream	69190	69323	2350	2351	41725	41858	760	760
+EC2.exists_marginal_axis	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	89	public	no	no	upstream	69326	69326	2352	2352	41859	41860	761	761
+EC2.exists_marginal_axis._simp_1_1	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	69329	69335						
+EC2.exists_marginal_axis._simp_1_2	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	69338	69344						
+EC2.exists_marginal_axis._simp_1_3	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	69347	69353						
+EC2.exists_marginal_axis._simp_1_4	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	69356	69362						
+EC2.exists_marginal_axis._simp_1_5	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	69365	69386						
+EC2.exists_marginal_axis._simp_1_6	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	69389	69407						
+EC2.exists_marginal_axis._simp_1_7	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	69410	69424						
+EC2.exists_nonnegative_antidiagonal_gauge	EC2.ConcurrenceAntidiagonalPhase	EC2/ConcurrenceAntidiagonalPhase.lean	80	public	no	yes	upstream	69427	69490	2353	2360	41861	41924	762	762
+EC2.exists_pure_ensemble_average_lt	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	152	public	no	no	upstream	69493	69510	2361	2366	41925	41942	763	763
+EC2.exists_pure_ensemble_formationBits_lt	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean	65	public	no	yes	upstream	69513	69558	2367	2375	41943	41988	764	764
+EC2.exists_pure_ensemble_formationBits_lt._simp_1_1	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	69561	69571						
+EC2.exists_qubit_row_alignment	EC2.ConcurrenceAlignment	EC2/ConcurrenceAlignment.lean	30	public	no	yes	upstream	69574	69695	2376	2376	41989	42110	765	765
+EC2.fixedSlice_rank_two_concurrence	EC2.ConcurrenceFull	EC2/ConcurrenceFull.lean	47	public	no	yes	upstream	69698	69860	2377	2378	42111	42273	766	766
+EC2.fixed_axis_bound_of_fixed_z	EC2.ConcurrencePhaseAxes	EC2/ConcurrencePhaseAxes.lean	71	public	no	no	upstream	69863	69887	2379	2385	42274	42298	767	767
+EC2.fixed_axis_concurrence	EC2.ConcurrenceFull	EC2/ConcurrenceFull.lean	82	public	no	yes	upstream	69890	69903	2386	2389	42299	42312	768	768
+EC2.fixed_axis_concurrence_closed	EC2.Wootters	EC2/Wootters.lean	44	public	yes	no	added	69906	69918	2390	2392	42313	42325	769	769
+EC2.fixed_axis_concurrence_of_canonical_matrix	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean	106	public	no	no	upstream	69921	69937	2393	2399	42326	42342	770	770
+EC2.fixed_axis_concurrence_zero_diagonal	EC2.ConcurrenceKernelPhase	EC2/ConcurrenceKernelPhase.lean	25	public	no	no	upstream	69940	69992	2400	2405	42343	42395	771	771
+EC2.fixed_axis_concurrence_zero_diagonal_real	EC2.ConcurrenceKernelFace	EC2/ConcurrenceKernelFace.lean	76	public	no	no	upstream	69995	70098	2406	2413	42396	42499	772	772
+EC2.fixed_z_axis_concurrence	EC2.ConcurrenceFull	EC2/ConcurrenceFull.lean	71	public	no	no	upstream	70101	70113	2414	2418	42500	42512	773	773
+EC2.fixed_z_axis_concurrence_nonnegative	EC2.ConcurrenceFull	EC2/ConcurrenceFull.lean	55	public	no	no	upstream	70116	70168	2419	2427	42513	42565	774	774
+EC2.fixed_z_bound_of_nonnegative_gauge	EC2.ConcurrencePhaseAxes	EC2/ConcurrencePhaseAxes.lean	49	public	no	no	upstream	70171	70235	2428	2439	42566	42630	775	775
+EC2.formationBits.congr_simp	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	70238	70248	2440	2442	42631	42641	776	776
+EC2.formationBits.eq_1	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	70251	70261						
+EC2.formationBits_AB_qubitBasisKet	EC2.BasisTransport	EC2/BasisTransport.lean	93	public	no	no	upstream	70264	70358	2443	2446	42642	42736	777	777
+EC2.formationBits_aux_qubitBasisKet	EC2.BasisTransport	EC2/BasisTransport.lean	99	public	no	no	upstream	70361	70437	2447	2451	42737	42813	778	778
+EC2.formationBits_auxiliary_le_blocks	EC2.BlockPureClosure	EC2/BlockPureClosure.lean	28	public	yes	yes	upstream	70440	70480	2452	2456	42814	42854	779	779
+EC2.formationBits_finite_jensen	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean	41	public	no	yes	upstream	70483	70509	2457	2459	42855	42882	780	780
+EC2.formationBits_le_pure_average	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean	56	public	no	no	upstream	70512	70538	2460	2463	42883	42910	781	781
+EC2.formationBits_localConj	EC2.LocalEntropy	EC2/LocalEntropy.lean	88	public	no	no	upstream	70541	70597	2464	2466	42911	42967	782	782
+EC2.formationBits_lower_bound_over_pure_ensembles	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean	82	public	no	no	upstream	70600	70642	2467	2475	42968	43010	783	783
+EC2.formationBits_nonneg	EC2.Quantum	EC2/Quantum.lean	26	public	no	no	upstream	70645	70651	2476	2477	43011	43017	784	784
+EC2.formationBits_partner_additivity	EC2.ConvexRoofClosure	EC2/ConvexRoofClosure.lean	70	public	no	no	upstream	70654	70807	2478	2485	43018	43171	785	785
+EC2.formationBits_partner_additivity_of_strong	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	131	public	no	no	upstream	70810	70914	2486	2491	43172	43276	786	786
+EC2.formationBits_partner_lower_bound	EC2.ConvexRoofClosure	EC2/ConvexRoofClosure.lean	62	public	no	no	upstream	70917	71021	2492	2497	43277	43381	787	787
+EC2.formationBits_partner_subadditivity	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	116	public	no	yes	upstream	71024	71071	2498	2501	43382	43429	788	788
+EC2.formationBits_pure	EC2.Quantum	EC2/Quantum.lean	31	public	no	no	upstream	71074	71084	2502	2504	43430	43440	789	789
+EC2.formationBits_tensorPowerSucc_of_strong	EC2.ConsequencesQuantum	EC2/ConsequencesQuantum.lean	27	public	no	no	upstream	71087	71116	2505	2507	43441	43470	790	790
+EC2.formationBits_tensorPower_limit	EC2.ConsequencesQuantum	EC2/ConsequencesQuantum.lean	54	public	no	no	upstream	71119	71151	2508	2511	43471	43503	791	791
+EC2.formationBits_tensorPower_of_strong	EC2.ConsequencesQuantum	EC2/ConsequencesQuantum.lean	40	public	no	no	upstream	71154	71203	2512	2514	43504	43553	792	792
+EC2.formationPureCostNats._proof_1	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	71206	71212						
+EC2.formationPureCostNats._proof_2	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	71215	71223						
+EC2.formationPureCostNats._proof_3	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	71226	71249						
+EC2.formationPureCostNats.congr_simp	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	71252	71257	2515	2517	43554	43559	793	793
+EC2.formationPureCostNats_mk	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean	32	public	no	no	upstream	71260	71268	2518	2520	43560	43569	794	794
+EC2.formation_tensor_power	EC2.Targets	EC2/Targets.lean	55	public	no	yes	upstream	71271	71313	2521	2525	43570	43612	795	795
+EC2.fourOutcomeBits._proof_1	EC2.BlockGeneral	EC2/BlockGeneral.lean		other	no	no	added	71316	71318						
+EC2.fourOutcomeBits.eq_1	EC2.BlockGeneral	EC2/BlockGeneral.lean		other	no	no	added	71321	71332						
+EC2.general_block_entropy_of_hanner	EC2.BlockGeneral	EC2/BlockGeneral.lean	79	public	no	no	added	71335	71394	2526	2535	43613	43674	796	796
+EC2.gramHermitian._proof_1	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	71397	71437						
+EC2.gramHermitian.eq_1	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	71440	71495						
+EC2.gramMass_eq_matrixWeight	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	36	public	no	no	upstream	71498	71501	2536	2537	43675	43679	797	797
+EC2.gramState.eq_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	71504	71513						
+EC2.gramState_entropy	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	49	public	no	no	upstream	71516	71528	2538	2540	43680	43693	798	798
+EC2.gramState_hermitian	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	44	public	no	no	upstream	71531	71544	2541	2543	43694	43708	799	799
+EC2.gramState_matrix	EC2.Quantum	EC2/Quantum.lean	82	public	yes	no	upstream	71547	71572	2544	2545	43709	43735	800	800
+EC2.gram_two_row_zero	EC2.ConcurrenceGram	EC2/ConcurrenceGram.lean	46	public	no	no	upstream	71575	71601	2546	2547	43736	43762	801	801
+EC2.hermitianEntropy._proof_1	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	71604	71628						
+EC2.hermitianEntropy.eq_1	EC2.WPure	EC2/WPure.lean		other	no	no	added	71631	71649						
+EC2.hermitianEntropy_smul	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	20	public	no	no	upstream	71652	71737	2548	2549	43763	43848	802	802
+EC2.inverse_local_unitary_adjoint	EC2.ConcurrenceKernelTransport	EC2/ConcurrenceKernelTransport.lean	50	public	no	no	upstream	71740	72289	2550	2551	43849	44398	803	803
+EC2.joint_probabilities_balanced	EC2.Measurements	EC2/Measurements.lean	134	public	no	no	upstream	72292	72366	2552	2557	44399	44473	804	804
+EC2.ketOfMatrix._proof_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	72369	72380						
+EC2.ketOfMatrix.congr_simp	EC2.BasisTransport	EC2/BasisTransport.lean		other	no	no	upstream	72383	72395	2558	2559	44474	44487	805	805
+EC2.ketOfMatrix.eq_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	72398	72407						
+EC2.ketOfMatrix_coefficientMatrix	EC2.BasisTransport	EC2/BasisTransport.lean	33	public	no	no	upstream	72410	72415	2560	2561	44488	44493	806	806
+EC2.le_transverseBound_of_witness	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	157	public	no	no	upstream	72418	72447	2562	2567	44494	44523	807	807
+EC2.localConj_phase_apply	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean	56	public	no	no	upstream	72450	72497	2568	2571	44524	44571	808	808
+EC2.localConj_phase_marginalA	EC2.ConcurrenceAntidiagonalPhase	EC2/ConcurrenceAntidiagonalPhase.lean	48	public	no	no	upstream	72500	72560	2572	2575	44572	44632	809	809
+EC2.localConj_phase_marginalB	EC2.ConcurrenceAntidiagonalPhase	EC2/ConcurrenceAntidiagonalPhase.lean	63	public	no	no	upstream	72563	72623	2576	2579	44633	44693	810	810
+EC2.marginalAB.eq_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	72626	72690						
+EC2.marginalAB_mix	EC2.Measurements	EC2/Measurements.lean	121	public	no	yes	upstream	72693	72768	2580	2582	44694	44769	811	811
+EC2.marginalAB_partnerProduct	EC2.Quantum	EC2/Quantum.lean	137	public	no	no	upstream	72771	72794	2583	2585	44770	44794	812	812
+EC2.marginalAB_qubitBasisChange	EC2.BasisTransport	EC2/BasisTransport.lean	72	public	no	no	upstream	72797	72858	2586	2588	44795	44857	813	813
+EC2.marginalAux.eq_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	72861	72920						
+EC2.marginalAux_mix	EC2.Measurements	EC2/Measurements.lean	126	public	no	yes	upstream	72923	72982	2589	2591	44858	44917	814	814
+EC2.marginalAux_partnerProduct	EC2.Quantum	EC2/Quantum.lean	141	public	no	no	upstream	72985	73003	2592	2594	44918	44937	815	815
+EC2.marginalAux_qubitBasisChange	EC2.BasisTransport	EC2/BasisTransport.lean	79	public	no	no	upstream	73006	73058	2595	2597	44938	44991	816	816
+EC2.marginalAxisA_localConj_phase	EC2.ConcurrencePhaseAxes	EC2/ConcurrencePhaseAxes.lean	31	public	no	no	upstream	73061	73079	2598	2600	44992	45010	817	817
+EC2.marginalAxisB_localConj_phase	EC2.ConcurrencePhaseAxes	EC2/ConcurrencePhaseAxes.lean	39	public	no	no	upstream	73082	73100	2601	2603	45011	45029	818	818
+EC2.marginalAxis_rotation	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	144	public	no	no	upstream	73103	73135	2604	2605	45030	45062	819	819
+EC2.marginalBlochA.eq_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	73138	73147						
+EC2.marginalBlochA_localConj	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	121	public	no	no	upstream	73150	73196	2606	2607	45063	45109	820	820
+EC2.marginalBlochB.eq_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	73199	73208						
+EC2.marginalBlochB_localConj	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	132	public	no	no	upstream	73211	73257	2608	2609	45110	45156	821	821
+EC2.marginal_expectation_left_localConj	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	78	public	no	no	upstream	73260	73309	2610	2613	45157	45206	822	822
+EC2.marginal_expectation_right_localConj	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	94	public	no	no	upstream	73312	73361	2614	2617	45207	45256	823	823
+EC2.matrixBlock.eq_1	EC2.BlockGeneral	EC2/BlockGeneral.lean		other	no	no	added	73364	73367						
+EC2.matrixBlock_weight_eq_AB_probability	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	77	public	no	no	upstream	73370	73407	2618	2621	45257	45295	824	824
+EC2.matrixBlock_weight_eq_AB_probability._simp_1_1	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	73410	73412						
+EC2.matrixWeight.eq_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	73415	73427						
+EC2.matrixWeight_eq_zero	EC2.Quantum	EC2/Quantum.lean	52	public	no	no	upstream	73430	73438	2622	2623	45296	45305	825	825
+EC2.matrixWeight_ne_zero_exists	EC2.Quantum	EC2/Quantum.lean	65	public	no	no	upstream	73441	73447	2624	2625	45306	45313	826	826
+EC2.matrixWeight_nonneg	EC2.Quantum	EC2/Quantum.lean	46	public	no	no	upstream	73450	73453	2626	2627	45314	45318	827	827
+EC2.matrixWeight_zero	EC2.Quantum	EC2/Quantum.lean	49	public	no	no	upstream	73456	73462	2628	2628	45319	45326	828	828
+EC2.matrix_traceLeft_local_conj	EC2.LocalEntropy	EC2/LocalEntropy.lean	45	public	no	no	upstream	73465	73723	2629	2633	45327	45586	829	829
+EC2.matrix_traceLeft_local_conj._simp_1_1	EC2.LocalEntropy	EC2/LocalEntropy.lean		other	no	no	upstream	73726	73773						
+EC2.matrix_traceRight_local_conj	EC2.LocalEntropy	EC2/LocalEntropy.lean	24	public	no	no	upstream	73776	74034	2634	2638	45587	45846	830	830
+EC2.matrix_traceRight_local_conj._simp_1_1	EC2.LocalEntropy	EC2/LocalEntropy.lean		other	no	no	upstream	74037	74084						
+EC2.measurementProbability.eq_1	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean		other	no	no	upstream	74087	74105						
+EC2.measurementProbability_balanced	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	56	public	no	yes	upstream	74108	74196	2639	2645	45847	45935	831	831
+EC2.measurementProbability_joint	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	44	public	no	no	upstream	74199	74248	2646	2649	45936	45985	832	832
+EC2.measurementProbability_left	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	26	public	no	no	upstream	74251	74291	2650	2653	45986	46026	833	833
+EC2.measurementProbability_nonneg	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	15	public	no	no	upstream	74294	74305	2654	2654	46027	46038	834	834
+EC2.measurementProbability_right	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	35	public	no	no	upstream	74308	74348	2655	2658	46039	46079	835	835
+EC2.measurementProbability_sum	EC2.MeasurementAlgebra	EC2/MeasurementAlgebra.lean	19	public	no	no	upstream	74351	74392	2659	2662	46080	46121	836	836
+EC2.mixture_matrix	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	26	public	no	no	upstream	74395	74477	2663	2664	46122	46204	837	837
+EC2.mul_conj_phaseOf	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean	31	public	no	no	upstream	74480	74492	2665	2665	46205	46217	838	838
+EC2.norm_phaseOf	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean	18	public	no	no	upstream	74495	74497	2666	2666	46218	46220	839	839
+EC2.normalize_gram_matrix	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	54	public	yes	yes	upstream	74500	74575	2667	2669	46221	46297	840	840
+EC2.normalize_gram_matrix._simp_1_10	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74578	74592						
+EC2.normalize_gram_matrix._simp_1_2	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74595	74606						
+EC2.normalize_gram_matrix._simp_1_4	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74609	74615						
+EC2.normalize_gram_matrix._simp_1_5	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74618	74624						
+EC2.normalize_gram_matrix._simp_1_6	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74627	74633						
+EC2.normalize_gram_matrix._simp_1_7	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74636	74642						
+EC2.normalize_gram_matrix._simp_1_8	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74645	74666						
+EC2.normalize_gram_matrix._simp_1_9	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	74669	74687						
+EC2.normalize_product_kernel	EC2.ConcurrenceKernelTransport	EC2/ConcurrenceKernelTransport.lean	27	public	no	no	upstream	74690	74762	2670	2672	46298	46370	841	841
+EC2.normalized_block_entropy	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	84	public	no	yes	upstream	74765	74778	2673	2676	46371	46385	842	842
+EC2.normalized_formationBits_tensorPowerSucc	EC2.ConsequencesQuantum	EC2/ConsequencesQuantum.lean	47	public	no	no	upstream	74781	74810	2677	2679	46386	46415	843	843
+EC2.offDiagonalMass.eq_1	EC2.BlockGeneral	EC2/BlockGeneral.lean		other	no	no	added	74813	74832						
+EC2.operational_cost_eq_formationBits_of_regularization	EC2.ConsequencesQuantum	EC2/ConsequencesQuantum.lean	71	public	no	no	upstream	74835	74871	2680	2684	46416	46452	844	844
+EC2.optimal_common_concurrence	EC2.Wootters	EC2/Wootters.lean	31	public	yes	no	added	74874	74953	2685	2686	46453	46532	845	845
+EC2.ordered_wootters	EC2.WOrdered	EC2/WOrdered.lean	26	public	yes	yes	added	74956	75097	2687	2693	46533	46674	846	846
+EC2.partnerEnsemble_average	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	93	public	no	no	upstream	75100	75227	2694	2701	46675	46803	847	847
+EC2.partnerEnsemble_average._simp_1_1	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean		other	no	no	upstream	75230	75237						
+EC2.partnerEnsemble_mix	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	62	public	no	yes	upstream	75240	75317	2702	2705	46804	46882	848	848
+EC2.partnerEnsemble_weight	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	57	public	no	no	upstream	75320	75369	2706	2708	46883	46932	849	849
+EC2.partnerKet.eq_1	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean		other	no	no	upstream	75372	75402						
+EC2.partnerKet_entropy	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	44	public	no	no	upstream	75405	75465	2709	2712	46933	46993	850	850
+EC2.partnerProduct.eq_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	75468	75536						
+EC2.partnerProduct_traceRight	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	33	public	no	no	upstream	75539	75575	2713	2715	46994	47030	851	851
+EC2.pauli_expectation_joint	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	34	public	yes	yes	upstream	75578	75621	2716	2718	47031	47074	852	852
+EC2.pauli_expectation_left	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	14	public	yes	yes	upstream	75624	75665	2719	2721	47075	47116	853	853
+EC2.pauli_expectation_right	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	24	public	yes	yes	upstream	75668	75709	2722	2724	47117	47158	854	854
+EC2.phaseConcurrence_mk	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	41	public	no	no	upstream	75712	75723	2725	2725	47159	47170	855	855
+EC2.phaseDiagonal.eq_1	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean		other	no	no	upstream	75726	75731						
+EC2.phaseOf.eq_1	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean		other	no	no	upstream	75734	75742						
+EC2.phaseOf_mul_conj	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean	23	public	no	no	upstream	75745	75757	2726	2726	47171	47183	856	856
+EC2.phaseOf_of_norm_one	EC2.ConcurrenceAntidiagonalPhase	EC2/ConcurrenceAntidiagonalPhase.lean	18	public	no	no	upstream	75760	75763	2727	2727	47184	47187	857	857
+EC2.phaseUnitary._proof_1	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean		other	no	no	upstream	75766	75797						
+EC2.phaseUnitary.eq_1	EC2.ConcurrencePhaseAxes	EC2/ConcurrencePhaseAxes.lean		other	no	no	upstream	75800	75867						
+EC2.phaseUnitary_apply	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean	52	public	no	no	upstream	75870	75906	2728	2728	47188	47224	858	858
+EC2.phaseUnitary_rotation_zAxis	EC2.ConcurrencePhaseAxes	EC2/ConcurrencePhaseAxes.lean	13	public	no	no	upstream	75909	75910	2729	2729	47225	47226	859	859
+EC2.physicalFlip.eq_1	EC2.WOrdered	EC2/WOrdered.lean		other	no	no	added	75913	75963						
+EC2.physicalFlip_eq	EC2.WOrdered	EC2/WOrdered.lean	18	public	no	no	added	75966	75986	2730	2731	47227	47247	860	860
+EC2.product_kernel_coherence_le_mass	EC2.ConcurrenceKernelFace	EC2/ConcurrenceKernelFace.lean	61	public	no	no	upstream	75989	76126	2732	2734	47248	47385	861	861
+EC2.pureConcurrence._proof_1	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean		other	no	no	upstream	76129	76131						
+EC2.pureConcurrence._proof_2	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean		other	no	no	upstream	76134	76137						
+EC2.pureConcurrence._proof_3	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean		other	no	no	upstream	76140	76227						
+EC2.pureConcurrence.eq_1	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean		other	no	no	upstream	76230	76318						
+EC2.pureConcurrence_le_one	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	58	public	no	no	upstream	76321	76327	2735	2735	47386	47392	862	862
+EC2.pureConcurrence_phase_invariant	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	23	public	no	no	upstream	76330	76343	2736	2737	47393	47406	863	863
+EC2.pureConcurrence_unitaryKet	EC2.ConcurrenceCovariance	EC2/ConcurrenceCovariance.lean	32	public	no	no	upstream	76346	76397	2738	2739	47407	47458	864	864
+EC2.pureMatrix.eq_1	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean		other	no	no	upstream	76400	76408						
+EC2.pureMatrix_domain_eq	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	53	public	no	no	upstream	76411	76477	2740	2741	47459	47525	865	865
+EC2.pure_average_real	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	31	public	no	no	upstream	76480	76497	2742	2744	47526	47543	866	866
+EC2.pure_average_reindex	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	98	public	no	no	upstream	76500	76513	2745	2748	47544	47558	867	867
+EC2.pure_entropy_bound_of_balanced_blocks	EC2.BlockPureClosure	EC2/BlockPureClosure.lean	38	public	no	no	upstream	76516	76734	2749	2761	47559	47777	868	868
+EC2.pure_entropy_bound_of_qubit_measurement	EC2.BasisTransport	EC2/BasisTransport.lean	107	public	no	no	upstream	76737	76988	2762	2774	47778	48029	869	869
+EC2.pure_entropy_from_fixed_axis	EC2.PureEC2	EC2/PureEC2.lean	33	public	no	no	upstream	76991	77092	2775	2782	48030	48131	870	870
+EC2.pure_entropy_localUnitary	EC2.LocalEntropy	EC2/LocalEntropy.lean	78	public	no	no	upstream	77095	77156	2783	2786	48132	48194	871	871
+EC2.pure_entropy_qubitBasisKet	EC2.BasisTransport	EC2/BasisTransport.lean	85	public	no	no	upstream	77159	77262	2787	2789	48195	48299	872	872
+EC2.pure_partnerKet	EC2.ConvexRoofProduct	EC2/ConvexRoofProduct.lean	27	public	no	no	upstream	77265	77314	2790	2792	48300	48349	873	873
+EC2.pure_qubitBasisKet	EC2.BasisTransport	EC2/BasisTransport.lean	52	public	no	no	upstream	77317	77405	2793	2795	48350	48439	874	874
+EC2.pure_unitaryKet	EC2.LocalUnitary	EC2/LocalUnitary.lean	53	public	no	no	upstream	77408	77435	2796	2797	48440	48467	875	875
+EC2.qCopiesFintype._proof_3	EC2.ConsequencesTensorDefs	EC2/ConsequencesTensorDefs.lean		other	no	no	upstream	77438	77445						
+EC2.qCopiesFintype._proof_6	EC2.ConsequencesTensorDefs	EC2/ConsequencesTensorDefs.lean		other	no	no	upstream	77448	77473						
+EC2.qCopiesNonempty	EC2.ConsequencesTensorDefs	EC2/ConsequencesTensorDefs.lean		other	no	no	upstream	77476	77476	2798	2798	48468	48468	876	876
+EC2.qCopiesNonempty._proof_1	EC2.ConsequencesTensorDefs	EC2/ConsequencesTensorDefs.lean		other	no	no	upstream	77479	77479						
+EC2.qCopiesNonempty._proof_2	EC2.ConsequencesTensorDefs	EC2/ConsequencesTensorDefs.lean		other	no	no	upstream	77482	77487						
+EC2.qCopies_card	EC2.ConsequencesTensorDefs	EC2/ConsequencesTensorDefs.lean	39	public	no	no	upstream	77490	77496	2799	2799	48469	48475	877	877
+EC2.quantumRoof_eq_convex_roof	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	146	public	no	no	upstream	77499	77501	2800	2801	48476	48478	878	878
+EC2.quantumRoof_le_convex_roof	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	86	public	no	no	upstream	77504	77506	2802	2803	48479	48481	879	879
+EC2.quantumRoof_le_pure_average	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	74	public	no	no	upstream	77509	77516	2804	2806	48482	48489	880	880
+EC2.quantumRoof_nonneg	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	68	public	no	no	upstream	77519	77522	2807	2808	48490	48493	881	881
+EC2.quantum_strong_superadditivity_of_pure	EC2.ConvexRoofQuantum	EC2/ConvexRoofQuantum.lean	210	public	no	no	upstream	77525	78117	2809	2819	48494	49086	882	882
+EC2.qubitCoefficient.eq_1	EC2.ConcurrenceCovariance	EC2/ConcurrenceCovariance.lean		other	no	no	upstream	78120	78135						
+EC2.qubitCoefficient_unitaryKet	EC2.ConcurrenceCovariance	EC2/ConcurrenceCovariance.lean	16	public	no	no	upstream	78138	78264	2820	2821	49087	49213	883	883
+EC2.qubitCompletion._proof_1	EC2.ConcurrenceAlignment	EC2/ConcurrenceAlignment.lean		other	no	no	upstream	78267	78270						
+EC2.qubitCompletion._proof_2	EC2.ConcurrenceAlignment	EC2/ConcurrenceAlignment.lean		other	no	no	upstream	78273	78403						
+EC2.qubitCompletion.eq_1	EC2.ConcurrenceAlignment	EC2/ConcurrenceAlignment.lean		other	no	no	upstream	78406	78572						
+EC2.qubitCompletion_first_column	EC2.ConcurrenceAlignment	EC2/ConcurrenceAlignment.lean	24	public	no	no	upstream	78575	78616	2822	2822	49214	49256	884	884
+EC2.qubitCompletion_second_column	EC2.ConcurrenceKernelTransport	EC2/ConcurrenceKernelTransport.lean	43	public	no	no	upstream	78619	78794	2823	2823	49257	49433	885	885
+EC2.qubitTensorPowerSucc.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	78797	78819						
+EC2.qubitTensorPowerSucc.eq_2	EC2.ARank	EC2/ARank.lean		other	no	no	added	78822	78841						
+EC2.qubitTensorPowerSucc.eq_def	EC2.ARank	EC2/ARank.lean		other	no	no	added	78844	78869						
+EC2.rank_le_two_exists_local_kernel_face	EC2.ConcurrenceKernelTransport	EC2/ConcurrenceKernelTransport.lean	90	public	no	yes	upstream	78872	78987	2824	2825	49434	49549	886	886
+EC2.rank_le_two_product_kernel	EC2.ConcurrenceKernel	EC2/ConcurrenceKernel.lean	48	public	no	yes	upstream	78990	79048	2826	2827	49550	49608	887	887
+EC2.rank_le_two_product_kernel._proof_1_1	EC2.ConcurrenceKernel	EC2/ConcurrenceKernel.lean		other	no	no	upstream	79051	79682						
+EC2.rank_localConj_le	EC2.ConcurrenceKernelPhase	EC2/ConcurrenceKernelPhase.lean	18	public	no	no	upstream	79685	79752	2828	2828	49609	49676	888	888
+EC2.rank_two_fixed_axis_concurrence	EC2.ConcurrenceRankTwo	EC2/ConcurrenceRankTwo.lean	20	public	yes	yes	upstream	79755	79782	2829	2833	49677	49704	889	889
+EC2.regroup._proof_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	79785	79842						
+EC2.regroup._proof_2	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	79845	79890						
+EC2.regroup.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	79893	79920						
+EC2.regroup_qubitBasisChange	EC2.BasisTransport	EC2/BasisTransport.lean	57	public	no	no	upstream	79923	80125	2834	2837	49705	49908	890	890
+EC2.relabel_mix	EC2.Measurements	EC2/Measurements.lean	112	public	no	no	upstream	80128	80136	2838	2840	49909	49917	891	891
+EC2.relabel_uConj_of_matrix	EC2.BasisTransport	EC2/BasisTransport.lean	17	public	no	no	upstream	80139	80248	2841	2843	49918	50027	892	892
+EC2.rootStat._proof_1	EC2.RootStat	EC2/RootStat.lean		other	no	no	added	80251	80253						
+EC2.rootStat_diag	EC2.RootStat	EC2/RootStat.lean	27	public	no	no	added	80256	80262	2844	2845	50028	50034	893	893
+EC2.rootStat_diag._simp_1_1	EC2.RootStat	EC2/RootStat.lean		other	no	no	added	80265	80289						
+EC2.rootStat_diag._simp_1_2	EC2.RootStat	EC2/RootStat.lean		other	no	no	added	80292	80313						
+EC2.rootStat_pad	EC2.RootStat	EC2/RootStat.lean	17	public	no	no	added	80316	80340	2846	2847	50035	50059	894	894
+EC2.rootStat_swap	EC2.RootStat	EC2/RootStat.lean	34	public	no	no	added	80343	80363	2848	2850	50060	50080	895	895
+EC2.stateEntropy_eq_hermitianEntropy	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	17	public	no	no	upstream	80366	80368	2851	2852	50081	50084	896	896
+EC2.state_diagonal_im_zero	EC2.ConcurrenceKernelFace	EC2/ConcurrenceKernelFace.lean	29	public	no	no	upstream	80371	80390	2853	2853	50085	50104	897	897
+EC2.state_product_kernel_matrix	EC2.ConcurrenceKernelFace	EC2/ConcurrenceKernelFace.lean	37	public	no	no	upstream	80393	80594	2854	2859	50105	50306	898	898
+EC2.state_zero_column_row	EC2.ConcurrenceKernelFace	EC2/ConcurrenceKernelFace.lean	16	public	no	no	upstream	80597	80641	2860	2861	50307	50351	899	899
+EC2.strong_superadditivity	EC2.Targets	EC2/Targets.lean	25	public	no	yes	upstream	80644	80705	2862	2868	50352	50413	900	900
+EC2.strong_superadditivity_from_fixed_axis	EC2.PureEC2	EC2/PureEC2.lean	74	public	no	no	upstream	80708	80769	2869	2875	50414	50475	901	901
+EC2.strong_superadditivity_of_pure_entropy	EC2.ConvexRoofClosure	EC2/ConvexRoofClosure.lean	29	public	yes	no	upstream	80772	80915	2876	2882	50476	50619	902	902
+EC2.subspace_contains_product	EC2.ConcurrenceKernel	EC2/ConcurrenceKernel.lean	19	public	no	yes	upstream	80918	80988	2883	2884	50620	50690	903	903
+EC2.sum_matrixBlock_weights	EC2.BlockGeneral	EC2/BlockGeneral.lean	62	public	no	no	added	80991	81004	2885	2887	50691	50705	904	904
+EC2.tensorPowerStrong	EC2.Targets	EC2/Targets.lean	47	public	no	no	upstream	81007	81008	2888	2889	50706	50707	905	905
+EC2.tensor_conjugation	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	57	public	no	no	upstream	81011	81090	2890	2894	50708	50787	906	906
+EC2.traceLeft_localConj	EC2.LocalEntropy	EC2/LocalEntropy.lean	72	public	no	no	upstream	81093	81147	2895	2897	50788	50843	907	907
+EC2.traceLeft_mix	EC2.Measurements	EC2/Measurements.lean	98	public	no	no	upstream	81150	81163	2898	2900	50844	50857	908	908
+EC2.traceRight_localConj	EC2.LocalEntropy	EC2/LocalEntropy.lean	66	public	no	no	upstream	81166	81220	2901	2903	50858	50913	909	909
+EC2.traceRight_mix	EC2.Measurements	EC2/Measurements.lean	84	public	no	no	upstream	81223	81236	2904	2906	50914	50927	910	910
+EC2.trace_conjugate_pairing	EC2.LocalEntropy	EC2/LocalEntropy.lean	12	public	no	no	upstream	81239	81298	2907	2908	50928	50987	911	911
+EC2.trace_unitary_expectation	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	45	public	no	no	upstream	81301	81487	2909	2910	50988	51175	912	912
+EC2.transverseBound_attained	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	169	public	yes	no	upstream	81490	81524	2911	2917	51176	51210	913	913
+EC2.transverseBound_localConj	EC2.ConcurrenceExpectations	EC2/ConcurrenceExpectations.lean	154	public	no	no	upstream	81527	81575	2918	2920	51211	51259	914	914
+EC2.transverseBound_localConj_phase	EC2.ConcurrencePhaseAxes	EC2/ConcurrencePhaseAxes.lean	25	public	no	yes	upstream	81578	81596	2921	2923	51260	51278	915	915
+EC2.transverseBound_nonneg	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	149	public	no	no	upstream	81599	81610	2924	2925	51279	51290	916	916
+EC2.transverseBound_sliceState	EC2.ConcurrenceFull	EC2/ConcurrenceFull.lean	24	public	no	no	upstream	81613	81760	2926	2928	51291	51438	917	917
+EC2.transverseBound_zAxis_gauge	EC2.ConcurrenceGauge	EC2/ConcurrenceGauge.lean	38	public	no	no	upstream	81763	81932	2929	2934	51439	51608	918	918
+EC2.transverseValues_bddAbove	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	143	public	no	no	upstream	81935	81944	2935	2936	51609	51618	919	919
+EC2.transverseValues_nonempty	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	137	public	no	no	upstream	81947	81956	2937	2938	51619	51628	920	920
+EC2.transverse_correlation_zAxis_gauge	EC2.ConcurrenceGauge	EC2/ConcurrenceGauge.lean	19	public	no	yes	upstream	81959	82113	2939	2947	51629	51783	921	921
+EC2.twoQubitIndex.eq_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	82116	82149						
+EC2.twoQubitMatrix.eq_1	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean		other	no	no	upstream	82152	82170						
+EC2.twoQubitMatrix_injective	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean	77	public	no	no	upstream	82173	82181	2948	2948	51784	51792	922	922
+EC2.twoQubitMatrix_localConj_phase	EC2.ConcurrencePhase	EC2/ConcurrencePhase.lean	67	public	no	no	upstream	82184	82219	2949	2953	51793	51828	923	923
+EC2.twoQubitMatrix_trace	EC2.ConcurrenceCanonical	EC2/ConcurrenceCanonical.lean	89	public	no	no	upstream	82222	82235	2954	2954	51829	51842	924	924
+EC2.uConj_comp	EC2.LocalUnitary	EC2/LocalUnitary.lean	65	public	no	no	upstream	82238	82366	2955	2956	51843	51971	925	925
+EC2.uConj_diagonal_zero_of_kernel_column	EC2.ConcurrenceKernelTransport	EC2/ConcurrenceKernelTransport.lean	17	public	no	no	upstream	82369	82446	2957	2958	51972	52050	926	926
+EC2.uConj_mix	EC2.LocalUnitary	EC2/LocalUnitary.lean	75	public	no	no	upstream	82449	82479	2959	2960	52051	52081	927	927
+EC2.uConj_one	EC2.LocalUnitary	EC2/LocalUnitary.lean	60	public	no	no	upstream	82482	82541	2961	2961	52082	52141	928	928
+EC2.unitaryEnsemble_mix	EC2.LocalUnitary	EC2/LocalUnitary.lean	87	public	no	no	upstream	82544	82576	2962	2963	52142	52174	929	929
+EC2.unitaryKet._proof_1	EC2.LocalUnitary	EC2/LocalUnitary.lean		other	no	no	upstream	82579	82644						
+EC2.unitaryKet_apply	EC2.LocalUnitary	EC2/LocalUnitary.lean	38	public	no	no	upstream	82647	82706	2964	2965	52175	52234	930	930
+EC2.unitaryKet_comp	EC2.LocalUnitary	EC2/LocalUnitary.lean	46	public	no	no	upstream	82709	82839	2966	2967	52235	52365	931	931
+EC2.unitaryKet_one	EC2.LocalUnitary	EC2/LocalUnitary.lean	41	public	no	no	upstream	82842	82902	2968	2968	52366	52426	932	932
+EC2.unitary_det_norm	EC2.ConcurrenceCovariance	EC2/ConcurrenceCovariance.lean	27	public	no	no	upstream	82905	82958	2969	2969	52427	52480	933	933
+EC2.unitary_mulVec_norm_sq	EC2.LocalUnitary	EC2/LocalUnitary.lean	21	public	no	no	upstream	82961	83029	2970	2971	52481	52549	934	934
+EC2.unitary_mulVec_norm_sq._simp_1_1	EC2.LocalUnitary	EC2/LocalUnitary.lean		other	no	no	upstream	83032	83043						
+EC2.unitary_traceNorm	EC2.TraceDual	EC2/TraceDual.lean	20	public	no	no	added	83046	83144	2972	2973	52550	52649	935	935
+EC2.vectorWeight.eq_1	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83147	83157						
+EC2.vectorWeight_nonneg	EC2.Measurements	EC2/Measurements.lean	17	public	no	no	upstream	83160	83162	2974	2975	52650	52652	936	936
+EC2.vectorWeight_pos	EC2.Measurements	EC2/Measurements.lean	20	public	no	no	upstream	83165	83169	2976	2977	52653	52657	937	937
+EC2.weightedBlockEntropy.congr_simp	EC2.BlockEntropy	EC2/BlockEntropy.lean		other	no	no	upstream	83172	83177	2978	2980	52658	52664	938	938
+EC2.weightedBlockEntropy.eq_1	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	83180	83197						
+EC2.weightedBlockEntropy_eq_spectral	EC2.QuantumEntropy	EC2/QuantumEntropy.lean	99	public	no	no	upstream	83200	83211	2981	2983	52665	52677	939	939
+EC2.weightedBlockEntropy_eq_weightedGramEntropy	EC2.BlockEntropy	EC2/BlockEntropy.lean	20	public	no	yes	upstream	83214	83223	2984	2986	52678	52688	940	940
+EC2.weightedBlockEntropy_nonneg	EC2.Quantum	EC2/Quantum.lean	105	public	no	no	upstream	83226	83229	2987	2988	52689	52693	941	941
+EC2.weightedBlockEntropy_of_zero_weight	EC2.Quantum	EC2/Quantum.lean	101	public	yes	yes	upstream	83232	83237	2989	2991	52694	52700	942	942
+EC2.weightedBlockEntropy_zero	EC2.Quantum	EC2/Quantum.lean	97	public	no	no	upstream	83240	83247	2992	2993	52701	52709	943	943
+EC2.weighted_conditionalKet_entry	EC2.Measurements	EC2/Measurements.lean	31	public	no	no	upstream	83250	83264	2994	2996	52710	52725	944	944
+EC2.weighted_conditionalKet_entry._simp_1_10	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83267	83281						
+EC2.weighted_conditionalKet_entry._simp_1_3	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83284	83295						
+EC2.weighted_conditionalKet_entry._simp_1_4	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83298	83304						
+EC2.weighted_conditionalKet_entry._simp_1_5	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83307	83313						
+EC2.weighted_conditionalKet_entry._simp_1_6	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83316	83322						
+EC2.weighted_conditionalKet_entry._simp_1_7	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83325	83331						
+EC2.weighted_conditionalKet_entry._simp_1_8	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83334	83355						
+EC2.weighted_conditionalKet_entry._simp_1_9	EC2.Measurements	EC2/Measurements.lean		other	no	no	upstream	83358	83376						
+EC2.weighted_conditional_pureConcurrence	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean	20	public	no	no	upstream	83379	83440	2997	2998	52726	52787	945	945
+EC2.weighted_conditional_pureConcurrence._simp_1_1	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83443	83449						
+EC2.weighted_conditional_pureConcurrence._simp_1_2	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83452	83458						
+EC2.weighted_conditional_pureConcurrence._simp_1_3	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83461	83467						
+EC2.weighted_conditional_pureConcurrence._simp_1_4	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83470	83476						
+EC2.weighted_conditional_pureConcurrence._simp_1_5	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83479	83500						
+EC2.weighted_conditional_pureConcurrence._simp_1_6	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83503	83521						
+EC2.weighted_conditional_pureConcurrence._simp_1_7	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83524	83538						
+EC2.weighted_conditional_pureConcurrence._simp_1_8	EC2.ConcurrenceEnsemble	EC2/ConcurrenceEnsemble.lean		other	no	no	upstream	83541	83552						
+EC2.wootters_formation	EC2.Wootters	EC2/Wootters.lean	37	public	yes	yes	added	83555	83555	2999	2999	52788	52788	946	946
+EC2.wootters_spectral	EC2.Wootters	EC2/Wootters.lean	13	public	yes	yes	added	83558	83558	3000	3000	52789	52789	947	947
+EC2.zero_has_every_unit_axis	EC2.ConcurrenceQuantum	EC2/ConcurrenceQuantum.lean	122	public	yes	yes	upstream	83561	83569	3001	3002	52790	52798	948	948
+EoF.congr_simp	EC2.ConvexRoofFormation	EC2/ConvexRoofFormation.lean		other	no	no	upstream	83572	83582						
+Ket.normalize.congr_simp	EC2.Quantum	EC2/Quantum.lean		other	no	no	upstream	83585	83595						
+Ket.normalize.eq_1	EC2.QuantumEntropy	EC2/QuantumEntropy.lean		other	no	no	upstream	83598	83612						
+Ket.relabel.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	83615	83626						
+_private.EC2.ADistance.0.EC2.Operational.compact_lower	EC2.ADistance	EC2/ADistance.lean	31	private	no	no	added	83629	83649						
+_private.EC2.ARank.0.EC2.QCopies.match_1.eq_1	EC2.ARank	EC2/ARank.lean		other	no	no	added	83652	83656						
+_private.EC2.ARank.0.EC2.QCopies.match_1.eq_2	EC2.ARank	EC2/ARank.lean		other	no	no	added	83659	83661						
+_private.EC2.BlochReadback.0.EC2.Closed.coeff_joint	EC2.BlochReadback	EC2/BlochReadback.lean	79	private	no	no	added	83664	83701						
+_private.EC2.BlochReadback.0.EC2.Closed.coeff_left	EC2.BlochReadback	EC2/BlochReadback.lean	65	private	no	no	added	83704	83741						
+_private.EC2.BlochReadback.0.EC2.Closed.coeff_right	EC2.BlochReadback	EC2/BlochReadback.lean	72	private	no	no	added	83744	83781						
+_private.EC2.BlochReadback.0.EC2.Closed.double_kernel	EC2.BlochReadback	EC2/BlochReadback.lean	25	private	no	no	added	83784	83817						
+_private.EC2.BlochReadback.0.EC2.Closed.double_kernel._simp_1_1	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	83820	83827						
+_private.EC2.BlochReadback.0.EC2.Closed.double_kernel._simp_1_2	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	83830	83837						
+_private.EC2.BlochReadback.0.EC2.Closed.expansion	EC2.BlochReadback	EC2/BlochReadback.lean	39	private	no	no	added	83840	83894						
+_private.EC2.BlochReadback.0.EC2.Closed.expansion._simp_1_1	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	83897	83904						
+_private.EC2.BlochReadback.0.EC2.Closed.kernel	EC2.BlochReadback	EC2/BlochReadback.lean	19	private	no	no	added	83907	83925						
+_private.EC2.BlochReadback.0.EC2.Closed.observable_sum	EC2.BlochReadback	EC2/BlochReadback.lean	86	private	no	no	added	83928	83940						
+_private.EC2.BlochReadback.0.EC2.Closed.real_coeff	EC2.BlochReadback	EC2/BlochReadback.lean	54	private	no	no	added	83943	84004						
+_private.EC2.BlochReadback.0.EC2.Closed.σ.eq_1	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	84007	84013						
+_private.EC2.BlochReadback.0.EC2.Closed.σ.eq_2	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	84016	84019						
+_private.EC2.BlochReadback.0.EC2.Closed.σ.match_1.eq_1	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	84022	84030						
+_private.EC2.BlochReadback.0.EC2.Closed.σ.match_1.eq_2	EC2.BlochReadback	EC2/BlochReadback.lean		other	no	no	added	84033	84042						
+_private.EC2.ExtremeReadback.0.EC2.Chord.Step.add	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	28	private	no	no	added	84045	84080						
+_private.EC2.ExtremeReadback.0.EC2.Chord.Step.scale	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	19	private	no	no	added	84083	84112						
+_private.EC2.ExtremeReadback.0.EC2.Chord.Step.transfer	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	41	private	no	no	added	84115	84202						
+_private.EC2.ExtremeReadback.0.EC2.Chord.Step.zero	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	25	private	no	no	added	84205	84217						
+_private.EC2.ExtremeReadback.0.EC2.Chord.descent	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	90	private	no	no	added	84220	84312						
+_private.EC2.ExtremeReadback.0.EC2.Chord.directions._proof_1	EC2.ExtremeReadback	EC2/ExtremeReadback.lean		other	no	no	added	84315	84394						
+_private.EC2.ExtremeReadback.0.EC2.Chord.directions._proof_2	EC2.ExtremeReadback	EC2/ExtremeReadback.lean		other	no	no	added	84397	84423						
+_private.EC2.ExtremeReadback.0.EC2.Chord.directions._proof_3	EC2.ExtremeReadback	EC2/ExtremeReadback.lean		other	no	no	added	84426	84475						
+_private.EC2.ExtremeReadback.0.EC2.Chord.max_step	EC2.ExtremeReadback	EC2/ExtremeReadback.lean	67	private	no	no	added	84478	84569						

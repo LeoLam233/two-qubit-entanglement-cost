@@ -1,0 +1,47 @@
+Command: lean -j2 evidence/PhaseAxesAudit.lean
+Started UTC: 2026-12-16T04:34:33.090629+00:00
+EC2.exists_antidiagonal_phases (w z : ℂ) :
+  ∃ α β, ‖α‖ = 1 ∧ ‖β‖ = 1 ∧ α * β = EC2.phaseOf w ∧ α * (starRingEnd ℂ) β = EC2.phaseOf z
+EC2.exists_nonnegative_antidiagonal_gauge (ρ : MState (EC2.Q × EC2.Q)) :
+  ∃ α β,
+    ‖α‖ = 1 ∧
+      ‖β‖ = 1 ∧
+        EC2.twoQubitMatrix (EC2.localConj ρ (EC2.phaseUnitary α) (EC2.phaseUnitary β)) 0 3 =
+            ↑‖EC2.twoQubitMatrix ρ 0 3‖ ∧
+          EC2.twoQubitMatrix (EC2.localConj ρ (EC2.phaseUnitary α) (EC2.phaseUnitary β)) 1 2 =
+            ↑‖EC2.twoQubitMatrix ρ 1 2‖
+EC2.phaseUnitary_rotation_zAxis (z : ℂ) : EC2.Pauli.rotation (EC2.phaseUnitary z) EC2.Pauli.zAxis = EC2.Pauli.zAxis
+EC2.transverseBound_localConj_phase (ρ : MState (EC2.Q × EC2.Q)) (a b : ℂ) :
+  EC2.transverseBound (EC2.localConj ρ (EC2.phaseUnitary b) (EC2.phaseUnitary a)) EC2.Pauli.zAxis EC2.Pauli.zAxis =
+    EC2.transverseBound ρ EC2.Pauli.zAxis EC2.Pauli.zAxis
+EC2.fixed_z_bound_of_nonnegative_gauge
+  (h :
+    ∀ (ρ : MState (EC2.Q × EC2.Q)),
+      EC2.IsMarginalAxis (EC2.marginalBlochA ρ) EC2.Pauli.zAxis →
+        EC2.IsMarginalAxis (EC2.marginalBlochB ρ) EC2.Pauli.zAxis →
+          (EC2.twoQubitMatrix ρ 0 3).im = 0 →
+            (EC2.twoQubitMatrix ρ 1 2).im = 0 →
+              0 ≤ (EC2.twoQubitMatrix ρ 0 3).re →
+                0 ≤ (EC2.twoQubitMatrix ρ 1 2).re →
+                  EC2.concurrence ρ ≤ EC2.transverseBound ρ EC2.Pauli.zAxis EC2.Pauli.zAxis)
+  (ρ : MState (EC2.Q × EC2.Q)) (ha : EC2.IsMarginalAxis (EC2.marginalBlochA ρ) EC2.Pauli.zAxis)
+  (hb : EC2.IsMarginalAxis (EC2.marginalBlochB ρ) EC2.Pauli.zAxis) :
+  EC2.concurrence ρ ≤ EC2.transverseBound ρ EC2.Pauli.zAxis EC2.Pauli.zAxis
+EC2.fixed_axis_bound_of_fixed_z
+  (h :
+    ∀ (ρ : MState (EC2.Q × EC2.Q)),
+      EC2.IsMarginalAxis (EC2.marginalBlochA ρ) EC2.Pauli.zAxis →
+        EC2.IsMarginalAxis (EC2.marginalBlochB ρ) EC2.Pauli.zAxis →
+          EC2.concurrence ρ ≤ EC2.transverseBound ρ EC2.Pauli.zAxis EC2.Pauli.zAxis)
+  (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3) (ha : EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n)
+  (hb : EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m) : EC2.concurrence ρ ≤ EC2.transverseBound ρ n m
+'EC2.exists_antidiagonal_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.exists_nonnegative_antidiagonal_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.phaseUnitary_rotation_zAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.transverseBound_localConj_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.fixed_z_bound_of_nonnegative_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.fixed_axis_bound_of_fixed_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit code: 0
+Duration seconds: 2.389
+Ended UTC: 2026-12-16T04:34:35.479794+00:00

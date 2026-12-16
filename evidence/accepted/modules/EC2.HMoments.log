@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/HMoments.olean EC2/HMoments.lean
+Exit code: 0

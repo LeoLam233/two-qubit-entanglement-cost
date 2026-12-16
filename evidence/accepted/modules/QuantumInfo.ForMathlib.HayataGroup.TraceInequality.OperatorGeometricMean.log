@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/HayataGroup/TraceInequality/OperatorGeometricMean.olean QuantumInfo/ForMathlib/HayataGroup/TraceInequality/OperatorGeometricMean.lean
+Exit code: 0

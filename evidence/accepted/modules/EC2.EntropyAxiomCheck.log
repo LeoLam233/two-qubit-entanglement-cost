@@ -1,0 +1,51 @@
++ lean -j2 -o ../olean/EC2/EntropyAxiomCheck.olean EC2/EntropyAxiomCheck.lean
+EC2.Entropy.hasDerivAt_logSpectralNorm_two.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℝ) (hp : ∀ (i : ι), 0 ≤ p i)
+  (hm : EC2.Entropy.mass p ≠ 0) : HasDerivAt (EC2.Entropy.logSpectralNorm p) (-EC2.Entropy.normalizedEntropy p / 4) 2
+EC2.Entropy.hasDerivAt_spectralNorm_two.{u_1} {ι : Type u_1} [Fintype ι] (p : ι → ℝ) (hp : ∀ (i : ι), 0 ≤ p i) :
+  HasDerivAt (EC2.Entropy.spectralNorm p) (-EC2.Entropy.spectralNorm p 2 * EC2.Entropy.normalizedEntropy p / 4) 2
+EC2.Entropy.hasDerivWithinAt_abs_rpow_self_zero {f : ℝ → ℝ} {f' : ℝ} (hf : HasDerivAt f f' 2) (hf0 : f 2 = 0) :
+  HasDerivWithinAt (fun q => |f q| ^ q) 0 (Set.Ioi 2) 2
+EC2.Entropy.hasDerivWithinAt_hanner_entropy_rhs {r s : ℝ → ℝ} {x y SX SY : ℝ} (hr : HasDerivAt r (-r 2 * SX / 4) 2)
+  (hs : HasDerivAt s (-s 2 * SY / 4) 2) (hr0 : 0 ≤ r 2) (hs0 : 0 ≤ s 2) (hrx : r 2 ^ 2 = x) (hsy : s 2 ^ 2 = y)
+  (hxy : x + y = 1) :
+  HasDerivWithinAt (fun q => (r q + s q) ^ q + |r q - s q| ^ q)
+    (Real.log 2 - EC2.Entropy.wNats |x - y| - x * SX - y * SY) (Set.Ioi 2) 2
+EC2.Entropy.balanced_rectangular_entropy_nats.{u_1, u_2} {r : Type u_1} {s : Type u_2} [Fintype r] [Fintype s]
+  [DecidableEq r] [DecidableEq s] (A B C D : Matrix r s ℂ) (x y : ℝ) (hA : EC2.Entropy.gramMass A = x / 2)
+  (hB : EC2.Entropy.gramMass B = y / 2) (hC : EC2.Entropy.gramMass C = y / 2) (hD : EC2.Entropy.gramMass D = x / 2)
+  (hxy : x + y = 1) (hM : EC2.Entropy.gramMass (Matrix.fromBlocks A B C D) = 1)
+  (hHanner : EC2.Entropy.RectangularHanner (r ⊕ r) (s ⊕ s)) :
+  EC2.Entropy.wNats |x - y| + EC2.Entropy.weightedGramEntropy A + EC2.Entropy.weightedGramEntropy B +
+        EC2.Entropy.weightedGramEntropy C +
+      EC2.Entropy.weightedGramEntropy D ≤
+    EC2.Entropy.gramEntropy (Matrix.fromBlocks A B C D)
+EC2.Entropy.balanced_qubit_rectangular_entropy_nats.{u_1, u_2} {r : Type u_1} {s : Type u_2} [Fintype r] [Fintype s]
+  [DecidableEq r] [DecidableEq s] (M : Matrix (Fin 2 × r) (Fin 2 × s) ℂ) (x y : ℝ)
+  (h00 : (EC2.Entropy.gramMass fun a b => M (0, a) (0, b)) = x / 2)
+  (h01 : (EC2.Entropy.gramMass fun a b => M (0, a) (1, b)) = y / 2)
+  (h10 : (EC2.Entropy.gramMass fun a b => M (1, a) (0, b)) = y / 2)
+  (h11 : (EC2.Entropy.gramMass fun a b => M (1, a) (1, b)) = x / 2) (hxy : x + y = 1) (hM : EC2.Entropy.gramMass M = 1)
+  (hHanner : EC2.Entropy.RectangularHanner (r ⊕ r) (s ⊕ s)) :
+  ((((EC2.Entropy.wNats |x - y| + EC2.Entropy.weightedGramEntropy fun a b => M (0, a) (0, b)) +
+          EC2.Entropy.weightedGramEntropy fun a b => M (0, a) (1, b)) +
+        EC2.Entropy.weightedGramEntropy fun a b => M (1, a) (0, b)) +
+      EC2.Entropy.weightedGramEntropy fun a b => M (1, a) (1, b)) ≤
+    EC2.Entropy.gramEntropy M
+EC2.Entropy.wBits_zero : EC2.Entropy.wBits 0 = 0
+EC2.Entropy.wBits_one : EC2.Entropy.wBits 1 = 1
+EC2.Entropy.wBits_monotoneOn : MonotoneOn EC2.Entropy.wBits (Set.Icc 0 1)
+def EC2.Entropy.RectangularHanner.{u_5, u_6} : (r : Type u_5) →
+  (s : Type u_6) → [Fintype r] → [Fintype s] → [DecidableEq r] → [DecidableEq s] → Prop :=
+fun r s [Fintype r] [Fintype s] [DecidableEq r] [DecidableEq s] =>
+  ∀ (X Y : Matrix r s ℂ) (q : ℝ),
+    2 ≤ q →
+      EC2.Entropy.rectSchattenNorm (X + Y) q ^ q + EC2.Entropy.rectSchattenNorm (X - Y) q ^ q ≤
+        (EC2.Entropy.rectSchattenNorm X q + EC2.Entropy.rectSchattenNorm Y q) ^ q +
+          |EC2.Entropy.rectSchattenNorm X q - EC2.Entropy.rectSchattenNorm Y q| ^ q
+'EC2.Entropy.hasDerivAt_logSpectralNorm_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Entropy.hasDerivAt_spectralNorm_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Entropy.hasDerivWithinAt_abs_rpow_self_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Entropy.balanced_rectangular_entropy_nats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Entropy.balanced_qubit_rectangular_entropy_nats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Entropy.wBits_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0

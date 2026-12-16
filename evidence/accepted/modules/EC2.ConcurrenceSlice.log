@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceSlice.olean EC2/ConcurrenceSlice.lean
+Exit code: 0

@@ -1,0 +1,10 @@
++ lean -j2 -o ../olean/EC2/ConcurrencePauli.olean EC2/ConcurrencePauli.lean
+EC2/ConcurrencePauli.lean:43:25: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [observable, Matrix.mul_apply, Fin.sum_univ_two, sqLength, dot3, Matrix.smul_apply, Complex.mul_re,
+    Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

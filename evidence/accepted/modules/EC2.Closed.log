@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/Closed.olean EC2/Closed.lean
+Exit code: 0

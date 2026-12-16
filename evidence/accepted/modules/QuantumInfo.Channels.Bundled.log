@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/Channels/Bundled.olean QuantumInfo/Channels/Bundled.lean
+Exit code: 0

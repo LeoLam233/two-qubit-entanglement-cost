@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceEnsemble.olean EC2/ConcurrenceEnsemble.lean
+Exit code: 0

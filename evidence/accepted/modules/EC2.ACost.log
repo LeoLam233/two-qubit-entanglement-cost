@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ACost.olean EC2/ACost.lean
+Exit code: 0

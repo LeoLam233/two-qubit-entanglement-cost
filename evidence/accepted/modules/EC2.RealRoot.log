@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/RealRoot.olean EC2/RealRoot.lean
+Exit code: 0

@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/Consequences.olean EC2/Consequences.lean
+Exit code: 0

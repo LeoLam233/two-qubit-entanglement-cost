@@ -1,0 +1,27 @@
++ lean -j2 -o ../olean/EC2/ConcurrencePhase.olean EC2/ConcurrencePhase.lean
+EC2/ConcurrencePhase.lean:21:23: warning: This simp argument is unused:
+  norm_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [phaseOf, hz, norm_ne_zero_iff.mpr hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrencePhase.lean:34:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+EC2/ConcurrencePhase.lean:49:30: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.diagonal_apply, phaseDiagonal, RCLike.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrencePhase.lean:49:48: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.diagonal_apply, phaseDiagonal, RCLike.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

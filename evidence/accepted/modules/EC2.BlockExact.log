@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/BlockExact.olean EC2/BlockExact.lean
+Exit code: 0

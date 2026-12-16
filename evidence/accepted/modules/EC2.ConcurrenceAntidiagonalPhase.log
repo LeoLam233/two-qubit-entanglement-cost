@@ -1,0 +1,29 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceAntidiagonalPhase.olean EC2/ConcurrenceAntidiagonalPhase.lean
+EC2/ConcurrenceAntidiagonalPhase.lean:21:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [h] at hz
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+EC2/ConcurrenceAntidiagonalPhase.lean:37:39: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [β, hαnorm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceAntidiagonalPhase.lean:55:22: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceAntidiagonalPhase.lean:70:22: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

@@ -1,0 +1,24 @@
++ lean -j2 -o ../olean/EC2/APrepare.olean EC2/APrepare.lean
+EC2/APrepare.lean:36:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+EC2/APrepare.lean:48:0: warning: automatically included section variable(s) unused in theorem `EC2.Operational.twirl_gram`:
+  [NeZero D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/APrepare.lean:94:0: warning: automatically included section variable(s) unused in theorem `EC2.Operational.isometry_weight`:
+  [NeZero D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/APrepare.lean:107:28: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit code: 0

@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceProductVector.olean EC2/ConcurrenceProductVector.lean
+Exit code: 0

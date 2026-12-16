@@ -1,0 +1,7 @@
+Command: lake --version
+Started UTC: 2026-12-16T04:22:21.947496+00:00
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+
+Exit code: 0
+Duration seconds: 0.033
+Ended UTC: 2026-12-16T04:22:21.980580+00:00

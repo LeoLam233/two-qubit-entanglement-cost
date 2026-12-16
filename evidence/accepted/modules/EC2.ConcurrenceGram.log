@@ -1,0 +1,9 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceGram.olean EC2/ConcurrenceGram.lean
+EC2/ConcurrenceGram.lean:92:45: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.sum_univ_two, hzR, hR01, ← hw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

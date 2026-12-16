@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/States/Entanglement.olean QuantumInfo/States/Entanglement.lean
+Exit code: 0

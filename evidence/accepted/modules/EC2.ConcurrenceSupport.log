@@ -1,0 +1,16 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceSupport.olean EC2/ConcurrenceSupport.lean
+EC2/ConcurrenceSupport.lean:57:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spectralSupport_sqrt_ne_zero ρ hρ j]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceSupport.lean:59:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, hval]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

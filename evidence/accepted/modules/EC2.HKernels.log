@@ -1,0 +1,17 @@
++ lean -j2 -o ../olean/EC2/HKernels.olean EC2/HKernels.lean
+EC2/HKernels.lean:12:16: warning: This simp argument is unused:
+  norm_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unitDir, norm_ne_zero_iff.mpr hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/HKernels.lean:45:11: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+EC2/HKernels.lean:50:9: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Exit code: 0

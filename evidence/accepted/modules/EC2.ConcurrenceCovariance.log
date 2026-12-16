@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceCovariance.olean EC2/ConcurrenceCovariance.lean
+Exit code: 0

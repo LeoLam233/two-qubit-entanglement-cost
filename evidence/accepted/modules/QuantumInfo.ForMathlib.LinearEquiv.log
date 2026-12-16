@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/LinearEquiv.olean QuantumInfo/ForMathlib/LinearEquiv.lean
+Exit code: 0

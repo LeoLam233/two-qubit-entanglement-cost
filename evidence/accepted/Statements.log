@@ -1,0 +1,704 @@
+Command: lean -j2 verification/Statements.lean
+Started UTC: 2026-12-16T04:32:37.675365+00:00
+@EC2.Closed.arbitrary_partner_additivity : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b]
+  [inst_2 : DecidableEq a] [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b]
+  (ρ : MState (EC2.Q × EC2.Q)) (σ : MState (a × b)),
+  EC2.formationBits (EC2.partnerProduct ρ σ) = EC2.formationBits ρ + EC2.formationBits σ
+'EC2.Closed.arbitrary_partner_additivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.balanced_block_entropy : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [inst_3 : DecidableEq s] (M : Matrix (EC2.Q × r) (EC2.Q × s) ℂ) (x y : ℝ) (hM : EC2.matrixWeight M = 1),
+  EC2.matrixWeight (EC2.matrixBlock M 0 0) = x / 2 →
+    EC2.matrixWeight (EC2.matrixBlock M 0 1) = y / 2 →
+      EC2.matrixWeight (EC2.matrixBlock M 1 0) = y / 2 →
+        EC2.matrixWeight (EC2.matrixBlock M 1 1) = x / 2 →
+          x + y = 1 →
+            EC2.Entropy.wBits |x - y| + ∑ i, ∑ j, EC2.weightedBlockEntropy (EC2.matrixBlock M i j) ≤
+              EC2.entropyBits (EC2.gramState M hM)
+'EC2.Closed.balanced_block_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.balanced_cancellation : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [DecidableEq a]
+  [DecidableEq b] (M : Matrix (EC2.Q × a) (EC2.Q × b) ℂ) (x y : ℝ),
+  EC2.matrixWeight (EC2.matrixBlock M 0 0) = x / 2 →
+    EC2.matrixWeight (EC2.matrixBlock M 0 1) = y / 2 →
+      EC2.matrixWeight (EC2.matrixBlock M 1 0) = y / 2 →
+        EC2.matrixWeight (EC2.matrixBlock M 1 1) = x / 2 →
+          x + y = 1 → EC2.fourOutcomeBits M - Real.binEntropy (EC2.diagonalMass M) / Real.log 2 - 1 = 0
+'EC2.Closed.balanced_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.balanced_endpoint : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [inst_3 : DecidableEq s] (M : Matrix (EC2.Q × r) (EC2.Q × s) ℂ) (x y : ℝ) (hM : EC2.matrixWeight M = 1),
+  EC2.matrixWeight (EC2.matrixBlock M 0 0) = x / 2 →
+    EC2.matrixWeight (EC2.matrixBlock M 0 1) = y / 2 →
+      EC2.matrixWeight (EC2.matrixBlock M 1 0) = y / 2 →
+        EC2.matrixWeight (EC2.matrixBlock M 1 1) = x / 2 →
+          x + y = 1 →
+            x = 0 ∨ y = 0 →
+              EC2.Entropy.wBits |x - y| + ∑ i, ∑ j, EC2.weightedBlockEntropy (EC2.matrixBlock M i j) =
+                EC2.entropyBits (EC2.gramState M hM)
+'EC2.Closed.balanced_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.bloch_decomposition : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ρ.m =
+    (1 / 4) •
+      (1 + Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (EC2.Pauli.observable (EC2.marginalBlochA ρ)) 1 +
+          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (EC2.Pauli.observable (EC2.marginalBlochB ρ)) +
+        ∑ i,
+          ∑ j,
+            ↑(EC2.correlationMatrix ρ i j) •
+              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (EC2.Closed.pauli i) (EC2.Closed.pauli j))
+'EC2.Closed.bloch_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.block_derivative : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [DecidableEq s] (X Y : Matrix r s ℂ),
+  EC2.Entropy.gramMass X + EC2.Entropy.gramMass Y = 1 →
+    HasDerivWithinAt
+      (fun q =>
+        (EC2.Entropy.rectSchattenNorm X q + EC2.Entropy.rectSchattenNorm Y q) ^ q +
+          |EC2.Entropy.rectSchattenNorm X q - EC2.Entropy.rectSchattenNorm Y q| ^ q)
+      (Real.log 2 - EC2.Entropy.wNats |EC2.Entropy.gramMass X - EC2.Entropy.gramMass Y| -
+          EC2.Entropy.weightedGramEntropy X -
+        EC2.Entropy.weightedGramEntropy Y)
+      (Set.Ioi 2) 2
+'EC2.Closed.block_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.block_hanner : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [DecidableEq s] (A B C D : Matrix r s ℂ) (q : ℝ),
+  2 ≤ q →
+    2 * EC2.Entropy.rectSchattenNorm (Matrix.fromBlocks A B C D) q ^ q ≤
+      (EC2.Entropy.rectSchattenNorm (EC2.Closed.diagPart A D) q +
+            EC2.Entropy.rectSchattenNorm (EC2.Closed.offPart B C) q) ^
+          q +
+        |EC2.Entropy.rectSchattenNorm (EC2.Closed.diagPart A D) q -
+              EC2.Entropy.rectSchattenNorm (EC2.Closed.offPart B C) q| ^
+          q
+'EC2.Closed.block_hanner' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.canonical_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (L u v s t r : ℝ),
+  0 ≤ L →
+    0 ≤ t →
+      0 < EC2.ConcurrenceBloch.canonicalMass L u v s t r →
+        EC2.twoQubitMatrix ρ =
+            (EC2.ConcurrenceBloch.canonicalMass L u v s t r)⁻¹ • EC2.ConcurrenceBloch.canonicalDensity L u v s t r →
+          EC2.concurrence ρ = 2 * L * t / EC2.ConcurrenceBloch.canonicalMass L u v s t r
+'EC2.Closed.canonical_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.canonical_form : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ρ.m.rank ≤ 2 →
+    ∃ U V α β L u v s t r,
+      0 ≤ L ∧
+        0 ≤ s ∧
+          0 ≤ t ∧
+            0 ≤ r ∧
+              EC2.twoQubitMatrix (EC2.localConj (EC2.localConj ρ U V) (EC2.phaseUnitary α) (EC2.phaseUnitary β)) =
+                EC2.ConcurrenceBloch.canonicalDensity L u v s t r
+'EC2.Closed.canonical_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.canonical_on_face : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ρ.m.rank ≤ 2 →
+    ρ.m (0, 1) (0, 1) = 0 →
+      ∃ α β L u v s t r,
+        0 ≤ L ∧
+          0 ≤ s ∧
+            0 ≤ t ∧
+              0 ≤ r ∧
+                EC2.twoQubitMatrix (EC2.localConj ρ (EC2.phaseUnitary α) (EC2.phaseUnitary β)) =
+                  EC2.ConcurrenceBloch.canonicalDensity L u v s t r
+'EC2.Closed.canonical_on_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.compatible_phases : ∀ (l s t r : ℂ),
+  ∃ α β γ,
+    (∀ (k : EC2.Q), γ k * (starRingEnd ℂ) (γ k) = 1) ∧
+      l * γ 0 = ↑‖l‖ ∧
+        EC2.phaseOf α * s * γ 1 = ↑‖s‖ ∧
+          EC2.phaseOf α * EC2.phaseOf β * t * γ 0 = ↑‖t‖ ∧ EC2.phaseOf α * EC2.phaseOf β * r * γ 1 = ↑‖r‖
+'EC2.Closed.compatible_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.density_iff : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (X : Matrix d d ℂ),
+  (∃ ρ, ρ.m = X) ↔ X.PosSemidef ∧ X.trace = 1
+'EC2.Closed.density_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.entanglement_cost_finite : ∀ (ρ : MState (EC2.Q × EC2.Q)), EC2.Operational.entanglementCost ρ ≠ ⊤
+'EC2.Closed.entanglement_cost_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.entanglement_cost_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.Operational.entanglementCost ρ = ENNReal.ofReal (EC2.Entropy.wBits (EC2.concurrence ρ))
+'EC2.Closed.entanglement_cost_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.entanglement_cost_real_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  (EC2.Operational.entanglementCost ρ).toReal = EC2.Entropy.wBits (EC2.concurrence ρ)
+'EC2.Closed.entanglement_cost_real_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.finite_slice_reduction : ∀ (H : HermitianMat (Fin 4) ℂ) (h : H ∈ EC2.ConcurrenceReduction.fixedSlice),
+  ∃ ι x w Z,
+    ∃ (hz : ∀ (i : ι), Z i ∈ Set.extremePoints ℝ EC2.ConcurrenceReduction.fixedSlice),
+      (∀ (i : ι), 0 ≤ w i) ∧
+        ∑ i, w i = 1 ∧
+          ∑ i, w i • Z i = H ∧
+            EC2.concurrence (EC2.ConcurrenceReduction.sliceState H h) ≤
+                ∑ i, w i * EC2.concurrence (EC2.ConcurrenceReduction.sliceState (Z i) ⋯) ∧
+              ∑ i, w i * EC2.concurrence (EC2.ConcurrenceReduction.sliceState (Z i) ⋯) ≤
+                  ∑ i, w i * EC2.ConcurrenceReduction.sliceWitness (Z i) ∧
+                ∑ i, w i * EC2.ConcurrenceReduction.sliceWitness (Z i) = EC2.ConcurrenceReduction.sliceWitness H
+'EC2.Closed.finite_slice_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.fixedSlice_hull : (convexHull ℝ) (Set.extremePoints ℝ EC2.ConcurrenceReduction.fixedSlice) =
+  EC2.ConcurrenceReduction.fixedSlice
+'EC2.Closed.fixedSlice_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n →
+    EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m → EC2.concurrence ρ ≤ EC2.transverseBound ρ n m
+'EC2.Closed.fixed_axis_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.formation_inf : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] (ρ : MState (a × b)),
+  IsGLB
+    {r | ∃ ι x e, Ensemble.mix ↑e = ρ ∧ r = ∑ i, ↑(e.distr i) * EC2.entropyBits (MState.pure (e.states i)).traceRight}
+    (EC2.formationBits ρ)
+'EC2.Closed.formation_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.formation_tensor_power : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n : ℕ) (hn : 0 < n),
+  EC2.formationBits (EC2.qubitTensorPower ρ n hn) = ↑n * EC2.Entropy.wBits (EC2.concurrence ρ)
+'EC2.Closed.formation_tensor_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.gap_two : ∀ {a b : ℝ},
+  0 ≤ a →
+    ∀ (d : Fin 2 → ℝ),
+      (∀ (i : Fin 2), 0 ≤ d i) →
+        Antitone d →
+          (have D := Matrix.diagonal fun i => ↑(d i);
+            have X := !![-↑a, -↑b; -↑b, 0];
+            (D.conjTranspose * D).charpoly = (X.conjTranspose * X).charpoly) →
+            d 0 - d 1 = a
+'EC2.Closed.gap_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.general_block_entropy : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [inst_3 : DecidableEq s] (M : Matrix (EC2.Q × r) (EC2.Q × s) ℂ) (hM : EC2.matrixWeight M = 1),
+  EC2.Entropy.wBits |EC2.diagonalMass M - EC2.offDiagonalMass M| +
+            ∑ i, ∑ j, EC2.weightedBlockEntropy (EC2.matrixBlock M i j) +
+          EC2.fourOutcomeBits M -
+        Real.binEntropy (EC2.diagonalMass M) / Real.log 2 -
+      1 ≤
+    EC2.entropyBits (EC2.gramState M hM)
+'EC2.Closed.general_block_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.hanner : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r] [DecidableEq s]
+  (X Y : Matrix r s ℂ) (q : ℝ),
+  2 ≤ q →
+    EC2.Entropy.rectSchattenNorm (X + Y) q ^ q + EC2.Entropy.rectSchattenNorm (X - Y) q ^ q ≤
+      (EC2.Entropy.rectSchattenNorm X q + EC2.Entropy.rectSchattenNorm Y q) ^ q +
+        |EC2.Entropy.rectSchattenNorm X q - EC2.Entropy.rectSchattenNorm Y q| ^ q
+'EC2.Closed.hanner' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.log_norm_derivative : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [inst_3 : DecidableEq s] (Z : Matrix r s ℂ) (hz : EC2.matrixWeight Z ≠ 0),
+  HasDerivAt (fun q => Real.log (EC2.Entropy.rectSchattenNorm Z q))
+    (-Sᵥₙ (MState.pure (Ket.normalize (fun ab => Z ab.1 ab.2) ⋯)).traceRight / 4) 2
+'EC2.Closed.log_norm_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.measurement_chain : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] (ψ : Ket ((EC2.Q × a) × EC2.Q × b)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  EC2.IsMarginalAxis (EC2.marginalBlochA (EC2.marginalAB (MState.pure ψ))) n →
+    EC2.IsMarginalAxis (EC2.marginalBlochB (EC2.marginalAB (MState.pure ψ))) m →
+      have ρ := EC2.marginalAB (MState.pure ψ);
+      have κ := EC2.transverseBound ρ n m;
+      ∃ U V,
+        have Z := EC2.coefficientMatrix (EC2.qubitBasisKet ψ U V);
+        have w := ∑ i, ∑ j, EC2.weightedBlockEntropy (EC2.matrixBlock Z i j);
+        EC2.BalancedMeasurement ρ U V κ ∧
+          EC2.formationBits ρ + w ≤ EC2.Entropy.wBits κ + w ∧
+            EC2.Entropy.wBits κ + w ≤ EC2.entropyBits (MState.pure ψ).traceRight
+'EC2.Closed.measurement_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.operational_regularization : EC2.Operational.HHTRegularization
+'EC2.Closed.operational_regularization' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.orderedRoots_eq : ∀ (ρ : MState (EC2.Q × EC2.Q)) (d : Fin 4 → ℝ),
+  (∀ (i : Fin 4), 0 ≤ d i) →
+    Antitone d →
+      (EC2.twoQubitMatrix ρ * EC2.physicalFlip ρ).charpoly = ∏ i, (Polynomial.X - Polynomial.C (↑(d i) ^ 2)) →
+        EC2.Closed.orderedRoots ρ = List.ofFn d
+'EC2.Closed.orderedRoots_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.padding : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r] [DecidableEq s]
+  (t u : Type) [inst_4 : Fintype t] [inst_5 : Fintype u] [inst_6 : DecidableEq t] [DecidableEq u] (Z : Matrix r s ℂ)
+  (q : ℝ), 0 < q → EC2.Entropy.rectSchattenNorm (Matrix.fromBlocks Z 0 0 0) q = EC2.Entropy.rectSchattenNorm Z q
+'EC2.Closed.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.pauli_y_pair : EC2.ConcurrenceAlgebra.spinFlipJ =
+  have Y := EC2.Pauli.observable ![0, 1, 0];
+  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) Y Y).submatrix EC2.twoQubitIndex EC2.twoQubitIndex
+'EC2.Closed.pauli_y_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.phase_rows : ∀ (ρ : MState (EC2.Q × EC2.Q)) (Z : Matrix (EC2.Q × EC2.Q) EC2.Q ℂ),
+  Z * Z.conjTranspose = ρ.m →
+    ∀ (α β : ℂ) (γ : EC2.Q → ℂ),
+      (∀ (k : EC2.Q), γ k * (starRingEnd ℂ) (γ k) = 1) →
+        have F := fun i k =>
+          EC2.phaseDiagonal α (EC2.twoQubitIndex i).1 * EC2.phaseDiagonal β (EC2.twoQubitIndex i).2 *
+              Z (EC2.twoQubitIndex i) k *
+            γ k;
+        F * F.conjTranspose = EC2.twoQubitMatrix (EC2.localConj ρ (EC2.phaseUnitary α) (EC2.phaseUnitary β))
+'EC2.Closed.phase_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.physical_AB : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] (Ω : MState ((EC2.Q × a) × EC2.Q × b)) (i j : EC2.Q × EC2.Q),
+  (EC2.marginalAB Ω).m i j = ∑ p, Ω.m ((i.1, p.1), i.2, p.2) ((j.1, p.1), j.2, p.2)
+'EC2.Closed.physical_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.physical_aux : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] (Ω : MState ((EC2.Q × a) × EC2.Q × b)) (i j : a × b),
+  (EC2.marginalAux Ω).m i j = ∑ p, Ω.m ((p.1, i.1), p.2, i.2) ((p.1, j.1), p.2, j.2)
+'EC2.Closed.physical_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.physical_product : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] (ρ : MState (EC2.Q × EC2.Q)) (σ : MState (a × b)) (i j : (EC2.Q × a) × EC2.Q × b),
+  (EC2.partnerProduct ρ σ).m i j = ρ.m (i.1.1, i.2.1) (j.1.1, j.2.1) * σ.m (i.1.2, i.2.2) (j.1.2, j.2.2)
+'EC2.Closed.physical_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.positive_maximizer : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  ∃ u v,
+    EC2.ConcurrenceGeometry.sqLength u = 1 ∧
+      EC2.ConcurrenceGeometry.sqLength v = 1 ∧
+        EC2.ConcurrenceGeometry.dot3 n u = 0 ∧
+          EC2.ConcurrenceGeometry.dot3 m v = 0 ∧
+            EC2.ConcurrenceGeometry.dot3 u ((EC2.correlationMatrix ρ).mulVec v) = EC2.transverseBound ρ n m
+'EC2.Closed.positive_maximizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.positive_measurement : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n →
+    EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m → ∃ U V, EC2.BalancedMeasurement ρ U V (EC2.transverseBound ρ n m)
+'EC2.Closed.positive_measurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.pure_entropy : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] (ψ : Ket ((EC2.Q × a) × EC2.Q × b)),
+  EC2.formationBits (EC2.marginalAB (MState.pure ψ)) + EC2.formationBits (EC2.marginalAux (MState.pure ψ)) ≤
+    EC2.entropyBits (MState.pure ψ).traceRight
+'EC2.Closed.pure_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.real_state_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  (∀ (i j : Fin 4), (EC2.twoQubitMatrix ρ i j).im = 0) →
+    have μ := ⋯.eigenvalues;
+    (∃ i, (∀ (j : Fin 4), |μ j| ≤ |μ i|) ∧ EC2.concurrence ρ = Max.max 0 (2 * |μ i| - ∑ j, |μ j|)) ∧
+      EC2.concurrence ρ ≤ ‖(EC2.twoQubitMatrix ρ * EC2.ConcurrenceAlgebra.spinFlipJ).trace‖
+'EC2.Closed.real_state_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.real_state_root : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  (∀ (i j : Fin 4), (EC2.twoQubitMatrix ρ i j).im = 0) →
+    EC2.ConcurrenceReduction.woottersRoot (EC2.ConcurrenceReduction.qubitHermitian ρ) =
+      (EC2.Closed.signedSpin ρ).cfc abs
+'EC2.Closed.real_state_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.regularized_limit : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  Filter.Tendsto (fun n => EC2.formationBits (EC2.qubitTensorPowerSucc ρ n) / ↑(n + 1)) Filter.atTop
+    (nhds (EC2.formationBits ρ))
+'EC2.Closed.regularized_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.roots_unique : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ∃! d,
+    (∀ (i : Fin 4), 0 ≤ d i) ∧
+      Antitone d ∧
+        (EC2.twoQubitMatrix ρ * EC2.physicalFlip ρ).charpoly = ∏ i, (Polynomial.X - Polynomial.C (↑(d i) ^ 2))
+'EC2.Closed.roots_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.signedSpin_mat : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ↑(EC2.Closed.signedSpin ρ) =
+    ↑(EC2.ConcurrenceReduction.qubitHermitian ρ).sqrt * EC2.ConcurrenceAlgebra.spinFlipJ *
+      ↑(EC2.ConcurrenceReduction.qubitHermitian ρ).sqrt
+'EC2.Closed.signedSpin_mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.signedSpin_real_symmetric : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  (∀ (i j : Fin 4), (EC2.twoQubitMatrix ρ i j).im = 0) →
+    (↑(EC2.Closed.signedSpin ρ)).transpose = ↑(EC2.Closed.signedSpin ρ) ∧
+      ∀ (i j : Fin 4), (↑(EC2.Closed.signedSpin ρ) i j).im = 0
+'EC2.Closed.signedSpin_real_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.signed_trace : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ↑(EC2.Closed.signedSpin ρ).trace = (EC2.twoQubitMatrix ρ * EC2.ConcurrenceAlgebra.spinFlipJ).trace
+'EC2.Closed.signed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.spectral_readback : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ∃ a b c d,
+    EC2.Closed.orderedRoots ρ = [a, b, c, d] ∧
+      0 ≤ d ∧
+        d ≤ c ∧
+          c ≤ b ∧
+            b ≤ a ∧
+              EC2.concurrence ρ = Max.max 0 (a - b - c - d) ∧
+                EC2.formationBits ρ = EC2.Entropy.wBits (Max.max 0 (a - b - c - d)) ∧
+                  IsLeast {R | EC2.Operational.AchievableDilutionRate ρ R}
+                      (EC2.Entropy.wBits (Max.max 0 (a - b - c - d))) ∧
+                    EC2.Operational.entanglementCost ρ = ENNReal.ofReal (EC2.Entropy.wBits (Max.max 0 (a - b - c - d)))
+'EC2.Closed.spectral_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.split_balance : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [DecidableEq s] (A B C D : Matrix r s ℂ) (x y : ℝ),
+  EC2.Entropy.gramMass A = x / 2 →
+    EC2.Entropy.gramMass B = y / 2 →
+      EC2.Entropy.gramMass C = y / 2 →
+        EC2.Entropy.gramMass D = x / 2 →
+          x + y = 1 →
+            EC2.Entropy.weightedGramEntropy (EC2.Closed.diagPart A D) +
+                EC2.Entropy.weightedGramEntropy (EC2.Closed.offPart B C) =
+              Real.log 2 + EC2.Entropy.weightedGramEntropy A + EC2.Entropy.weightedGramEntropy B +
+                  EC2.Entropy.weightedGramEntropy C +
+                EC2.Entropy.weightedGramEntropy D
+'EC2.Closed.split_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.split_entropy : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [DecidableEq s] (A B C D : Matrix r s ℂ),
+  EC2.Entropy.gramMass (Matrix.fromBlocks A B C D) = 1 →
+    EC2.Entropy.gramMass (EC2.Closed.diagPart A D) + EC2.Entropy.gramMass (EC2.Closed.offPart B C) = 1 →
+      EC2.Entropy.wNats
+                |EC2.Entropy.gramMass (EC2.Closed.diagPart A D) - EC2.Entropy.gramMass (EC2.Closed.offPart B C)| +
+              EC2.Entropy.weightedGramEntropy (EC2.Closed.diagPart A D) +
+            EC2.Entropy.weightedGramEntropy (EC2.Closed.offPart B C) -
+          Real.log 2 ≤
+        EC2.Entropy.gramEntropy (Matrix.fromBlocks A B C D)
+'EC2.Closed.split_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.strong_superadditivity : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] (Ω : MState ((EC2.Q × a) × EC2.Q × b)),
+  EC2.formationBits (EC2.marginalAB Ω) + EC2.formationBits (EC2.marginalAux Ω) ≤ EC2.formationBits Ω
+'EC2.Closed.strong_superadditivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.tensorPowerStrong : EC2.TensorPowerStrong
+'EC2.Closed.tensorPowerStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.transverse_max : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  IsGreatest (EC2.transverseValues ρ n m) (EC2.transverseBound ρ n m)
+'EC2.Closed.transverse_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.transverse_z_exact : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.transverseBound ρ EC2.Pauli.zAxis EC2.Pauli.zAxis = 2 * (‖ρ.m (0, 0) (1, 1)‖ + ‖ρ.m (0, 1) (1, 0)‖)
+'EC2.Closed.transverse_z_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Closed.von_neumann_bits : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d),
+  EC2.entropyBits ρ = (∑ i, (⋯.eigenvalues i).negMulLog) / Real.log 2
+'EC2.Closed.von_neumann_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.wBits_strict : StrictMonoOn EC2.Entropy.wBits (Set.Icc 0 1)
+'EC2.Closed.wBits_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Closed.zero_face_form : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.twoQubitMatrix ρ 0 2 + EC2.twoQubitMatrix ρ 1 3 = 0 →
+    EC2.twoQubitMatrix ρ 0 1 + EC2.twoQubitMatrix ρ 2 3 = 0 →
+      EC2.twoQubitMatrix ρ 0 3 = 0 →
+        EC2.twoQubitMatrix ρ 1 2 = 0 →
+          ∃ α β γ δ x y,
+            EC2.twoQubitMatrix ρ =
+              !![↑α, x, y, 0;
+                (starRingEnd ℂ) x, ↑β, 0, -y;
+                (starRingEnd ℂ) y, 0, ↑γ, -x;
+                0, -(starRingEnd ℂ) y, -(starRingEnd ℂ) x, ↑δ]
+'EC2.Closed.zero_face_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Chord.hull_extreme : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] {S : Set E}
+  [FiniteDimensional ℝ E], Convex ℝ S → IsCompact S → (convexHull ℝ) (Set.extremePoints ℝ S) = S
+'EC2.Chord.hull_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.complex_rectangular_hanner : EC2.Literature.ComplexRectangularHanner
+'EC2.complex_rectangular_hanner' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.wootters_spectral : EC2.ConcurrenceReduction.WoottersSpectralFormula
+'EC2.wootters_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.wootters_formation : EC2.Literature.WoottersFormation
+'EC2.wootters_formation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.ordered_wootters : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ∃ d,
+    (∀ (i : Fin 4), 0 ≤ d i) ∧
+      Antitone d ∧
+        (EC2.twoQubitMatrix ρ * EC2.physicalFlip ρ).charpoly = ∏ i, (Polynomial.X - Polynomial.C (↑(d i) ^ 2)) ∧
+          EC2.concurrence ρ = Max.max 0 (d 0 - d 1 - d 2 - d 3) ∧
+            EC2.formationBits ρ = EC2.Entropy.wBits (Max.max 0 (d 0 - d 1 - d 2 - d 3))
+'EC2.ordered_wootters' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.optimal_common_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ∃ e, Ensemble.mix ↑e = ρ ∧ ∀ (i : Fin 4), ↑(e.distr i) ≠ 0 → ↑(EC2.pureConcurrence (e.states i)) = EC2.concurrence ρ
+'EC2.optimal_common_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.fixed_axis_concurrence_closed : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n →
+    EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m → EC2.concurrence ρ ≤ EC2.transverseBound ρ n m
+'EC2.fixed_axis_concurrence_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.continuous_formation_twoQubit : Continuous EC2.formationBits
+'EC2.continuous_formation_twoQubit' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.concurrence_pure : ∀ (ψ : Ket (EC2.Q × EC2.Q)),
+  EC2.concurrence (MState.pure ψ) = 2 * ‖ψ (0, 0) * ψ (1, 1) - ψ (0, 1) * ψ (1, 0)‖
+'EC2.concurrence_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.concurrence_nonneg : ∀ (ρ : MState (EC2.Q × EC2.Q)), 0 ≤ EC2.concurrence ρ
+'EC2.concurrence_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.concurrence_le_one : ∀ (ρ : MState (EC2.Q × EC2.Q)), EC2.concurrence ρ ≤ 1
+'EC2.concurrence_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.zero_has_every_unit_axis : ∀ (n : EC2.ConcurrenceGeometry.Vec3),
+  EC2.ConcurrenceGeometry.sqLength n = 1 → EC2.IsMarginalAxis 0 n
+'EC2.zero_has_every_unit_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.transverseBound_attained : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+  ∃ u v,
+    EC2.ConcurrenceGeometry.sqLength u = 1 ∧
+      EC2.ConcurrenceGeometry.sqLength v = 1 ∧
+        EC2.ConcurrenceGeometry.dot3 n u = 0 ∧
+          EC2.ConcurrenceGeometry.dot3 m v = 0 ∧
+            EC2.transverseBound ρ n m = |EC2.ConcurrenceGeometry.dot3 u ((EC2.correlationMatrix ρ).mulVec v)|
+'EC2.transverseBound_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.gramState_matrix : ∀ {r : Type u_1} {s : Type u_2} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [inst_3 : DecidableEq s] (M : Matrix r s ℂ) (h : EC2.matrixWeight M = 1), (EC2.gramState M h).m = M * M.conjTranspose
+'EC2.gramState_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.weightedBlockEntropy_of_zero_weight : ∀ {r : Type u_1} {s : Type u_2} [inst : Fintype r] [inst_1 : Fintype s]
+  [inst_2 : DecidableEq r] [inst_3 : DecidableEq s] (M : Matrix r s ℂ),
+  EC2.matrixWeight M = 0 → EC2.weightedBlockEntropy M = 0
+'EC2.weightedBlockEntropy_of_zero_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.normalize_gram_matrix : ∀ {r : Type u_1} {s : Type u_2} [inst : Fintype r] [inst_1 : Fintype s]
+  [inst_2 : DecidableEq r] [inst_3 : DecidableEq s] (M : Matrix r s ℂ) (h : EC2.matrixWeight M ≠ 0),
+  ↑(MState.pure (Ket.normalize (fun ab => M ab.1 ab.2) ⋯)).traceRight = (EC2.matrixWeight M)⁻¹ • EC2.gramHermitian M
+'EC2.normalize_gram_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Entropy.hasDerivWithinAt_abs_rpow_self_zero : ∀ {f : ℝ → ℝ} {f' : ℝ},
+  HasDerivAt f f' 2 → f 2 = 0 → HasDerivWithinAt (fun q => |f q| ^ q) 0 (Set.Ioi 2) 2
+'EC2.Entropy.hasDerivWithinAt_abs_rpow_self_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Entropy.hasDerivWithinAt_hanner_entropy_rhs : ∀ {r s : ℝ → ℝ} {x y SX SY : ℝ},
+  HasDerivAt r (-r 2 * SX / 4) 2 →
+    HasDerivAt s (-s 2 * SY / 4) 2 →
+      0 ≤ r 2 →
+        0 ≤ s 2 →
+          r 2 ^ 2 = x →
+            s 2 ^ 2 = y →
+              x + y = 1 →
+                HasDerivWithinAt (fun q => (r q + s q) ^ q + |r q - s q| ^ q)
+                  (Real.log 2 - EC2.Entropy.wNats |x - y| - x * SX - y * SY) (Set.Ioi 2) 2
+'EC2.Entropy.hasDerivWithinAt_hanner_entropy_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Entropy.gramSpectrum_fromBlocks_neg : ∀ {r : Type u_1} {s : Type u_2} {t : Type u_3} {u : Type u_4}
+  [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : Fintype t] [inst_3 : Fintype u] [inst_4 : DecidableEq r]
+  [DecidableEq s] [inst_6 : DecidableEq t] [DecidableEq u] (A : Matrix r s ℂ) (B : Matrix r u ℂ) (C : Matrix t s ℂ)
+  (D : Matrix t u ℂ),
+  EC2.Entropy.gramSpectrum (Matrix.fromBlocks A (-B) (-C) D) = EC2.Entropy.gramSpectrum (Matrix.fromBlocks A B C D)
+'EC2.Entropy.gramSpectrum_fromBlocks_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Entropy.wBits_monotoneOn : MonotoneOn EC2.Entropy.wBits (Set.Icc 0 1)
+'EC2.Entropy.wBits_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.pauli_expectation_left : ∀ (ρ : MState (EC2.Q × EC2.Q)) (u : EC2.ConcurrenceGeometry.Vec3),
+  (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (EC2.Pauli.observable u) 1).trace.re =
+    EC2.ConcurrenceGeometry.dot3 (EC2.marginalBlochA ρ) u
+'EC2.pauli_expectation_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.pauli_expectation_right : ∀ (ρ : MState (EC2.Q × EC2.Q)) (v : EC2.ConcurrenceGeometry.Vec3),
+  (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (EC2.Pauli.observable v)).trace.re =
+    EC2.ConcurrenceGeometry.dot3 (EC2.marginalBlochB ρ) v
+'EC2.pauli_expectation_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.pauli_expectation_joint : ∀ (ρ : MState (EC2.Q × EC2.Q)) (u v : EC2.ConcurrenceGeometry.Vec3),
+  (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (EC2.Pauli.observable u) (EC2.Pauli.observable v)).trace.re =
+    EC2.ConcurrenceGeometry.dot3 u ((EC2.correlationMatrix ρ).mulVec v)
+'EC2.pauli_expectation_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.rank_two_fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ρ.m.rank ≤ 2 →
+    ∀ (n m : EC2.ConcurrenceGeometry.Vec3),
+      EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n →
+        EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m → EC2.concurrence ρ ≤ EC2.transverseBound ρ n m
+'EC2.rank_two_fixed_axis_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.ConcurrenceAlgebra.canonical_spin_flip : ∀ (L z s t r : ℂ),
+  (EC2.ConcurrenceAlgebra.canonicalFactor L z s t r).transpose * EC2.ConcurrenceAlgebra.spinFlipJ *
+      EC2.ConcurrenceAlgebra.canonicalFactor L z s t r =
+    !![-2 * L * t, -L * r; -L * r, 0]
+'EC2.ConcurrenceAlgebra.canonical_spin_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero : ∀
+  ρ ∈ Set.extremePoints ℝ EC2.ConcurrenceReduction.fixedSlice,
+  (↑ρ).rank ≤ 2 ∨ EC2.ConcurrenceReduction.signCoordinates ρ 0 = 0 ∧ EC2.ConcurrenceReduction.signCoordinates ρ 1 = 0
+'EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.ConcurrenceZeroFace.concurrence_zero_of_diagonal_marginals_antidiagonal : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.twoQubitMatrix ρ 0 2 + EC2.twoQubitMatrix ρ 1 3 = 0 →
+    EC2.twoQubitMatrix ρ 0 1 + EC2.twoQubitMatrix ρ 2 3 = 0 →
+      EC2.twoQubitMatrix ρ 0 3 = 0 → EC2.twoQubitMatrix ρ 1 2 = 0 → EC2.concurrence ρ = 0
+'EC2.ConcurrenceZeroFace.concurrence_zero_of_diagonal_marginals_antidiagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@EC2.blockEnsemble_mix : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] (M : Matrix (EC2.Q × a) (EC2.Q × b) ℂ)
+  (h : EC2.matrixWeight M = 1),
+  Ensemble.mix ↑(EC2.blockEnsemble M h) = EC2.marginalAux (MState.pure (EC2.ketOfMatrix M h))
+'EC2.blockEnsemble_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.blockEnsemble_cost : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] (M : Matrix (EC2.Q × a) (EC2.Q × b) ℂ)
+  (h : EC2.matrixWeight M = 1),
+  ∑ k,
+      ↑((EC2.blockEnsemble M h).distr k) * EC2.entropyBits (MState.pure ((EC2.blockEnsemble M h).states k)).traceRight =
+    ∑ i, ∑ j, EC2.weightedBlockEntropy (EC2.matrixBlock M i j)
+'EC2.blockEnsemble_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.formationBits_auxiliary_le_blocks : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] (M : Matrix (EC2.Q × a) (EC2.Q × b) ℂ)
+  (hM : EC2.matrixWeight M = 1),
+  EC2.formationBits (EC2.marginalAux (MState.pure (EC2.ketOfMatrix M hM))) ≤
+    ∑ i, ∑ j, EC2.weightedBlockEntropy (EC2.matrixBlock M i j)
+'EC2.formationBits_auxiliary_le_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.strong_superadditivity_of_pure_entropy : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b]
+  [inst_2 : DecidableEq a] [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b],
+  (∀ (ψ : Ket ((EC2.Q × a) × EC2.Q × b)),
+      EC2.formationBits (EC2.marginalAB (MState.pure ψ)) + EC2.formationBits (EC2.marginalAux (MState.pure ψ)) ≤
+        EC2.entropyBits (MState.pure ψ).traceRight) →
+    ∀ (Ω : MState ((EC2.Q × a) × EC2.Q × b)),
+      EC2.formationBits (EC2.marginalAB Ω) + EC2.formationBits (EC2.marginalAux Ω) ≤ EC2.formationBits Ω
+'EC2.strong_superadditivity_of_pure_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Hanner.supporting_form : ∀ {p a b : ℝ},
+  2 ≤ p →
+    0 < a →
+      0 < b →
+        ∃ u v,
+          0 ≤ u ∧
+            0 ≤ v ∧
+              u * a ^ p + v * b ^ p = (a + b) ^ p + |a - b| ^ p ∧
+                ∀ (x y : ℝ), EC2.Hanner.scalar p x y ≤ u * |x| ^ p + v * |y| ^ p
+'EC2.Hanner.supporting_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Hanner.plane_projection : ∀ {n : Type} [inst : Fintype n] [inst_1 : DecidableEq n] {A B : EC2.Hanner.Mat n}
+  [Nonempty n] (h : EC2.Hanner.Regular A B) {x : ℝ},
+  x ≠ 0 →
+    MeasureTheory.Integrable (fun y => EC2.Hanner.plane A B (x, y)) MeasureTheory.MeasureSpace.volume ∧
+      ∫ (y : ℝ), EC2.Hanner.plane A B (x, y) = EC2.Hanner.profile ⋯ |x⁻¹|
+'EC2.Hanner.plane_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Hanner.moment_fst : ∀ {q : ℝ} {n : Type} [inst : Fintype n] [inst_1 : DecidableEq n] {A B : EC2.Hanner.Mat n}
+  [Nonempty n] (h : EC2.Hanner.Regular A B), 2 ≤ q → EC2.Hanner.Moment A B q Prod.fst (EC2.Hanner.power ⋯ q)
+'EC2.Hanner.moment_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Hanner.regular_hanner : ∀ {n : Type} [inst : Fintype n] [inst_1 : DecidableEq n] {A B : EC2.Hanner.Mat n} {q : ℝ}
+  [Nonempty n] (h : EC2.Hanner.Regular A B),
+  2 ≤ q →
+    EC2.Hanner.power ⋯ q + EC2.Hanner.power ⋯ q ≤
+      (EC2.Hanner.magnitude ⋯ q + EC2.Hanner.magnitude ⋯ q) ^ q +
+        |EC2.Hanner.magnitude ⋯ q - EC2.Hanner.magnitude ⋯ q| ^ q
+'EC2.Hanner.regular_hanner' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Hanner.perturb_regular : ∀ {n : Type} [inst : Fintype n] [inst_1 : DecidableEq n] (A B : HermitianMat n ℂ) {t : ℝ},
+  t ≠ 0 → EC2.Hanner.Regular ↑(EC2.Hanner.perturb A 1 t) ↑(EC2.Hanner.perturb B Complex.I t)
+'EC2.Hanner.perturb_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Hanner.hermitian_hanner : ∀ {n : Type} [inst : Fintype n] [inst_1 : DecidableEq n] {q : ℝ} [Nonempty n]
+  (A B : HermitianMat n ℂ),
+  2 ≤ q →
+    EC2.Hanner.stat q (A + B) + EC2.Hanner.stat q (A - B) ≤
+      (EC2.Hanner.mag q A + EC2.Hanner.mag q B) ^ q + |EC2.Hanner.mag q A - EC2.Hanner.mag q B| ^ q
+'EC2.Hanner.hermitian_hanner' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Hanner.dilation_stat : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
+  [inst_3 : DecidableEq s] {q : ℝ} (X : Matrix r s ℂ),
+  2 ≤ q → EC2.Hanner.stat q (EC2.Hanner.dilation X) = 2 * EC2.Entropy.moment (EC2.Entropy.gramSpectrum X) q
+'EC2.Hanner.dilation_stat' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Wootters.takagi : ∀ {n : ℕ} (S : Matrix (Fin n) (Fin n) ℂ),
+  S.transpose = S →
+    ∃ U ∈ 𝐔[Fin n], ∃ d, (∀ (i : Fin n), 0 ≤ d i) ∧ Antitone d ∧ EC2.Wootters.turn S U = Matrix.diagonal fun i => ↑(d i)
+'EC2.Wootters.takagi' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Wootters.hollow : ∀ {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] (S : Matrix ι ι ℝ),
+  S.trace = 0 → ∃ U ∈ Matrix.unitaryGroup ι ℝ, ∀ (i : ι), EC2.Wootters.turn S U i i = 0
+'EC2.Wootters.hollow' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Wootters.polygon_phases : ∀ (d : Fin 4 → ℝ),
+  (∀ (i : Fin 4), 0 ≤ d i) →
+    Antitone d → 2 * d 0 ≤ ∑ i, d i → ∃ u, (∀ (i : Fin 4), ‖u i‖ = 1) ∧ ∑ i, ↑(d i) * u i ^ 2 = 0
+'EC2.Wootters.polygon_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Wootters.spectral_le_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.ConcurrenceReduction.spectralConcurrence (EC2.ConcurrenceReduction.qubitHermitian ρ) ≤ EC2.concurrence ρ
+'EC2.Wootters.spectral_le_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Wootters.root_spectrum : ∀ {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] (H : HermitianMat (Fin 4) ℂ),
+  0 ≤ H →
+    ∀ (Z : Matrix (Fin 4) ι ℂ),
+      Z * Z.conjTranspose = ↑H →
+        ∀ U ∈ 𝐔[ι],
+          ∀ (d : ι → ℝ),
+            (∀ (i : ι), 0 ≤ d i) →
+              (EC2.Wootters.turn (EC2.Wootters.pair Z) U = Matrix.diagonal fun i => ↑(d i)) →
+                ∀ (f : ℝ → ℝ), f 0 = 0 → ∑ i, f (⋯.eigenvalues i) = ∑ i, f (d i)
+'EC2.Wootters.root_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Wootters.formula_of_factor : ∀ {n : ℕ} [inst : NeZero n] (H : HermitianMat (Fin 4) ℂ),
+  0 ≤ H →
+    ∀ (Z : Matrix (Fin 4) (Fin n) ℂ),
+      Z * Z.conjTranspose = ↑H →
+        ∀ U ∈ 𝐔[Fin n],
+          ∀ (d : Fin n → ℝ),
+            (∀ (i : Fin n), 0 ≤ d i) →
+              Antitone d →
+                (EC2.Wootters.turn (EC2.Wootters.pair Z) U = Matrix.diagonal fun i => ↑(d i)) →
+                  EC2.ConcurrenceReduction.spectralConcurrence H = Max.max 0 (2 * d 0 - ∑ i, d i)
+'EC2.Wootters.formula_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Wootters.common_ensemble : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  ∃ e,
+    Ensemble.mix ↑e = ρ ∧
+      ∀ (i : Fin 4),
+        ↑(e.distr i) ≠ 0 →
+          ↑(EC2.pureConcurrence (e.states i)) =
+            EC2.ConcurrenceReduction.spectralConcurrence (EC2.ConcurrenceReduction.qubitHermitian ρ)
+'EC2.Wootters.common_ensemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Wootters.entropy_pure : ∀ (ψ : Ket (EC2.Q × EC2.Q)),
+  EC2.entropyBits (MState.pure ψ).traceRight = EC2.Entropy.wBits ↑(EC2.pureConcurrence ψ)
+'EC2.Wootters.entropy_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Wootters.mixed_lower : ∀ (ρ : MState (EC2.Q × EC2.Q)), EC2.Entropy.wBits (EC2.concurrence ρ) ≤ EC2.formationBits ρ
+'EC2.Wootters.mixed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.FiniteLOCC.preserves_posSemidef : ∀ {a b c d : ℕ} {X : EC2.Operational.BipMatrix a b}
+  {Y : EC2.Operational.BipMatrix c d}, EC2.Operational.FiniteLOCC X Y → Matrix.PosSemidef X → Matrix.PosSemidef Y
+'EC2.Operational.FiniteLOCC.preserves_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.FiniteLOCC.preserves_trace : ∀ {a b c d : ℕ} {X : EC2.Operational.BipMatrix a b}
+  {Y : EC2.Operational.BipMatrix c d}, EC2.Operational.FiniteLOCC X Y → Matrix.trace Y = Matrix.trace X
+'EC2.Operational.FiniteLOCC.preserves_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.bell_mes : ∀ (k : ℕ), EC2.Operational.bellPairs k = MState.pure (Ket.MES (Fin (2 ^ k)))
+'EC2.Operational.bell_mes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.FiniteLOCC.bell_rank : ∀ {k c d : ℕ} {Y : EC2.Operational.BipMatrix c d},
+  EC2.Operational.FiniteLOCC (EC2.Operational.bellPairs k).m Y → EC2.Operational.RankDecomp (2 ^ k) Y
+'EC2.Operational.FiniteLOCC.bell_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.prepare_rank : ∀ {a k : ℕ} [NeZero a] (Y : MState (Fin a × Fin a)),
+  2 ^ k ≤ a → EC2.Operational.RankDecomp (2 ^ k) Y.m → EC2.Operational.FiniteLOCC (EC2.Operational.bellPairs k).m Y.m
+'EC2.Operational.prepare_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.prepare_factored : ∀ {D a b : ℕ} [NeZero D] {ι : Type} [inst : Fintype ι]
+  (A : ι → Matrix (Fin a) (Fin D) ℂ) (B : ι → Matrix (Fin b) (Fin D) ℂ),
+  (∀ (i : ι), (B i).conjTranspose * B i = 1) →
+    ∑ i, EC2.matrixWeight (A i) = 1 →
+      EC2.Operational.FiniteLOCC (EC2.Operational.outer (EC2.Operational.mesCoeff D))
+        (∑ i, EC2.Operational.outer (A i * (B i).transpose))
+'EC2.Operational.prepare_factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.trDistance_AB : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] (ρ σ : MState ((EC2.Q × a) × EC2.Q × b)),
+  TrDistance (EC2.marginalAB ρ) (EC2.marginalAB σ) ≤ TrDistance ρ σ
+'EC2.Operational.trDistance_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.trDistance_aux : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] (ρ σ : MState ((EC2.Q × a) × EC2.Q × b)),
+  TrDistance (EC2.marginalAux ρ) (EC2.marginalAux σ) ≤ TrDistance ρ σ
+'EC2.Operational.trDistance_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.RankDecomp.formation : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] {ρ : MState (a × b)} {D : ℕ},
+  EC2.Operational.RankDecomp D ρ.m → 0 < D → EC2.formationBits ρ ≤ Real.log ↑D / Real.log 2
+'EC2.Operational.RankDecomp.formation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.entropy_le_log_rank : ∀ {a : Type} [inst : Fintype a] [inst_1 : DecidableEq a] (ρ : MState a) {D : ℕ},
+  0 < D → ρ.m.rank ≤ D → EC2.entropyBits ρ ≤ Real.log ↑D / Real.log 2
+'EC2.Operational.entropy_le_log_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.uniform_converse : EC2.TensorPowerStrong →
+  ∀ (ρ : MState (EC2.Q × EC2.Q)) {r : ℝ},
+    r < EC2.formationBits ρ →
+      ∃ δ,
+        0 < δ ∧
+          ∀ (n k : ℕ) (Y : MState (Fin (2 ^ (n + 1)) × Fin (2 ^ (n + 1)))),
+            EC2.Operational.FiniteLOCC (EC2.Operational.bellPairs k).m Y.m →
+              TrDistance Y (EC2.Operational.tensorTarget ρ n) < δ → r ≤ ↑k / ↑(n + 1)
+'EC2.Operational.uniform_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.achievable_ge_formation : EC2.TensorPowerStrong →
+  ∀ {ρ : MState (EC2.Q × EC2.Q)} {R : ℝ}, EC2.Operational.AchievableDilutionRate ρ R → EC2.formationBits ρ ≤ R
+'EC2.Operational.achievable_ge_formation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.truncate : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
+  [inst_3 : DecidableEq b] [Nonempty a] [Nonempty b] (ψ : Ket (a × b)) {D : ℕ},
+  0 < D →
+    ∃ φ,
+      (EC2.coefficientMatrix φ).rank ≤ D ∧
+        TrDistance (MState.pure φ) (MState.pure ψ) ≤
+          √(2 * EC2.Operational.discarded D (MState.pure ψ).traceRight.spectrum)
+'EC2.Operational.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.tensor_dispersion : ∀ {ι : Type} [inst : Fintype ι] (ρ : MState (EC2.Q × EC2.Q))
+  (e : PEnsemble (EC2.Q × EC2.Q) ι),
+  Ensemble.mix ↑e = ρ →
+    ∀ (n : ℕ),
+      ∃ κ x f,
+        Ensemble.mix ↑f = EC2.qubitTensorPowerSucc ρ n ∧
+          EC2.Operational.dispersion f (↑(n + 1) * EC2.Operational.averageNats e) =
+            ↑(n + 1) * EC2.Operational.dispersion e (EC2.Operational.averageNats e)
+'EC2.Operational.tensor_dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.errorMass_variance : ∀ {a b ι : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : Fintype ι]
+  [inst_3 : DecidableEq a] [inst_4 : DecidableEq b] [Nonempty a] [Nonempty b] (e : PEnsemble (a × b) ι) (k : ℕ)
+  (c t : ℝ),
+  0 ≤ t → c + t ≤ ↑k * Real.log 2 → EC2.Operational.errorMass e (2 ^ k) * t ^ 2 ≤ EC2.Operational.dispersion e c
+'EC2.Operational.errorMass_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.one_shot : ∀ {ι : Type} [inst : Fintype ι] (ρ : MState (EC2.Q × EC2.Q)) (n k : ℕ),
+  k ≤ n + 1 →
+    ∀ (e : PEnsemble (EC2.QCopies n × EC2.QCopies n) ι),
+      Ensemble.mix ↑e = EC2.qubitTensorPowerSucc ρ n →
+        ∃ Y,
+          EC2.Operational.FiniteLOCC (EC2.Operational.bellPairs k).m Y.m ∧
+            TrDistance Y (EC2.Operational.tensorTarget ρ n) ≤ √(2 * EC2.Operational.errorMass e (2 ^ k))
+'EC2.Operational.one_shot' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.achievable_one : ∀ (ρ : MState (EC2.Q × EC2.Q)), EC2.Operational.AchievableDilutionRate ρ 1
+'EC2.Operational.achievable_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.achievable_above : ∀ (ρ : MState (EC2.Q × EC2.Q)) {R : ℝ},
+  EC2.formationBits ρ < R → R ≤ 1 → EC2.Operational.AchievableDilutionRate ρ R
+'EC2.Operational.achievable_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.cost_le_formation : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.Operational.entanglementCost ρ ≤ ENNReal.ofReal (EC2.formationBits ρ)
+'EC2.Operational.cost_le_formation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.cost_ge_formation : EC2.TensorPowerStrong →
+  ∀ (ρ : MState (EC2.Q × EC2.Q)), ENNReal.ofReal (EC2.formationBits ρ) ≤ EC2.Operational.entanglementCost ρ
+'EC2.Operational.cost_ge_formation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.achievable_formation : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.Operational.AchievableDilutionRate ρ (EC2.formationBits ρ)
+'EC2.Operational.achievable_formation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.optimal_rate : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  IsLeast {R | EC2.Operational.AchievableDilutionRate ρ R} (EC2.Entropy.wBits (EC2.concurrence ρ))
+'EC2.Operational.optimal_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.limitRate_iff : ∀ (ρ : MState (EC2.Q × EC2.Q)) (R : ℝ),
+  EC2.Operational.limitRate ρ R ↔ EC2.Operational.AchievableDilutionRate ρ R
+'EC2.Operational.limitRate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.limitRate_least : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  IsLeast {R | EC2.Operational.limitRate ρ R} (EC2.Entropy.wBits (EC2.concurrence ρ))
+'EC2.Operational.limitRate_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.twoTolerance_direct : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  EC2.Operational.twoTolerance ρ (EC2.formationBits ρ)
+'EC2.Operational.twoTolerance_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Operational.twoTolerance_converse : ∀ {ρ : MState (EC2.Q × EC2.Q)} {R : ℝ},
+  EC2.Operational.twoToleranceLimit ρ R → EC2.formationBits ρ ≤ R
+'EC2.Operational.twoTolerance_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Operational.twoTolerance_least : ∀ (ρ : MState (EC2.Q × EC2.Q)),
+  IsLeast {R | EC2.Operational.twoTolerance ρ R} (EC2.Entropy.wBits (EC2.concurrence ρ)) ∧
+    IsLeast {R | EC2.Operational.twoToleranceLimit ρ R} (EC2.Entropy.wBits (EC2.concurrence ρ))
+'EC2.Operational.twoTolerance_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Error.lower : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ σ : MState d),
+  1 - EC2.Error.rootFidelity ρ σ ≤ TrDistance ρ σ
+'EC2.Error.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Error.upper : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ σ : MState d),
+  TrDistance ρ σ ≤ √(1 - EC2.Error.rootFidelity ρ σ ^ 2)
+'EC2.Error.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Error.error_equivalence : ∀ (a : ℕ → Type) [inst : (n : ℕ) → Fintype (a n)] [inst_1 : (n : ℕ) → DecidableEq (a n)]
+  (ρ σ : (n : ℕ) → MState (a n)),
+  Filter.Tendsto (fun n => TrDistance (ρ n) (σ n)) Filter.atTop (nhds 0) ↔
+    Filter.Tendsto (fun n => EC2.Error.bures (ρ n) (σ n)) Filter.atTop (nhds 0)
+'EC2.Error.error_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.Error.hht25 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ σ : MState d),
+  EC2.Error.hhtBures ρ σ ^ 2 / 4 = 1 - EC2.Error.rootFidelity ρ σ ∧
+    1 - EC2.Error.rootFidelity ρ σ ≤ TrDistance ρ σ ∧
+      TrDistance ρ σ ≤ √(1 - EC2.Error.rootFidelity ρ σ ^ 2) ∧
+        √(1 - EC2.Error.rootFidelity ρ σ ^ 2) = √(EC2.Error.hhtBures ρ σ ^ 2 / 2 - EC2.Error.hhtBures ρ σ ^ 4 / 16)
+'EC2.Error.hht25' depends on axioms: [propext, Classical.choice, Quot.sound]
+EC2.Error.hht_error_equivalence : ∀ (a : ℕ → Type) [inst : (n : ℕ) → Fintype (a n)]
+  [inst_1 : (n : ℕ) → DecidableEq (a n)] (ρ σ : (n : ℕ) → MState (a n)),
+  Filter.Tendsto (fun n => TrDistance (ρ n) (σ n)) Filter.atTop (nhds 0) ↔
+    Filter.Tendsto (fun n => EC2.Error.hhtBures (ρ n) (σ n)) Filter.atTop (nhds 0)
+'EC2.Error.hht_error_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit code: 0
+Duration seconds: 3.133
+Ended UTC: 2026-12-16T04:32:40.808766+00:00

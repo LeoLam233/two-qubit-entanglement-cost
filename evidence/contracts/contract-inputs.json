@@ -1,0 +1,5 @@
+{
+  "scripts/PhysicalContracts.lean": "519ce9bb565f5d1ceeee3be206cb65c1bab91e6e054987bc3b2eec27352f6a67",
+  "scripts/check_contracts.py": "a4a1fc99bf573e431838b3adcbe17cd4b011020f54bc0abd44898b5350a06105",
+  "scripts/verify.py": "c55e8a249ae6f97ba567a2badc219f7631655f112b4acec957317ed759e1fe7d"
+}

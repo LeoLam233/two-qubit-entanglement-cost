@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/Entropy/VonNeumann.olean QuantumInfo/Entropy/VonNeumann.lean
+Exit code: 0

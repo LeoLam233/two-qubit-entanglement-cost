@@ -1,0 +1,214 @@
+Command: lean -j2 verification/Legacy.lean
+Started UTC: 2026-12-16T04:32:48.267587+00:00
+@EC2.balanced_complex_rectangular_block_entropy.{u_1,
+    u_2} : ∀ {r : Type u_1} {s : Type u_2} [inst : Fintype.{u_1} r] [inst_1 : Fintype.{u_2} s]
+  [inst_2 : DecidableEq.{u_1 + 1} r] [inst_3 : DecidableEq.{u_2 + 1} s]
+  (M : Matrix.{u_1, u_2, 0} (Prod.{0, u_1} EC2.Q r) (Prod.{0, u_2} EC2.Q s) ℂ) (x y : ℝ)
+  (hM : Eq.{1} (EC2.matrixWeight.{u_1, u_2} M) 1),
+  Eq.{1} (EC2.matrixWeight.{u_1, u_2} (EC2.matrixBlock.{u_1, u_2} M 0 0)) (HDiv.hDiv.{0, 0, 0} x 2) →
+    Eq.{1} (EC2.matrixWeight.{u_1, u_2} (EC2.matrixBlock.{u_1, u_2} M 0 1)) (HDiv.hDiv.{0, 0, 0} y 2) →
+      Eq.{1} (EC2.matrixWeight.{u_1, u_2} (EC2.matrixBlock.{u_1, u_2} M 1 0)) (HDiv.hDiv.{0, 0, 0} y 2) →
+        Eq.{1} (EC2.matrixWeight.{u_1, u_2} (EC2.matrixBlock.{u_1, u_2} M 1 1)) (HDiv.hDiv.{0, 0, 0} x 2) →
+          Eq.{1} (HAdd.hAdd.{0, 0, 0} x y) 1 →
+            EC2.Entropy.RectangularHanner.{u_1, u_2} (Sum.{u_1, u_1} r r) (Sum.{u_2, u_2} s s) →
+              LE.le.{0}
+                (HAdd.hAdd.{0, 0, 0} (EC2.Entropy.wBits (abs.{0} (HSub.hSub.{0, 0, 0} x y)))
+                  (∑ i, ∑ j, EC2.weightedBlockEntropy.{u_1, u_2} (EC2.matrixBlock.{u_1, u_2} M i j)))
+                (EC2.entropyBits.{u_1} (EC2.gramState.{u_1, u_2} M hM))
+EC2.fixed_axis_concurrence : EC2.ConcurrenceReduction.WoottersSpectralFormula →
+  ∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
+    EC2.IsMarginalAxis (EC2.marginalBlochA ρ) n →
+      EC2.IsMarginalAxis (EC2.marginalBlochB ρ) m → LE.le.{0} (EC2.concurrence ρ) (EC2.transverseBound ρ n m)
+@EC2.strong_superadditivity : ∀ {a b : Type} [inst : Fintype.{0} a] [inst_1 : Fintype.{0} b]
+  [inst_2 : DecidableEq.{1} a] [inst_3 : DecidableEq.{1} b] [inst_4 : Nonempty.{1} a] [inst_5 : Nonempty.{1} b],
+  EC2.Entropy.RectangularHanner.{0, 0} (Sum.{0, 0} a a) (Sum.{0, 0} b b) →
+    EC2.Literature.WoottersFormation →
+      EC2.ConcurrenceReduction.WoottersSpectralFormula →
+        ∀ (Ω : MState.{0} (Prod.{0, 0} (Prod.{0, 0} EC2.Q a) (Prod.{0, 0} EC2.Q b))),
+          LE.le.{0}
+            (HAdd.hAdd.{0, 0, 0} (EC2.formationBits (EC2.marginalAB.{0, 0} Ω))
+              (EC2.formationBits (EC2.marginalAux.{0, 0} Ω)))
+            (EC2.formationBits Ω)
+@EC2.arbitrary_partner_additivity : ∀ {a b : Type} [inst : Fintype.{0} a] [inst_1 : Fintype.{0} b]
+  [inst_2 : DecidableEq.{1} a] [inst_3 : DecidableEq.{1} b] [inst_4 : Nonempty.{1} a] [inst_5 : Nonempty.{1} b],
+  EC2.Entropy.RectangularHanner.{0, 0} (Sum.{0, 0} a a) (Sum.{0, 0} b b) →
+    EC2.Literature.WoottersFormation →
+      EC2.ConcurrenceReduction.WoottersSpectralFormula →
+        ∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)) (σ : MState.{0} (Prod.{0, 0} a b)),
+          Eq.{1} (EC2.formationBits (EC2.partnerProduct.{0, 0} ρ σ))
+            (HAdd.hAdd.{0, 0, 0} (EC2.formationBits ρ) (EC2.formationBits σ))
+EC2.formation_tensor_power : EC2.Literature.ComplexRectangularHanner →
+  EC2.Literature.WoottersFormation →
+    EC2.ConcurrenceReduction.WoottersSpectralFormula →
+      ∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)) (n : ℕ) (hn : LT.lt.{0} 0 n),
+        Eq.{1} (EC2.formationBits (EC2.qubitTensorPower ρ n hn))
+          (HMul.hMul.{0, 0, 0} (↑n) (EC2.Entropy.wBits (EC2.concurrence ρ)))
+EC2.entanglement_cost_formula : EC2.Literature.ComplexRectangularHanner →
+  EC2.Literature.WoottersFormation →
+    EC2.ConcurrenceReduction.WoottersSpectralFormula →
+      EC2.Operational.HHTRegularization →
+        ∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)),
+          Eq.{1} (EC2.Operational.entanglementCost ρ) (ENNReal.ofReal (EC2.Entropy.wBits (EC2.concurrence ρ)))
+EC2.entanglement_cost_real_formula : EC2.Literature.ComplexRectangularHanner →
+  EC2.Literature.WoottersFormation →
+    EC2.ConcurrenceReduction.WoottersSpectralFormula →
+      EC2.Operational.HHTRegularization →
+        ∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)),
+          Eq.{1} (EC2.Operational.entanglementCost ρ).toReal (EC2.Entropy.wBits (EC2.concurrence ρ))
+EC2.entanglement_cost_finite : EC2.Literature.ComplexRectangularHanner →
+  EC2.Literature.WoottersFormation →
+    EC2.ConcurrenceReduction.WoottersSpectralFormula →
+      EC2.Operational.HHTRegularization →
+        ∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)), Ne.{1} (EC2.Operational.entanglementCost ρ) Top.top.{0}
+'EC2.balanced_complex_rectangular_block_entropy' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.fixed_axis_concurrence' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.strong_superadditivity' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.arbitrary_partner_additivity' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.formation_tensor_power' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.entanglement_cost_formula' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.entanglement_cost_real_formula' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.entanglement_cost_finite' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.pure_entropy_from_fixed_axis' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.ConcurrenceReduction.extreme_fixedSlice_rank_or_zero' depends on axioms: [propext,
+ Classical.choice.{u},
+ Quot.sound.{u}]
+'EC2.rank_two_fixed_axis_concurrence' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.ConcurrenceZeroFace.concurrence_zero_of_diagonal_marginals_antidiagonal' depends on axioms: [propext,
+ Classical.choice.{u},
+ Quot.sound.{u}]
+'EC2.Operational.FiniteLOCC.preserves_posSemidef' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+'EC2.Operational.FiniteLOCC.preserves_trace' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def EC2.Entropy.RectangularHanner.{u_5, u_6} : (r : Type u_5) →
+  (s : Type u_6) →
+    [Fintype.{u_5} r] → [Fintype.{u_6} s] → [DecidableEq.{u_5 + 1} r] → [DecidableEq.{u_6 + 1} s] → Prop :=
+fun r s [Fintype.{u_5} r] [Fintype.{u_6} s] [DecidableEq.{u_5 + 1} r] [DecidableEq.{u_6 + 1} s] =>
+  ∀ (X Y : Matrix.{u_5, u_6, 0} r s ℂ) (q : ℝ),
+    LE.le.{0} 2 q →
+      LE.le.{0}
+        (HAdd.hAdd.{0, 0, 0}
+          (HPow.hPow.{0, 0, 0}
+            (EC2.Entropy.rectSchattenNorm.{u_5, u_6} (HAdd.hAdd.{max u_5 u_6, max u_5 u_6, max u_5 u_6} X Y) q) q)
+          (HPow.hPow.{0, 0, 0}
+            (EC2.Entropy.rectSchattenNorm.{u_5, u_6} (HSub.hSub.{max u_5 u_6, max u_5 u_6, max u_5 u_6} X Y) q) q))
+        (HAdd.hAdd.{0, 0, 0}
+          (HPow.hPow.{0, 0, 0}
+            (HAdd.hAdd.{0, 0, 0} (EC2.Entropy.rectSchattenNorm.{u_5, u_6} X q)
+              (EC2.Entropy.rectSchattenNorm.{u_5, u_6} Y q))
+            q)
+          (HPow.hPow.{0, 0, 0}
+            (abs.{0}
+              (HSub.hSub.{0, 0, 0} (EC2.Entropy.rectSchattenNorm.{u_5, u_6} X q)
+                (EC2.Entropy.rectSchattenNorm.{u_5, u_6} Y q)))
+            q))
+def EC2.Literature.ComplexRectangularHanner : Prop :=
+∀ (r s : Type) [inst : Fintype.{0} r] [inst_1 : Fintype.{0} s] [inst_2 : DecidableEq.{1} r]
+  [inst_3 : DecidableEq.{1} s], EC2.Entropy.RectangularHanner.{0, 0} r s
+def EC2.Literature.WoottersFormation : Prop :=
+∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)), Eq.{1} (EC2.formationBits ρ) (EC2.Entropy.wBits (EC2.concurrence ρ))
+def EC2.ConcurrenceReduction.WoottersSpectralFormula : Prop :=
+∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)),
+  Eq.{1} (EC2.concurrence ρ) (EC2.ConcurrenceReduction.spectralConcurrence (EC2.ConcurrenceReduction.qubitHermitian ρ))
+def EC2.Operational.HHTRegularization : Prop :=
+∀ (ρ : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q)) (c : ℝ),
+  Filter.Tendsto.{0, 0}
+      (fun n => HDiv.hDiv.{0, 0, 0} (EC2.formationBits (EC2.qubitTensorPowerSucc ρ n)) ↑(HAdd.hAdd.{0, 0, 0} n 1))
+      Filter.atTop.{0} (nhds.{0} c) →
+    Eq.{1} (EC2.Operational.entanglementCost ρ) (ENNReal.ofReal c)
+@[reducible] def EC2.Q : Type :=
+Fin 2
+def EC2.entropyBits.{u_1} : {d : Type u_1} →
+  [inst : Fintype.{u_1} d] → [inst_1 : DecidableEq.{u_1 + 1} d] → MState.{u_1} d → ℝ :=
+fun {d} [Fintype.{u_1} d] [DecidableEq.{u_1 + 1} d] ρ => HDiv.hDiv.{0, 0, 0} (Sᵥₙ.{u_1} ρ) (Real.log 2)
+def EC2.formationBits : {a b : Type} →
+  [inst : Fintype.{0} a] →
+    [inst_1 : Fintype.{0} b] →
+      [inst_2 : DecidableEq.{1} a] →
+        [inst_3 : DecidableEq.{1} b] → [Nonempty.{1} a] → [Nonempty.{1} b] → MState.{0} (Prod.{0, 0} a b) → ℝ :=
+fun {a b} [Fintype.{0} a] [Fintype.{0} b] [DecidableEq.{1} a] [DecidableEq.{1} b] [Nonempty.{1} a] [Nonempty.{1} b] ρ =>
+  HDiv.hDiv.{0, 0, 0} (↑(EoF ρ)) (Real.log 2)
+def EC2.concurrence : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) → ℝ :=
+fun ρ => ↑(convex_roof EC2.phaseConcurrence ρ)
+def EC2.IsMarginalAxis : EC2.ConcurrenceGeometry.Vec3 → EC2.ConcurrenceGeometry.Vec3 → Prop :=
+fun a n => Eq.{1} (EC2.ConcurrenceGeometry.sqLength n) 1 ∧ ∃ α, Eq.{1} a fun i => HMul.hMul.{0, 0, 0} α (n i)
+def EC2.transverseValues : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) →
+  EC2.ConcurrenceGeometry.Vec3 → EC2.ConcurrenceGeometry.Vec3 → Set.{0} ℝ :=
+fun ρ n m =>
+  Set.ofPred.{0} fun z =>
+    ∃ u v,
+      Eq.{1} (EC2.ConcurrenceGeometry.sqLength u) 1 ∧
+        Eq.{1} (EC2.ConcurrenceGeometry.sqLength v) 1 ∧
+          Eq.{1} (EC2.ConcurrenceGeometry.dot3 n u) 0 ∧
+            Eq.{1} (EC2.ConcurrenceGeometry.dot3 m v) 0 ∧
+              Eq.{1} z (abs.{0} (EC2.ConcurrenceGeometry.dot3 u (Matrix.mulVec.{0, 0, 0} (EC2.correlationMatrix ρ) v)))
+def EC2.transverseBound : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) →
+  EC2.ConcurrenceGeometry.Vec3 → EC2.ConcurrenceGeometry.Vec3 → ℝ :=
+fun ρ n m => SupSet.sSup.{0} (EC2.transverseValues ρ n m)
+def EC2.partnerProduct.{u_1, u_2} : {a : Type u_1} →
+  {b : Type u_2} →
+    [inst : Fintype.{u_1} a] →
+      [inst_1 : Fintype.{u_2} b] →
+        [inst_2 : DecidableEq.{u_1 + 1} a] →
+          [inst_3 : DecidableEq.{u_2 + 1} b] →
+            MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) →
+              MState.{max u_2 u_1} (Prod.{u_1, u_2} a b) →
+                MState.{max u_2 u_1} (Prod.{u_1, u_2} (Prod.{0, u_1} EC2.Q a) (Prod.{0, u_2} EC2.Q b)) :=
+fun {a} {b} [Fintype.{u_1} a] [Fintype.{u_2} b] [DecidableEq.{u_1 + 1} a] [DecidableEq.{u_2 + 1} b] ρ σ =>
+  MState.relabel.{max u_1 u_2, max u_1 u_2} (MState.prod.{0, max u_1 u_2} ρ σ)
+    (Equiv.symm.{max (u_1 + 1) (u_2 + 1), max (u_1 + 1) (u_2 + 1)} (EC2.regroup.{u_1, u_2} a b))
+def EC2.marginalAB.{u_1, u_2} : {a : Type u_1} →
+  {b : Type u_2} →
+    [inst : Fintype.{u_1} a] →
+      [inst_1 : Fintype.{u_2} b] →
+        [inst_2 : DecidableEq.{u_1 + 1} a] →
+          [inst_3 : DecidableEq.{u_2 + 1} b] →
+            MState.{max u_2 u_1} (Prod.{u_1, u_2} (Prod.{0, u_1} EC2.Q a) (Prod.{0, u_2} EC2.Q b)) →
+              MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) :=
+fun {a} {b} [Fintype.{u_1} a] [Fintype.{u_2} b] [DecidableEq.{u_1 + 1} a] [DecidableEq.{u_2 + 1} b] Ω =>
+  MState.traceRight.{0, max u_1 u_2} (MState.relabel.{max u_1 u_2, max u_1 u_2} Ω (EC2.regroup.{u_1, u_2} a b))
+def EC2.marginalAux.{u_1, u_2} : {a : Type u_1} →
+  {b : Type u_2} →
+    [inst : Fintype.{u_1} a] →
+      [inst_1 : Fintype.{u_2} b] →
+        [inst_2 : DecidableEq.{u_1 + 1} a] →
+          [inst_3 : DecidableEq.{u_2 + 1} b] →
+            MState.{max u_2 u_1} (Prod.{u_1, u_2} (Prod.{0, u_1} EC2.Q a) (Prod.{0, u_2} EC2.Q b)) →
+              MState.{max u_2 u_1} (Prod.{u_1, u_2} a b) :=
+fun {a} {b} [Fintype.{u_1} a] [Fintype.{u_2} b] [DecidableEq.{u_1 + 1} a] [DecidableEq.{u_2 + 1} b] Ω =>
+  MState.traceLeft.{0, max u_1 u_2} (MState.relabel.{max u_1 u_2, max u_1 u_2} Ω (EC2.regroup.{u_1, u_2} a b))
+def EC2.qubitTensorPower : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) →
+  (n : ℕ) →
+    LT.lt.{0} 0 n →
+      MState.{0} (Prod.{0, 0} (EC2.QCopies (HSub.hSub.{0, 0, 0} n 1)) (EC2.QCopies (HSub.hSub.{0, 0, 0} n 1))) :=
+fun ρ n _hn => EC2.qubitTensorPowerSucc ρ (HSub.hSub.{0, 0, 0} n 1)
+inductive EC2.Operational.FiniteLOCC : {a b c d : ℕ} →
+  EC2.Operational.BipMatrix a b → EC2.Operational.BipMatrix c d → Prop
+number of parameters: 0
+constructors:
+EC2.Operational.FiniteLOCC.identity : ∀ {a b : ℕ} (X : EC2.Operational.BipMatrix a b), EC2.Operational.FiniteLOCC X X
+EC2.Operational.FiniteLOCC.alice : ∀ {a a' b c d r : ℕ} (K : Fin r → Matrix.{0, 0, 0} (Fin a') (Fin a) ℂ),
+  Eq.{1} (∑ i, HMul.hMul.{0, 0, 0} (Matrix.conjTranspose.{0, 0, 0} (K i)) (K i)) 1 →
+    ∀ (X : EC2.Operational.BipMatrix a b) (Y : Fin r → EC2.Operational.BipMatrix c d),
+      (∀ (i : Fin r), EC2.Operational.FiniteLOCC (EC2.Operational.aliceBranch (K i) X) (Y i)) →
+        EC2.Operational.FiniteLOCC X (∑ i, Y i)
+EC2.Operational.FiniteLOCC.bob : ∀ {a b b' c d r : ℕ} (K : Fin r → Matrix.{0, 0, 0} (Fin b') (Fin b) ℂ),
+  Eq.{1} (∑ i, HMul.hMul.{0, 0, 0} (Matrix.conjTranspose.{0, 0, 0} (K i)) (K i)) 1 →
+    ∀ (X : EC2.Operational.BipMatrix a b) (Y : Fin r → EC2.Operational.BipMatrix c d),
+      (∀ (i : Fin r), EC2.Operational.FiniteLOCC (EC2.Operational.bobBranch (K i) X) (Y i)) →
+        EC2.Operational.FiniteLOCC X (∑ i, Y i)
+def EC2.Operational.AchievableDilutionRate : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) → ℝ → Prop :=
+fun ρ R =>
+  LE.le.{0} 0 R ∧
+    ∃ k outputs,
+      (∀ (n : ℕ),
+          EC2.Operational.FiniteLOCC (MState.m.{0} (EC2.Operational.bellPairs (k n))) (MState.m.{0} (outputs n))) ∧
+        Filter.Tendsto.{0, 0} (fun n => TrDistance.{0} (outputs n) (EC2.Operational.tensorTarget ρ n)) Filter.atTop.{0}
+            (nhds.{0} 0) ∧
+          Filter.Tendsto.{0, 0} (fun n => HDiv.hDiv.{0, 0, 0} ↑(k n) ↑(HAdd.hAdd.{0, 0, 0} n 1)) Filter.atTop.{0}
+            (nhds.{0} R)
+def EC2.Operational.entanglementCost : MState.{0} (Prod.{0, 0} EC2.Q EC2.Q) → ENNReal :=
+fun ρ =>
+  InfSet.sInf.{0} (Set.image.{0, 0} ENNReal.ofReal (Set.ofPred.{0} fun R => EC2.Operational.AchievableDilutionRate ρ R))
+
+Exit code: 0
+Duration seconds: 2.946
+Ended UTC: 2026-12-16T04:32:51.213721+00:00

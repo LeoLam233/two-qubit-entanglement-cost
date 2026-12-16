@@ -1,0 +1,5 @@
+{
+  "scripts/AllKernelTypes.lean": "6956c20cf6448771198cee7a9d57d4e64bcb96c774624a07921efb2b8cf41ab7",
+  "scripts/read_all_theorems.py": "e5b9d2144b48a9905b9671e9f32049063ce177f8b34335406e696d6a56ca3823",
+  "scripts/verify.py": "c55e8a249ae6f97ba567a2badc219f7631655f112b4acec957317ed759e1fe7d"
+}

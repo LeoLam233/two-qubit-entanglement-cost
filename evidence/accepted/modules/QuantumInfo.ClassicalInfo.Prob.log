@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ClassicalInfo/Prob.olean QuantumInfo/ClassicalInfo/Prob.lean
+Exit code: 0

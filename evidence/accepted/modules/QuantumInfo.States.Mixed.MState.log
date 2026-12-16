@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/States/Mixed/MState.olean QuantumInfo/States/Mixed/MState.lean
+Exit code: 0

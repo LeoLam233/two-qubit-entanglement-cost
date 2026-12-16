@@ -1,0 +1,14 @@
++ lean -j2 -o ../olean/EC2/EntropyScalar.olean EC2/EntropyScalar.lean
+EC2/EntropyScalar.lean:156:30: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EC2/EntropyScalar.lean:229:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EC2/EntropyScalar.lean:229:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Exit code: 0

@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/QuantumInfo/ForMathlib/Misc.olean QuantumInfo/ForMathlib/Misc.lean
+Exit code: 0

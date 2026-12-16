@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConsequencesLOCCSoundness.olean EC2/ConsequencesLOCCSoundness.lean
+Exit code: 0

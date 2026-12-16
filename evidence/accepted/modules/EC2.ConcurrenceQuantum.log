@@ -1,0 +1,15 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceQuantum.olean EC2/ConcurrenceQuantum.lean
+EC2/ConcurrenceQuantum.lean:36:8: warning: This simp argument is unused:
+  pureConcurrence
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceQuantum.lean:100:16: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Exit code: 0

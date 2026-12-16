@@ -1,0 +1,83 @@
++ lean -j2 -o ../olean/EC2/WSpectrum.olean EC2/WSpectrum.lean
+EC2/WSpectrum.lean:33:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.pair_symm`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WSpectrum.lean:36:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.pair_mul`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WSpectrum.lean:40:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.pair_diag`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WSpectrum.lean:45:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.gram_unitary`:
+  [Fintype κ]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WSpectrum.lean:78:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.pair_gram`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WSpectrum.lean:96:10: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WSpectrum.lean:120:12: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Real.sqrt_sq (hd0 _)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WSpectrum.lean:130:8: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [RCLike.ofReal_eq_complex_ofReal, Real.norm_eq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WSpectrum.lean:130:27: warning: This simp argument is unused:
+  RCLike.ofReal_eq_complex_ofReal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Function.comp_def, Real.norm_eq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WSpectrum.lean:132:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.sum_positive_excess_iff`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WSpectrum.lean:135:8: warning: This simp argument is unused:
+  max_eq_left_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sub_nonpos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WSpectrum.lean:135:25: warning: This simp argument is unused:
+  sub_nonpos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_left_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

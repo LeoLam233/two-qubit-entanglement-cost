@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ADirect.olean EC2/ADirect.lean
+Exit code: 0

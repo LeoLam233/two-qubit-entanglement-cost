@@ -1,0 +1,7 @@
+Command: leanchecker --fresh -v EC2
+Started UTC: 2026-12-16T04:34:38.150843+00:00
+replaying EC2 with --fresh
+
+Exit code: 0
+Duration seconds: 717.925
+Ended UTC: 2026-12-16T04:46:36.075759+00:00

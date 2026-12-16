@@ -1,0 +1,53 @@
+Command: lean -j2 evidence/ConvexRoofAudit.lean
+Started UTC: 2026-12-16T04:34:30.648578+00:00
+'EC2.ConvexRoof.mem_values_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.ConvexRoof.convexOn_roof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.quantumRoof_eq_convex_roof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.exists_pure_ensemble_average_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.formationBits_finite_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.formationBits_le_pure_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.formationBits_lower_bound_over_pure_ensembles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.strong_superadditivity_of_pure_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.formationBits_partner_subadditivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.formationBits_partner_additivity_of_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.formationBits_tensorPower_of_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.formationBits_tensorPower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Operational.FiniteLOCC.preserves_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Operational.FiniteLOCC.preserves_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EC2.Operational.entanglementCost_eq_formationBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@EC2.strong_superadditivity_of_pure_entropy : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b]
+  [inst_2 : DecidableEq a] [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b],
+  (∀ (ψ : Ket ((EC2.Q × a) × EC2.Q × b)),
+      EC2.formationBits (EC2.marginalAB (MState.pure ψ)) + EC2.formationBits (EC2.marginalAux (MState.pure ψ)) ≤
+        EC2.entropyBits (MState.pure ψ).traceRight) →
+    ∀ (Ω : MState ((EC2.Q × a) × EC2.Q × b)),
+      EC2.formationBits (EC2.marginalAB Ω) + EC2.formationBits (EC2.marginalAux Ω) ≤ EC2.formationBits Ω
+@EC2.formationBits_partner_additivity_of_strong : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b]
+  [inst_2 : DecidableEq a] [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b],
+  (∀ (Ω : MState ((EC2.Q × a) × EC2.Q × b)),
+      EC2.formationBits (EC2.marginalAB Ω) + EC2.formationBits (EC2.marginalAux Ω) ≤ EC2.formationBits Ω) →
+    ∀ (ρ : MState (EC2.Q × EC2.Q)) (σ : MState (a × b)),
+      EC2.formationBits (EC2.partnerProduct ρ σ) = EC2.formationBits ρ + EC2.formationBits σ
+EC2.formationBits_tensorPower_of_strong : EC2.TensorPowerStrong →
+  ∀ (ρ : MState (EC2.Q × EC2.Q)) (n : ℕ) (hn : 0 < n),
+    EC2.formationBits (EC2.qubitTensorPower ρ n hn) = ↑n * EC2.formationBits ρ
+EC2.Operational.entanglementCost_eq_formationBits : EC2.TensorPowerStrong →
+  EC2.Operational.HHTRegularization →
+    ∀ (ρ : MState (EC2.Q × EC2.Q)), EC2.Operational.entanglementCost ρ = ENNReal.ofReal (EC2.formationBits ρ)
+def EC2.Operational.AchievableDilutionRate : MState (EC2.Q × EC2.Q) → ℝ → Prop :=
+fun ρ R =>
+  0 ≤ R ∧
+    ∃ k outputs,
+      (∀ (n : ℕ), EC2.Operational.FiniteLOCC (EC2.Operational.bellPairs (k n)).m (outputs n).m) ∧
+        Filter.Tendsto (fun n => TrDistance (outputs n) (EC2.Operational.tensorTarget ρ n)) Filter.atTop (nhds 0) ∧
+          Filter.Tendsto (fun n => ↑(k n) / ↑(n + 1)) Filter.atTop (nhds R)
+def EC2.Operational.entanglementCost : MState (EC2.Q × EC2.Q) → ENNReal :=
+fun ρ => sInf (ENNReal.ofReal '' {R | EC2.Operational.AchievableDilutionRate ρ R})
+def EC2.Operational.HHTRegularization : Prop :=
+∀ (ρ : MState (EC2.Q × EC2.Q)) (c : ℝ),
+  Filter.Tendsto (fun n => EC2.formationBits (EC2.qubitTensorPowerSucc ρ n) / ↑(n + 1)) Filter.atTop (nhds c) →
+    EC2.Operational.entanglementCost ρ = ENNReal.ofReal c
+
+Exit code: 0
+Duration seconds: 2.442
+Ended UTC: 2026-12-16T04:34:33.090319+00:00

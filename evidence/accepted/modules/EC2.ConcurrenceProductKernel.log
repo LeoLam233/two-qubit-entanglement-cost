@@ -1,0 +1,72 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceProductKernel.olean EC2/ConcurrenceProductKernel.lean
+EC2/ConcurrenceProductKernel.lean:29:51: warning: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochA, density, productKernelMatrix, pauliA, marginalA, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    dotProduct, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:30:6: warning: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochA, density, productKernelMatrix, pauliA, marginalA, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    Matrix.vecMul, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:30:53: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochA, density, productKernelMatrix, pauliA, marginalA, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    Matrix.vecMul, dotProduct, Fin.sum_univ_succ, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:37:51: warning: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochB, density, productKernelMatrix, pauliB, marginalB, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    dotProduct, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:38:6: warning: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochB, density, productKernelMatrix, pauliB, marginalB, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    Matrix.vecMul, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:38:53: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blochB, density, productKernelMatrix, pauliB, marginalB, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    Matrix.vecMul, dotProduct, Fin.sum_univ_succ, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:46:51: warning: This simp argument is unused:
+  Matrix.vecMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [correlation, density, productKernelMatrix, pauliA, pauliB, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    dotProduct, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:47:6: warning: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [correlation, density, productKernelMatrix, pauliA, pauliB, Matrix.trace, Matrix.diag, Matrix.mul_apply,
+    Matrix.vecMul, Fin.sum_univ_succ, Complex.mul_re, Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/ConcurrenceProductKernel.lean:56:46: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EC2/ConcurrenceProductKernel.lean:56:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Exit code: 0

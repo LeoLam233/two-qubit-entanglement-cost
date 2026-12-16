@@ -1,0 +1,97 @@
++ lean -j2 -o ../olean/EC2/WPlane.olean EC2/WPlane.lean
+EC2/WPlane.lean:83:40: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij, hij.symm, ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:85:21: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij.symm, hki, Ne.symm hki, hkj, Ne.symm hkj, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:85:26: warning: This simp argument is unused:
+  hij.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij, hki, Ne.symm hki, hkj, Ne.symm hkj, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:85:72: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij, hij.symm, hki, Ne.symm hki, hkj, Ne.symm hkj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:91:40: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij, hij.symm, ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:97:23: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij.symm, hki, Ne.symm hki, hkj, Ne.symm hkj, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:97:28: warning: This simp argument is unused:
+  hij.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij, hki, Ne.symm hki, hkj, Ne.symm hkj, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:97:74: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hij, hij.symm, hki, Ne.symm hki, hkj, Ne.symm hkj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:101:44: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hli, hlj, Ne.symm hli]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:104:51: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [plane, hki, hli, hlj, Ne.symm hlj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EC2/WPlane.lean:109:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.turn_mul`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WPlane.lean:112:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.turn_symm`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WPlane.lean:115:0: warning: automatically included section variable(s) unused in theorem `EC2.Wootters.turn_entry`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+EC2/WPlane.lean:157:8: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.mul_conj, Complex.normSq_eq_norm_sq, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code: 0

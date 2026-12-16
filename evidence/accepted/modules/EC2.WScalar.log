@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/WScalar.olean EC2/WScalar.lean
+Exit code: 0

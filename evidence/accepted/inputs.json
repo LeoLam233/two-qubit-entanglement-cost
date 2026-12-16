@@ -1,0 +1,1484 @@
+{
+  "EC2": {
+    "deps": [
+      "EC2.BasisTransport",
+      "EC2.BlochReadback",
+      "EC2.BlockEnsemble",
+      "EC2.BlockEntropy",
+      "EC2.BlockExact",
+      "EC2.BlockPureClosure",
+      "EC2.CanonicalForm",
+      "EC2.Closed",
+      "EC2.ConcurrenceAlgebra",
+      "EC2.ConcurrenceAlignment",
+      "EC2.ConcurrenceAntidiagonalPhase",
+      "EC2.ConcurrenceAxes",
+      "EC2.ConcurrenceBloch",
+      "EC2.ConcurrenceCanonical",
+      "EC2.ConcurrenceCompact",
+      "EC2.ConcurrenceContinuity",
+      "EC2.ConcurrenceCovariance",
+      "EC2.ConcurrenceEnsemble",
+      "EC2.ConcurrenceExpectations",
+      "EC2.ConcurrenceFactor",
+      "EC2.ConcurrenceFull",
+      "EC2.ConcurrenceGauge",
+      "EC2.ConcurrenceGeometry",
+      "EC2.ConcurrenceGram",
+      "EC2.ConcurrenceKernel",
+      "EC2.ConcurrenceKernelFace",
+      "EC2.ConcurrenceKernelPhase",
+      "EC2.ConcurrenceKernelTransport",
+      "EC2.ConcurrencePauli",
+      "EC2.ConcurrencePerturbation",
+      "EC2.ConcurrencePhase",
+      "EC2.ConcurrencePhaseAxes",
+      "EC2.ConcurrenceProductKernel",
+      "EC2.ConcurrenceProductVector",
+      "EC2.ConcurrenceQuantum",
+      "EC2.ConcurrenceRankTwo",
+      "EC2.ConcurrenceReduction",
+      "EC2.ConcurrenceSlice",
+      "EC2.ConcurrenceSliceGeometry",
+      "EC2.ConcurrenceSupport",
+      "EC2.ConcurrenceZeroFace",
+      "EC2.ConcurrenceZeroFacePhase",
+      "EC2.ConcurrenceZeroFaceQuantum",
+      "EC2.Consequences",
+      "EC2.ConsequencesLOCC",
+      "EC2.ConsequencesLOCCSoundness",
+      "EC2.ConsequencesOperational",
+      "EC2.ConsequencesQuantum",
+      "EC2.ConsequencesTensorDefs",
+      "EC2.ConvexRoof",
+      "EC2.ConvexRoofClosure",
+      "EC2.ConvexRoofFormation",
+      "EC2.ConvexRoofProduct",
+      "EC2.ConvexRoofQuantum",
+      "EC2.EntropyBlocks",
+      "EC2.EntropyHanner",
+      "EC2.EntropyMatrix",
+      "EC2.EntropyMatrixAlgebra",
+      "EC2.EntropyMatrixDefs",
+      "EC2.EntropyReindex",
+      "EC2.EntropyScalar",
+      "EC2.EntropySpectral",
+      "EC2.ExtremeReadback",
+      "EC2.FFuchs",
+      "EC2.Literature",
+      "EC2.LocalEntropy",
+      "EC2.LocalUnitary",
+      "EC2.MeasurementAlgebra",
+      "EC2.MeasurementBalance",
+      "EC2.MeasurementExact",
+      "EC2.Measurements",
+      "EC2.OperationalLimits",
+      "EC2.PureEC2",
+      "EC2.Quantum",
+      "EC2.QuantumEntropy",
+      "EC2.QuantumProductEntropy",
+      "EC2.RealRoot",
+      "EC2.Semantics",
+      "EC2.SpectralReadback",
+      "EC2.Targets",
+      "EC2.WOrdered"
+    ],
+    "root_closure": true,
+    "sha256": "98787d406082fd5dacd262a5ea8ff5cda527a5c91d240fdf1044e21954f898f2"
+  },
+  "EC2.AClose": {
+    "deps": [
+      "EC2.ADistance",
+      "EC2.Measurements"
+    ],
+    "root_closure": true,
+    "sha256": "b26212a0283ff7dc1ca43fb4cb01ec578e8c1d0754065203dacc80461596a985"
+  },
+  "EC2.AConverse": {
+    "deps": [
+      "EC2.ADistance",
+      "EC2.ARankEntropy",
+      "EC2.ConsequencesOperational",
+      "EC2.Wootters"
+    ],
+    "root_closure": true,
+    "sha256": "d55f77fbbcdf2e72aefc0b701a221cb5e470a6801fee712d913d1a6c67e23cda"
+  },
+  "EC2.ACost": {
+    "deps": [
+      "EC2.AConverse",
+      "EC2.ADirect"
+    ],
+    "root_closure": true,
+    "sha256": "bd35974975d890eeb5a566a1674d6ac5ad204b8a92274c2f6a11a4071c33bdde"
+  },
+  "EC2.ADirect": {
+    "deps": [
+      "EC2.AFactor",
+      "EC2.AVariance"
+    ],
+    "root_closure": true,
+    "sha256": "9cf6da091cc0dacf9d38acf453cd69499f95dfec790561cde30489ba48554739"
+  },
+  "EC2.ADistance": {
+    "deps": [
+      "EC2.ConcurrenceContinuity",
+      "EC2.TraceDual"
+    ],
+    "root_closure": true,
+    "sha256": "8ad7e13b04d5c4e596a8683ede9cef0b22d3ce4622070e47b96e301d38d04546"
+  },
+  "EC2.AFactor": {
+    "deps": [
+      "EC2.APrepare",
+      "EC2.BasisTransport"
+    ],
+    "root_closure": true,
+    "sha256": "3a2ebca7f2bb57414a3c026cf6e6dd5cc88674e378cb1ca63b06a7533f7c7142"
+  },
+  "EC2.APrepare": {
+    "deps": [
+      "EC2.ARankEntropy"
+    ],
+    "root_closure": true,
+    "sha256": "58886dffcf4885e43cb7359da58ab0b1b3565ee237874ca20994b61aa3cc22a9"
+  },
+  "EC2.ARank": {
+    "deps": [
+      "EC2.ConsequencesLOCC",
+      "EC2.ConvexRoofProduct"
+    ],
+    "root_closure": true,
+    "sha256": "864f69bff02de95a33e0d03b92e92bc76739c6dd16b986cb130014e23196a12a"
+  },
+  "EC2.ARankEntropy": {
+    "deps": [
+      "EC2.ARank",
+      "EC2.ConcurrenceSupport",
+      "EC2.Measurements",
+      "EC2.QuantumEntropy"
+    ],
+    "root_closure": true,
+    "sha256": "70f0b61d0de64342c82eb826516d8858c788c80fd264d209ddc06dda262b83b8"
+  },
+  "EC2.ATruncate": {
+    "deps": [
+      "EC2.AClose",
+      "EC2.APrepare",
+      "EC2.WPure"
+    ],
+    "root_closure": true,
+    "sha256": "76ee7dfabee44f58044bca313276d11380eb20eeaac653afdbe499b44790fed6"
+  },
+  "EC2.AVariance": {
+    "deps": [
+      "EC2.ATruncate"
+    ],
+    "root_closure": true,
+    "sha256": "19a48aa85192751c795951fe5c57e8a5ead5abcaf90ea30d434d158c1b5841c1"
+  },
+  "EC2.BasisTransport": {
+    "deps": [
+      "EC2.BlockPureClosure",
+      "EC2.LocalEntropy"
+    ],
+    "root_closure": true,
+    "sha256": "53cdddbb879dfc9f0e90cbd2b997db72d47ec28d08ce15a39f58a51509b66918"
+  },
+  "EC2.BlochReadback": {
+    "deps": [
+      "EC2.Semantics"
+    ],
+    "root_closure": true,
+    "sha256": "fda6b694015a2365d6d0d301204d51bc6483982950506f2c65271baa7a443748"
+  },
+  "EC2.BlockEnsemble": {
+    "deps": [
+      "EC2.Measurements"
+    ],
+    "root_closure": true,
+    "sha256": "08d95cce3dd99a9e95d6a1ad109d8f78ed2e7a09a563b7cee3325ff24a4346b6"
+  },
+  "EC2.BlockEntropy": {
+    "deps": [
+      "EC2.EntropyBlocks",
+      "EC2.QuantumEntropy"
+    ],
+    "root_closure": true,
+    "sha256": "de13c69d8cc18b8f5dc4a27d00ee3389b9728d94e2fdde6968e87af0b289b5b3"
+  },
+  "EC2.BlockExact": {
+    "deps": [
+      "EC2.ClosedCore"
+    ],
+    "root_closure": true,
+    "sha256": "3f9d3e2e1de4cf7856508bbce9a7abab0f446294af61d170bb6ff2a29cf589a9"
+  },
+  "EC2.BlockGeneral": {
+    "deps": [
+      "EC2.BlockEntropy"
+    ],
+    "root_closure": true,
+    "sha256": "5ec6c20983c28fde847a3ac993f8130cdc2d463c1a1eb7e31716d18aa22747a6"
+  },
+  "EC2.BlockPureClosure": {
+    "deps": [
+      "EC2.BlockEnsemble",
+      "EC2.BlockEntropy",
+      "EC2.ConvexRoofFormation"
+    ],
+    "root_closure": true,
+    "sha256": "c1c8778ba41c1166d78771560805cf084a59fab212678d2942e28570e3ca9a4c"
+  },
+  "EC2.CanonicalExact": {
+    "deps": [
+      "EC2.ClosedCore"
+    ],
+    "root_closure": true,
+    "sha256": "54dfc3e836c5c2062205a3f7bc2e5588dca1795e8e3d44bdd55e20202592422b"
+  },
+  "EC2.CanonicalForm": {
+    "deps": [
+      "EC2.CanonicalExact"
+    ],
+    "root_closure": true,
+    "sha256": "79ec263cab4043c581e75f867f032a9c0483353779a0951064ee3ecc7994a2a0"
+  },
+  "EC2.Closed": {
+    "deps": [
+      "EC2.ACost",
+      "EC2.ClosedCore"
+    ],
+    "root_closure": true,
+    "sha256": "837d56cdae24053a7ea44da25d18f90d0f147055ed98b1a2ef22ed9408d8185a"
+  },
+  "EC2.ClosedCore": {
+    "deps": [
+      "EC2.BlockGeneral",
+      "EC2.HRect",
+      "EC2.Targets",
+      "EC2.WOrdered"
+    ],
+    "root_closure": true,
+    "sha256": "3d298f47759d2e949fcb9933a8d62c3744ed3fd49f756e2e71cc660fc5a59307"
+  },
+  "EC2.ConcurrenceAlgebra": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "00d360b64df2f5a9845dbdc4bd1836de32ab9ba682d100596fac789f44377132"
+  },
+  "EC2.ConcurrenceAlignment": {
+    "deps": [
+      "EC2.ConcurrenceCovariance",
+      "EC2.ConcurrenceEnsemble"
+    ],
+    "root_closure": true,
+    "sha256": "1ed465e057e1711dffb18e202aac3a2ef174dee3144c368f355d640f267e56d6"
+  },
+  "EC2.ConcurrenceAntidiagonalPhase": {
+    "deps": [
+      "EC2.ConcurrencePhase"
+    ],
+    "root_closure": true,
+    "sha256": "e11bf3a7d59838bfbb0b9be16b69d6589108fe32862b181133b6fc1b04258265"
+  },
+  "EC2.ConcurrenceAxes": {
+    "deps": [
+      "EC2.ConcurrencePauli"
+    ],
+    "root_closure": true,
+    "sha256": "2278960a8ac03577d4b9561ce39184303898134ed91cf4439a38ef908360fb9b"
+  },
+  "EC2.ConcurrenceAxiomCheck": {
+    "deps": [
+      "EC2.ConcurrenceFull"
+    ],
+    "root_closure": false,
+    "sha256": "567326ee074621c8823c69a1e5253a53439aeefd5d34a28f7fa6fef6cd8dc7b6"
+  },
+  "EC2.ConcurrenceBloch": {
+    "deps": [
+      "EC2.ConcurrenceAlgebra",
+      "EC2.ConcurrenceGeometry"
+    ],
+    "root_closure": true,
+    "sha256": "bf6746dbc086316a13a2f0f366c0af52b4210217f28913499c052f3a982136fd"
+  },
+  "EC2.ConcurrenceCanonical": {
+    "deps": [
+      "EC2.ConcurrenceEnsemble"
+    ],
+    "root_closure": true,
+    "sha256": "46cc5b7813eb9b271361abfd531b92ca9cb44386a8fc876a53a772417d96f86b"
+  },
+  "EC2.ConcurrenceCompact": {
+    "deps": [
+      "EC2.ConcurrenceGeometry"
+    ],
+    "root_closure": true,
+    "sha256": "aea9fc529b40305576f60c5bb4ad19cf10fccad826bb17485915d1be1bb04053"
+  },
+  "EC2.ConcurrenceContinuity": {
+    "deps": [
+      "EC2.ConcurrenceQuantum",
+      "EC2.ConcurrenceReduction"
+    ],
+    "root_closure": true,
+    "sha256": "50ed59a04665ba9a6483fd1ee78bded67c07554cf7cf389427de67178205e06c"
+  },
+  "EC2.ConcurrenceCovariance": {
+    "deps": [
+      "EC2.ConcurrenceQuantum",
+      "EC2.LocalUnitary"
+    ],
+    "root_closure": true,
+    "sha256": "7fe8bd9acc6254c68834ef689a343d3bc60886520a08072c1b6228845a3fa6c7"
+  },
+  "EC2.ConcurrenceEnsemble": {
+    "deps": [
+      "EC2.ConcurrenceQuantum",
+      "EC2.Measurements"
+    ],
+    "root_closure": true,
+    "sha256": "8dfd0efb18f3471ccf71c1092751656ec103527365d862456a7aa05cf77db357"
+  },
+  "EC2.ConcurrenceExpectations": {
+    "deps": [
+      "EC2.ConcurrenceCovariance",
+      "EC2.ConcurrencePauli"
+    ],
+    "root_closure": true,
+    "sha256": "fd1b8cdf7ea7796657aaa30745eecfc3f806c304693a8b4494928c58a39c87b9"
+  },
+  "EC2.ConcurrenceFactor": {
+    "deps": [
+      "EC2.ConcurrenceSupport"
+    ],
+    "root_closure": true,
+    "sha256": "72d8fc2446f6bf506c05d37e69d1a7f909f29fa4d8b02d6f1c93fceb2663bec6"
+  },
+  "EC2.ConcurrenceFull": {
+    "deps": [
+      "EC2.ConcurrenceGauge",
+      "EC2.ConcurrencePhaseAxes",
+      "EC2.ConcurrenceRankTwo",
+      "EC2.ConcurrenceSliceGeometry"
+    ],
+    "root_closure": true,
+    "sha256": "4a11d852be8eb4e33dc8ff195edc8a0317c020772959bb80f64115e8622de56f"
+  },
+  "EC2.ConcurrenceGauge": {
+    "deps": [
+      "EC2.ConcurrenceAxes",
+      "EC2.ConcurrenceExpectations"
+    ],
+    "root_closure": true,
+    "sha256": "ea9201d500fd57fa6833e11a0e7af6e92b42475d8d8169c6f1106deb784831ac"
+  },
+  "EC2.ConcurrenceGeometry": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "edbcecb32b8faaaaad494d31e815761631aeb7ff71423ad38447ddb111207018"
+  },
+  "EC2.ConcurrenceGram": {
+    "deps": [
+      "EC2.ConcurrenceAlignment",
+      "EC2.ConcurrenceFactor"
+    ],
+    "root_closure": true,
+    "sha256": "93ef8c2179afc010c6a0e09e39928ff45220ebb9eb03994bd33f6252bd9ecd73"
+  },
+  "EC2.ConcurrenceKernel": {
+    "deps": [
+      "EC2.ConcurrenceProductVector",
+      "EC2.Quantum"
+    ],
+    "root_closure": true,
+    "sha256": "cb970510f8b4dd653b1cb9b2f8efb900903664516d3b0353750c35f9f693030b"
+  },
+  "EC2.ConcurrenceKernelFace": {
+    "deps": [
+      "EC2.ConcurrenceExpectations",
+      "EC2.ConcurrenceGram",
+      "EC2.ConcurrenceProductKernel"
+    ],
+    "root_closure": true,
+    "sha256": "16828136a9a872ba9161ad7a3ecf6aa9ac48df167ddbf57e2fc2cb0f7a740854"
+  },
+  "EC2.ConcurrenceKernelPhase": {
+    "deps": [
+      "EC2.ConcurrenceKernel",
+      "EC2.ConcurrenceKernelFace",
+      "EC2.ConcurrencePhase"
+    ],
+    "root_closure": true,
+    "sha256": "0877f4aa0e42d82f5ae3da2e9a966272594837ffe9d6ee85020791bb330831ce"
+  },
+  "EC2.ConcurrenceKernelTransport": {
+    "deps": [
+      "EC2.ConcurrenceAlignment",
+      "EC2.ConcurrenceKernel"
+    ],
+    "root_closure": true,
+    "sha256": "a53f253c8bb3b127709104dfe3a4afd209c08b92f1523d20be5699604a6f5e05"
+  },
+  "EC2.ConcurrencePauli": {
+    "deps": [
+      "EC2.ConcurrenceQuantum"
+    ],
+    "root_closure": true,
+    "sha256": "b42dc1909d5a6036b5f2a8ecdd5c14b81537a41f2ee7afdfc256180ed2aaad56"
+  },
+  "EC2.ConcurrencePerturbation": {
+    "deps": [
+      "EC2.ConcurrenceReduction"
+    ],
+    "root_closure": true,
+    "sha256": "ef01f611c0df753a2888d52abe7ef43a5963a29a1ee9a45ebaac15c0144b89e6"
+  },
+  "EC2.ConcurrencePhase": {
+    "deps": [
+      "EC2.ConcurrenceCovariance"
+    ],
+    "root_closure": true,
+    "sha256": "2da4571ae7584176a63a2f4d1aa559b17402e03a730c22baa852c998e9ba7629"
+  },
+  "EC2.ConcurrencePhaseAxes": {
+    "deps": [
+      "EC2.ConcurrenceAntidiagonalPhase",
+      "EC2.ConcurrenceAxes",
+      "EC2.ConcurrenceExpectations"
+    ],
+    "root_closure": true,
+    "sha256": "cf94c6144a215b38ab154bc370249183e84d3ee3dd9df32d432eefe9aa604e36"
+  },
+  "EC2.ConcurrenceProductKernel": {
+    "deps": [
+      "EC2.ConcurrenceBloch"
+    ],
+    "root_closure": true,
+    "sha256": "1f6b944fb6005251655fcd7ce6cc4af1b4e3a4324adb08408056ddcea6e3a811"
+  },
+  "EC2.ConcurrenceProductVector": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "724f351393c7ba18e86396ea82ff3b7f673d9bc5dd0cb150fc03a11b9a206b31"
+  },
+  "EC2.ConcurrenceQuantum": {
+    "deps": [
+      "EC2.ConcurrenceBloch",
+      "EC2.ConcurrenceCompact",
+      "EC2.ConvexRoofQuantum",
+      "EC2.Quantum"
+    ],
+    "root_closure": true,
+    "sha256": "5684e79a28aa5ddedadf621b65ff0db3724f61d9b2e35b4a1cbea35b05ced3a9"
+  },
+  "EC2.ConcurrenceRankTwo": {
+    "deps": [
+      "EC2.ConcurrenceKernelPhase",
+      "EC2.ConcurrenceKernelTransport"
+    ],
+    "root_closure": true,
+    "sha256": "5a9cf86937957f737a36faa0a37fe7d39bd73d2a0697ca4270d300c1d90a0a73"
+  },
+  "EC2.ConcurrenceReduction": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.CFC"
+    ],
+    "root_closure": true,
+    "sha256": "ed935c000d871f9ebd17466c417a5a05731c6274de431031c175170e591561c9"
+  },
+  "EC2.ConcurrenceSlice": {
+    "deps": [
+      "EC2.ConcurrenceContinuity",
+      "EC2.ConcurrenceSupport"
+    ],
+    "root_closure": true,
+    "sha256": "1c2b7103791ec7ebdf10a7ba315d990fbd9ae227d2d65d62bdd6b68670329605"
+  },
+  "EC2.ConcurrenceSliceGeometry": {
+    "deps": [
+      "EC2.ConcurrenceAxes",
+      "EC2.ConcurrenceSlice",
+      "EC2.ConcurrenceZeroFacePhase"
+    ],
+    "root_closure": true,
+    "sha256": "baa28124c53b655cd583b903778310e9e3224f538f40dc6601e76b76f613c689"
+  },
+  "EC2.ConcurrenceSupport": {
+    "deps": [
+      "EC2.ConcurrencePerturbation"
+    ],
+    "root_closure": true,
+    "sha256": "d858766ea7a950faf8045f9333185814ceb64372fae01103b5c909e4530898d3"
+  },
+  "EC2.ConcurrenceZeroFace": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "de784f11b17d6eb1a18489086fdf7c3b043fd24d2338c0449424b14ed5190838"
+  },
+  "EC2.ConcurrenceZeroFacePhase": {
+    "deps": [
+      "EC2.ConcurrencePhase",
+      "EC2.ConcurrenceZeroFaceQuantum"
+    ],
+    "root_closure": true,
+    "sha256": "6b7a4fddd7e74f80099fd6f370837b4644e46348b7aafab5c047e1e891117252"
+  },
+  "EC2.ConcurrenceZeroFaceQuantum": {
+    "deps": [
+      "EC2.ConcurrenceCanonical",
+      "EC2.ConcurrenceZeroFace"
+    ],
+    "root_closure": true,
+    "sha256": "0a7fc485b8f2311bc26a918563e47fe92ff175ecf20c2bc9386a70b0d27f613f"
+  },
+  "EC2.Consequences": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "61841bd12b5ed251ad30da5093aa917c6d5e6782ccfa49ab7f321859a79f70a5"
+  },
+  "EC2.ConsequencesLOCC": {
+    "deps": [
+      "EC2.ConsequencesTensorDefs",
+      "QuantumInfo.States.Mixed.TraceDistance"
+    ],
+    "root_closure": true,
+    "sha256": "6f070fa5208807246e7cc47b2149a2c06cae4f04d35f49313337d59ae3412b51"
+  },
+  "EC2.ConsequencesLOCCSoundness": {
+    "deps": [
+      "EC2.ConsequencesLOCC"
+    ],
+    "root_closure": true,
+    "sha256": "5e6863a487638fe1a4d992e3623e558077ebba6e390af0b03dd77527ee7e7dea"
+  },
+  "EC2.ConsequencesOperational": {
+    "deps": [
+      "EC2.ConsequencesLOCCSoundness",
+      "EC2.ConsequencesQuantum"
+    ],
+    "root_closure": true,
+    "sha256": "c70f74d610c203e6a7382acf2a1969f9ac99ea8fef8ee49ae3dd85c065241806"
+  },
+  "EC2.ConsequencesQuantum": {
+    "deps": [
+      "EC2.Consequences",
+      "EC2.ConsequencesTensorDefs",
+      "EC2.ConvexRoofProduct"
+    ],
+    "root_closure": true,
+    "sha256": "1bd5483f605c0cca638180f355ba5a95d093c7283d8e6b41d9fe25279968fef2"
+  },
+  "EC2.ConsequencesTensorDefs": {
+    "deps": [
+      "EC2.Quantum"
+    ],
+    "root_closure": true,
+    "sha256": "3e8e8a45bb1c7febe13cd0e8668724e1e9dfc5c6aa0de4fb15247f759fd15b6d"
+  },
+  "EC2.ConvexRoof": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "ff25acc88e93bc6d0e2daccbe5075d15226e53c6f5d2c9bff6acc3c2919112dc"
+  },
+  "EC2.ConvexRoofClosure": {
+    "deps": [
+      "EC2.ConvexRoofFormation",
+      "EC2.Measurements"
+    ],
+    "root_closure": true,
+    "sha256": "8b0d44ad072692b21250d68a59115a68a548a4435daa566912f8ee52419534d0"
+  },
+  "EC2.ConvexRoofFormation": {
+    "deps": [
+      "EC2.ConvexRoofQuantum",
+      "EC2.Quantum"
+    ],
+    "root_closure": true,
+    "sha256": "637649c9937b7faba806136b415e31175daed82a10660c9eee715116412336bf"
+  },
+  "EC2.ConvexRoofProduct": {
+    "deps": [
+      "EC2.ConvexRoofClosure",
+      "EC2.QuantumProductEntropy"
+    ],
+    "root_closure": true,
+    "sha256": "07f97a3bf9a1c669199965bba18eae765b9f16ed58b3e71db8318a080b22cf0c"
+  },
+  "EC2.ConvexRoofQuantum": {
+    "deps": [
+      "EC2.ConvexRoof",
+      "QuantumInfo.States.Entanglement"
+    ],
+    "root_closure": true,
+    "sha256": "b60b8315c341a8aa1b97ec06b8e4f4bd97c50d03218c8f33ec2319bf29794efc"
+  },
+  "EC2.EntropyAxiomCheck": {
+    "deps": [
+      "EC2.EntropyBlocks"
+    ],
+    "root_closure": false,
+    "sha256": "aa5a5e2360a1867c26fbc3cbcd17c084c6ad332b2bdae24e0204ffebc1aa1451"
+  },
+  "EC2.EntropyBlocks": {
+    "deps": [
+      "EC2.EntropyMatrix",
+      "EC2.EntropyReindex"
+    ],
+    "root_closure": true,
+    "sha256": "f141606284658cc5b7cd53b5745564f75d1b04cde8c1442b3687e863a6e1a34d"
+  },
+  "EC2.EntropyHanner": {
+    "deps": [
+      "EC2.EntropyScalar"
+    ],
+    "root_closure": true,
+    "sha256": "43fd9790356e4923f60981ce01575049ecc8d043a536719a7dd59cccbc320cc1"
+  },
+  "EC2.EntropyMatrix": {
+    "deps": [
+      "EC2.EntropyMatrixAlgebra",
+      "EC2.EntropySpectral"
+    ],
+    "root_closure": true,
+    "sha256": "8c547ea1b2aac5046c211569b2b4e67ee1c9e8b93438876c2b9caa35787a61b3"
+  },
+  "EC2.EntropyMatrixAlgebra": {
+    "deps": [
+      "EC2.EntropyMatrixDefs"
+    ],
+    "root_closure": true,
+    "sha256": "253bebbb16c757ca028480cedb2fc508f1f5df80ae5be83437dcd1bff13960e7"
+  },
+  "EC2.EntropyMatrixDefs": {
+    "deps": [
+      "EC2.EntropyScalar"
+    ],
+    "root_closure": true,
+    "sha256": "d5aa2296ae266496dce4505bb8e205947ac932fa994b5a6120527b9813d1cfa7"
+  },
+  "EC2.EntropyReindex": {
+    "deps": [
+      "EC2.EntropyMatrixAlgebra"
+    ],
+    "root_closure": true,
+    "sha256": "79f89eef9614cd832538006b175885506081cfbe87e960d4e637a270764bed08"
+  },
+  "EC2.EntropyScalar": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "df0701149b4fc2629e632098c078e4ba12abda1d1fafa401fc84b17f4359f1ce"
+  },
+  "EC2.EntropySpectral": {
+    "deps": [
+      "EC2.EntropyHanner"
+    ],
+    "root_closure": true,
+    "sha256": "5b8912d8ae38b6e6dcd27e110c09ff9c5bf84d892698f8c14b95695268aa8070"
+  },
+  "EC2.ExtremeReadback": {
+    "deps": [
+      "EC2.ConcurrenceFull",
+      "EC2.Wootters"
+    ],
+    "root_closure": true,
+    "sha256": "33dea939508048e0b565b2c76d0d585c0e3a6f27296bbbe7528f79e47bd5d1ed"
+  },
+  "EC2.FBures": {
+    "deps": [
+      "EC2.ADistance",
+      "QuantumInfo.ForMathlib.HermitianMat.Sqrt"
+    ],
+    "root_closure": true,
+    "sha256": "a80685ce9387ad9a21814673e1e206c68712b5b6adf8d0fa68032a8a54c5c4c6"
+  },
+  "EC2.FFuchs": {
+    "deps": [
+      "EC2.FBures",
+      "EC2.WPlane"
+    ],
+    "root_closure": true,
+    "sha256": "be322e0001bb7d823c14e62b310067f66e876baeb3b5f1f826113f2b61d58645"
+  },
+  "EC2.HAtoms": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "67105ade0d5475dc6f9e35877f2a82e86361cbf8ef5e1bcbc2e82f4bfff2a417"
+  },
+  "EC2.HExtension": {
+    "deps": [
+      "EC2.ConcurrenceContinuity",
+      "EC2.EntropyMatrixAlgebra",
+      "EC2.HRegular"
+    ],
+    "root_closure": true,
+    "sha256": "64e4f55b87a3e317d82472a78bcfe6e5c00d10097758052721bc0345502f5409"
+  },
+  "EC2.HFactors": {
+    "deps": [
+      "EC2.HKernels"
+    ],
+    "root_closure": true,
+    "sha256": "a8007c87084c77c322853a051ba28a9ffe29ecf06ead0efc84ee26964b20054a"
+  },
+  "EC2.HFirst": {
+    "deps": [
+      "EC2.HAtoms"
+    ],
+    "root_closure": true,
+    "sha256": "5ec97406c7e2cdd60c96b0cb3d459a4036692f4602a0a5350ad54d3a135b58b5"
+  },
+  "EC2.HFubini": {
+    "deps": [
+      "EC2.HStrip"
+    ],
+    "root_closure": true,
+    "sha256": "98f60dd9a0bb385925acebf5dd2cb25129bd7b51494129278f7b0aed7aa539a9"
+  },
+  "EC2.HHMetric": {
+    "deps": [
+      "EC2.FFuchs"
+    ],
+    "root_closure": true,
+    "sha256": "60ee225cf89e1730ede1c1d78e5935f9ed0712c88cf4a5ebb862b2da29ceeb06"
+  },
+  "EC2.HKernels": {
+    "deps": [
+      "EC2.HSecond"
+    ],
+    "root_closure": true,
+    "sha256": "ebd79a8b8a37517c87b3a0fe19ce9fb419aaad39ac59b94a3eea81c4a5a5cc19"
+  },
+  "EC2.HLimit": {
+    "deps": [
+      "EC2.HLine"
+    ],
+    "root_closure": true,
+    "sha256": "f1ccdcc70fe1c61fa902ed829a94ce94b5c259801daafd76859aa063159e245c"
+  },
+  "EC2.HLine": {
+    "deps": [
+      "EC2.HFactors"
+    ],
+    "root_closure": true,
+    "sha256": "eab568f211ff50b9b736e83fcef0fe81e3a962966767255aa0b597a7b166a7a8"
+  },
+  "EC2.HMoments": {
+    "deps": [
+      "EC2.HPlane"
+    ],
+    "root_closure": true,
+    "sha256": "efb9130d3c474d32fbb9a4c535c0e6294c744f749eab44f4b677f373e883cc88"
+  },
+  "EC2.HPlane": {
+    "deps": [
+      "EC2.HProjection"
+    ],
+    "root_closure": true,
+    "sha256": "a547080e1661471a3d844b8863b44dcd91e83692f127838593636fe8b9db5430"
+  },
+  "EC2.HProjection": {
+    "deps": [
+      "EC2.HFubini"
+    ],
+    "root_closure": true,
+    "sha256": "ee8af64bdba636800c5ac045c7832b857614596d337bf5dff0de032624ef6815"
+  },
+  "EC2.HRect": {
+    "deps": [
+      "EC2.HExtension",
+      "EC2.Literature",
+      "EC2.RootStat"
+    ],
+    "root_closure": true,
+    "sha256": "7e25d6b6cdfb7a72f07175262c1cab504dedc86887a14c8bcbc0175e0c3ddd9b"
+  },
+  "EC2.HRegular": {
+    "deps": [
+      "EC2.HMoments",
+      "EC2.HScalar"
+    ],
+    "root_closure": true,
+    "sha256": "2ea607b6c268e454caed3fd1b6d1b369ddaa9349aa4b0e5ae215bbdee97d46f9"
+  },
+  "EC2.HScalar": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "63d0a9f348b41a0035dae477d57409ee0e7b300c8370c2a26950af523d3d430f"
+  },
+  "EC2.HSecond": {
+    "deps": [
+      "EC2.HFirst"
+    ],
+    "root_closure": true,
+    "sha256": "ae1db228a1a70f5693c03d46b0caf4aa2172a6ad56f0cb7d79765f91beea4fd6"
+  },
+  "EC2.HStrip": {
+    "deps": [
+      "EC2.HLimit"
+    ],
+    "root_closure": true,
+    "sha256": "cfa7041501e05e0279e6b8443f916e399267c749a82d9016cdef93724a357708"
+  },
+  "EC2.Literature": {
+    "deps": [
+      "EC2.ConcurrenceQuantum",
+      "EC2.EntropyMatrix"
+    ],
+    "root_closure": true,
+    "sha256": "1bbadcb091bbf830aec132d4e54f646d34821996f7babd82ffb903dd2a642a4b"
+  },
+  "EC2.LocalEntropy": {
+    "deps": [
+      "EC2.ConvexRoofFormation",
+      "EC2.LocalUnitary"
+    ],
+    "root_closure": true,
+    "sha256": "f12e3e2aa386d46f2df2228925e7bbba89860fe4d531beeb9081de9b8c39b86a"
+  },
+  "EC2.LocalUnitary": {
+    "deps": [
+      "EC2.ConvexRoofQuantum",
+      "EC2.Quantum"
+    ],
+    "root_closure": true,
+    "sha256": "70cb8c716a1fb3418fa44148f46c1af41e955b05b2dfb2f735b24d9f0ec35393"
+  },
+  "EC2.MeasurementAlgebra": {
+    "deps": [
+      "EC2.BasisTransport",
+      "EC2.ConcurrenceAxes"
+    ],
+    "root_closure": true,
+    "sha256": "6ee7b1b02b1190b6c2bf05facb013eaa785cd6affbed5f5b285bdaee5611d2f9"
+  },
+  "EC2.MeasurementBalance": {
+    "deps": [
+      "EC2.ConcurrenceExpectations",
+      "EC2.MeasurementAlgebra"
+    ],
+    "root_closure": true,
+    "sha256": "e0ffe68e8d31802633297b2e4012f20544b8798a7d13f6f6e0184c31bb306da0"
+  },
+  "EC2.MeasurementExact": {
+    "deps": [
+      "EC2.ClosedCore"
+    ],
+    "root_closure": true,
+    "sha256": "8ada0551b336623f99d793bf0274b28ac459cca3b5356f2cc0e704c3bf38866a"
+  },
+  "EC2.Measurements": {
+    "deps": [
+      "EC2.Quantum"
+    ],
+    "root_closure": true,
+    "sha256": "d7614466cd3f4c4ec27a956978ddc280fc847e5d5ab3ad0463546cb53851d07d"
+  },
+  "EC2.OperationalLimits": {
+    "deps": [
+      "EC2.HHMetric",
+      "EC2.Rate"
+    ],
+    "root_closure": true,
+    "sha256": "2fe8bf05895d8640e3afa2f9457eba66ea04501c597d4014be60688a5c241438"
+  },
+  "EC2.PureEC2": {
+    "deps": [
+      "EC2.ConvexRoofClosure",
+      "EC2.Literature",
+      "EC2.MeasurementBalance"
+    ],
+    "root_closure": true,
+    "sha256": "85e56966e552536726f81829b66ac659852a63e2f3013c2fb951249714593d7e"
+  },
+  "EC2.Quantum": {
+    "deps": [
+      "QuantumInfo.States.Entanglement",
+      "QuantumInfo.States.Pure.Qubit"
+    ],
+    "root_closure": true,
+    "sha256": "8e6724fc9e86d35058ad6c1f722c76d1ebaecd56b843fc591b3de2f14034b2ba"
+  },
+  "EC2.QuantumEntropy": {
+    "deps": [
+      "EC2.EntropyMatrixDefs",
+      "EC2.Quantum",
+      "EC2.QuantumProductEntropy"
+    ],
+    "root_closure": true,
+    "sha256": "993c36993c4515794b3ae623a9af7bc88fef10872438378a1c14894936ca62c2"
+  },
+  "EC2.QuantumProductEntropy": {
+    "deps": [
+      "EC2.Quantum"
+    ],
+    "root_closure": true,
+    "sha256": "ad7c7af38a048a1611b1946c8ac4ce668ea5b71b1968ea27406bd4d0151577d5"
+  },
+  "EC2.Rate": {
+    "deps": [
+      "EC2.Closed"
+    ],
+    "root_closure": true,
+    "sha256": "497044291089efc464a43b70fc647c76de8a78ab32c6bde52a55c071aab70bc7"
+  },
+  "EC2.RealRoot": {
+    "deps": [
+      "EC2.ClosedCore"
+    ],
+    "root_closure": true,
+    "sha256": "67a22ed42bee5749f0a1af8541c12a556f7dbb938e815c7550b223603341831f"
+  },
+  "EC2.RootStat": {
+    "deps": [
+      "EC2.EntropyMatrixAlgebra"
+    ],
+    "root_closure": true,
+    "sha256": "c465ad8a4784162c1007b889b4adb7331eea4eae45e29f6fff8f26fc040b5fec"
+  },
+  "EC2.Semantics": {
+    "deps": [
+      "EC2.Closed",
+      "EC2.ConsequencesLOCCSoundness",
+      "EC2.FFuchs"
+    ],
+    "root_closure": true,
+    "sha256": "ff56dde37bd9a10c3121115afa7c26a5ebcc6df98896aa46482723f7a9927b1e"
+  },
+  "EC2.SpectralReadback": {
+    "deps": [
+      "EC2.OperationalLimits",
+      "EC2.RealRoot",
+      "EC2.Semantics"
+    ],
+    "root_closure": true,
+    "sha256": "b61ecbb702f0590d1f0538d27c76c936ea213664802984f8084cc487a97392c7"
+  },
+  "EC2.Targets": {
+    "deps": [
+      "EC2.ConcurrenceFull",
+      "EC2.ConsequencesOperational",
+      "EC2.PureEC2"
+    ],
+    "root_closure": true,
+    "sha256": "e1e4752c404440d1771a8163e443d89adfaa7b3da803f34141aa535a7de0cb41"
+  },
+  "EC2.TraceDual": {
+    "deps": [
+      "EC2.ConsequencesLOCC"
+    ],
+    "root_closure": true,
+    "sha256": "b05698f44916faa5bceeca4070853428f205d9d72805b96c3fa9dceffc59d9df"
+  },
+  "EC2.WEqualize": {
+    "deps": [
+      "EC2.WHollow",
+      "EC2.WLower",
+      "EC2.WPolygon"
+    ],
+    "root_closure": true,
+    "sha256": "88a2cb2f818f923ad7c0f06eb53e0a4ef6545a335ded8c1fe8cc28e108e8268c"
+  },
+  "EC2.WHollow": {
+    "deps": [
+      "EC2.WPlane"
+    ],
+    "root_closure": true,
+    "sha256": "e7604b1f45565896ac70f3ad3865e05c59f68a40ba4fce4b14ff3fc467f827b2"
+  },
+  "EC2.WLower": {
+    "deps": [
+      "EC2.WPure",
+      "EC2.WSpectrum"
+    ],
+    "root_closure": true,
+    "sha256": "108253b7fa646e7f12f1accb16f9218c3fb7b4860e4605b97978a41c53b30281"
+  },
+  "EC2.WOrdered": {
+    "deps": [
+      "EC2.Wootters"
+    ],
+    "root_closure": true,
+    "sha256": "35e4e46a54721d25e4167c0fd2c78af2acdea285cf6c4e54e33f2601d01b283b"
+  },
+  "EC2.WPlane": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "38763df771c606b739b91657d77ad02b9e7c32dae555ac5dbf65e740cd1a2901"
+  },
+  "EC2.WPolygon": {
+    "deps": [
+      "EC2.WTakagi"
+    ],
+    "root_closure": true,
+    "sha256": "2e60551a87e4a41bdcfa89f1588fada7785ae80700de1a17d488b1cbf86457a2"
+  },
+  "EC2.WPure": {
+    "deps": [
+      "EC2.BasisTransport",
+      "EC2.ConcurrenceEnsemble",
+      "EC2.ConvexRoofFormation",
+      "EC2.WScalar"
+    ],
+    "root_closure": true,
+    "sha256": "5af7fe7d92f9beca5297bb0630d1e5fe3b7c2c6c31aea6584189ad7e8765ce60"
+  },
+  "EC2.WScalar": {
+    "deps": [
+      "EC2.EntropyScalar"
+    ],
+    "root_closure": true,
+    "sha256": "bcb6a84761a1306439bbae6592cc7851c6189f3e8d754e92849af9e9d4d1b1ab"
+  },
+  "EC2.WSpectrum": {
+    "deps": [
+      "EC2.ConcurrenceSlice",
+      "EC2.EntropyMatrixAlgebra",
+      "EC2.RootStat",
+      "EC2.WTakagi",
+      "QuantumInfo.ForMathlib.HermitianMat.Sqrt"
+    ],
+    "root_closure": true,
+    "sha256": "1ced623f7a2b1a4560ed68201df58d7ac663d8af94b42ab823d9d443972f356b"
+  },
+  "EC2.WTakagi": {
+    "deps": [
+      "EC2.WPlane"
+    ],
+    "root_closure": true,
+    "sha256": "e3f62dc55bb89c21cf32971fec29002bd15fcf6b735c96f26868b34f0913ae34"
+  },
+  "EC2.Wootters": {
+    "deps": [
+      "EC2.ConcurrenceFull",
+      "EC2.Literature",
+      "EC2.WEqualize"
+    ],
+    "root_closure": true,
+    "sha256": "b5a62107b1a63701b618fa46946b70437c1df59a773439ad8c4079608aab3798"
+  },
+  "QuantumInfo.Channels.Bundled": {
+    "deps": [
+      "QuantumInfo.Channels.Unbundled",
+      "QuantumInfo.States.Mixed.MState"
+    ],
+    "root_closure": true,
+    "sha256": "89e1bb366d17090b84cd2713cb1de430cecc957c43420b3255f17581acf6d269"
+  },
+  "QuantumInfo.Channels.CPTP": {
+    "deps": [
+      "QuantumInfo.Channels.Bundled",
+      "QuantumInfo.Operators.Unitary"
+    ],
+    "root_closure": true,
+    "sha256": "24eb5583d233763f8db7a6dc64230ca274c62cd2a7fb33137c948e65e7c746e1"
+  },
+  "QuantumInfo.Channels.MatrixMap": {
+    "deps": [
+      "QuantumInfo.ForMathlib.ContinuousLinearMap",
+      "QuantumInfo.ForMathlib.HermitianMat",
+      "QuantumInfo.ForMathlib.Isometry",
+      "QuantumInfo.ForMathlib.LinearEquiv",
+      "QuantumInfo.ForMathlib.Matrix",
+      "QuantumInfo.ForMathlib.MatrixNorm.TraceNorm",
+      "QuantumInfo.ForMathlib.Misc",
+      "QuantumInfo.States.Mixed.MState",
+      "QuantumInfo.States.Pure.Braket"
+    ],
+    "root_closure": true,
+    "sha256": "b981d319483f9bd53b82e0792bb61cb1d4e417b5f5d2b6b31e579e709ee7323a"
+  },
+  "QuantumInfo.Channels.Unbundled": {
+    "deps": [
+      "QuantumInfo.Channels.MatrixMap",
+      "QuantumInfo.ForMathlib.MatrixNorm.TraceNorm"
+    ],
+    "root_closure": true,
+    "sha256": "c383113ffc210e749dc269476bd71c4ece430da17332349535dae82703262192"
+  },
+  "QuantumInfo.ClassicalInfo.Distribution": {
+    "deps": [
+      "QuantumInfo.ClassicalInfo.Prob"
+    ],
+    "root_closure": true,
+    "sha256": "0b4dd6d733817b52fe382c1b4157e8129236345b3a34b0c7c4f1b5d35ae984e8"
+  },
+  "QuantumInfo.ClassicalInfo.Entropy": {
+    "deps": [
+      "QuantumInfo.ClassicalInfo.Distribution",
+      "QuantumInfo.ClassicalInfo.ForMathlib.Analysis.SpecialFunctions.Log.NegMulLog"
+    ],
+    "root_closure": true,
+    "sha256": "9f817152dfc8442801fa9b80b1275ddddc6e269a01c78a2229829cb186ac2858"
+  },
+  "QuantumInfo.ClassicalInfo.ForMathlib.Analysis.SpecialFunctions.Log.NegMulLog": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "c77910ff732675eb95ec7669405fefc6d3bb3541e02af0abc57375d4e4f05982"
+  },
+  "QuantumInfo.ClassicalInfo.Prob": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "1d9eacd6fdf0ce6233ec480d8d2301247dbeb0b572b2c697be6881ce565cdcc2"
+  },
+  "QuantumInfo.Entropy.VonNeumann": {
+    "deps": [
+      "QuantumInfo.Channels.Bundled",
+      "QuantumInfo.Channels.CPTP",
+      "QuantumInfo.Channels.MatrixMap",
+      "QuantumInfo.Channels.Unbundled",
+      "QuantumInfo.ClassicalInfo.Entropy",
+      "QuantumInfo.States.Pure.Braket"
+    ],
+    "root_closure": true,
+    "sha256": "ed3cd3bb8a6c94ee39265ce7c697d9aec131d2efe5c9383806aa3bb60749f424"
+  },
+  "QuantumInfo.ForMathlib.ContinuousLinearMap": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "470da6211c1d59bcd832b566c676c4bb5774fc20df88935029ac3769af5aa3e9"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.BlockDiagonal": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LownerHeinzTheorem"
+    ],
+    "root_closure": true,
+    "sha256": "7fa783963b5fa3fbd099574f363cec56f94c54a09ead9561ec9172157cf77dff"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.GeneralizedPerspectiveFunction": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.JensenOperatorInequality",
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LownerHeinzTheorem"
+    ],
+    "root_closure": true,
+    "sha256": "65fad346473ea0136902cb0ab3bf1736c6fcae4d460164d9f2bc025d68859d1b"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.HilbertSchmidtOperatorSpace": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.GeneralizedPerspectiveFunction",
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LownerHeinzTheorem"
+    ],
+    "root_closure": true,
+    "sha256": "5a771b9db9df70c9e34ac3404a3eb080e35a30d68edc0335d7b264c9f3f0f04c"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.JensenOperatorInequality": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.JensenOperatorInequalityIImpIV"
+    ],
+    "root_closure": true,
+    "sha256": "bb33e55b870ac728c580fa42c56e05e0520384d3397c5fe176fdf45f0e404da1"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.JensenOperatorInequalityIImpIV": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.BlockDiagonal",
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LownerHeinzTheorem"
+    ],
+    "root_closure": true,
+    "sha256": "5964a9ab9c558e332a01e533ea2c1ede7a114909e166d3288c4491f41619fb44"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LiebAndoTrace": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.HilbertSchmidtOperatorSpace",
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.OperatorGeometricMean"
+    ],
+    "root_closure": true,
+    "sha256": "cc197259570ad1a0cfc83d17f9a841ee80a984c4f98d204a3b7b5d2f4e370b45"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LownerHeinzCore": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "9445a8984d9ca795e8c4d2029eb34017b66ba6c87885f37d8e609ec5f7d0d5e5"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LownerHeinzTheorem": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LownerHeinzCore"
+    ],
+    "root_closure": true,
+    "sha256": "28042b5c86e78e1c80cf7209ec49df3c605b233486f2b4d386b194bd53fd50d1"
+  },
+  "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.OperatorGeometricMean": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.GeneralizedPerspectiveFunction"
+    ],
+    "root_closure": true,
+    "sha256": "720b90746d69b2d706e76cf8e7bc431565e588cbb61a55abf21c90a2d41a83e8"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Basic",
+      "QuantumInfo.ForMathlib.HermitianMat.CFC",
+      "QuantumInfo.ForMathlib.HermitianMat.Inner",
+      "QuantumInfo.ForMathlib.HermitianMat.LiebConcavity",
+      "QuantumInfo.ForMathlib.HermitianMat.LogExp",
+      "QuantumInfo.ForMathlib.HermitianMat.Order",
+      "QuantumInfo.ForMathlib.HermitianMat.Peierls",
+      "QuantumInfo.ForMathlib.HermitianMat.Proj",
+      "QuantumInfo.ForMathlib.HermitianMat.Reindex",
+      "QuantumInfo.ForMathlib.HermitianMat.Rpow",
+      "QuantumInfo.ForMathlib.HermitianMat.Schatten",
+      "QuantumInfo.ForMathlib.HermitianMat.Sqrt",
+      "QuantumInfo.ForMathlib.HermitianMat.Trace",
+      "QuantumInfo.ForMathlib.HermitianMat.Unitary"
+    ],
+    "root_closure": true,
+    "sha256": "7531d5871ac12f3cced1677353e6ed47f68d1d4ad8e6936902d5ba24366137ad"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Basic": {
+    "deps": [
+      "QuantumInfo.ForMathlib.ContinuousLinearMap",
+      "QuantumInfo.ForMathlib.Matrix",
+      "QuantumInfo.ForMathlib.Tactic.Commutes"
+    ],
+    "root_closure": true,
+    "sha256": "9cd03df0ec65e0f77cf9e068e554385dd6aa7fdcb74e9afabda3c570945ab183"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.CFC": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Inner",
+      "QuantumInfo.ForMathlib.HermitianMat.NonSingular",
+      "QuantumInfo.ForMathlib.Isometry"
+    ],
+    "root_closure": true,
+    "sha256": "d3d42b10393db99cb4cc0f13745ef610a1c87eb21721f6999f83b2184af0c3cf"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.CompoundMatrix": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Order",
+      "QuantumInfo.ForMathlib.Majorization"
+    ],
+    "root_closure": true,
+    "sha256": "1c572c4c9612403f130238de6d92b2262d1c31b788f807460d88c78d815b2922"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Inner": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Order"
+    ],
+    "root_closure": true,
+    "sha256": "48481d0e42d79eca9741aeff902f70c7d4dee8a8e8dba51ef5494f6fa6d45c7c"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.LiebConcavity": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HayataGroup.TraceInequality.LiebAndoTrace",
+      "QuantumInfo.ForMathlib.HermitianMat.Schatten"
+    ],
+    "root_closure": true,
+    "sha256": "d137c8e0ecf95ba16ed22b8b0d70119b4d8875e2d3bbfcc26a6dc46a025ae6a9"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.LogExp": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Proj"
+    ],
+    "root_closure": true,
+    "sha256": "03c1e7f25c74c857dc055ac67c1af175315047bab39244459100fda8339191a5"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.NonSingular": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Order"
+    ],
+    "root_closure": true,
+    "sha256": "a720f9c7a973ddb2a027f4e7a0d0e6f4732e3436da149b014d26a28d013e2288"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Order": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Trace"
+    ],
+    "root_closure": true,
+    "sha256": "ed6ae6a180813b2028419a9722fea26d6b5694dd8a7ad4d87a86f222a0a34ca0"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Peierls": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Sqrt",
+      "QuantumInfo.ForMathlib.HermitianMat.Unitary"
+    ],
+    "root_closure": true,
+    "sha256": "2d3e4d13e2c4451f83d4ea54c3b70082e54689d89c5f89efc2a499144ed9eb8b"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Proj": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.CFC"
+    ],
+    "root_closure": true,
+    "sha256": "1fc2472084ebec3f410204421b63e0600ae1a6b114cce509979579b0dcf46020"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Reindex": {
+    "deps": [
+      "QuantumInfo.ForMathlib.ContinuousLinearMap",
+      "QuantumInfo.ForMathlib.HermitianMat.Basic",
+      "QuantumInfo.ForMathlib.LinearEquiv"
+    ],
+    "root_closure": true,
+    "sha256": "2aa924e20c412d3d36bc159ef90363ce756bb5cb05fe0cd5cfa415726852bdb7"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Rpow": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.CompoundMatrix",
+      "QuantumInfo.ForMathlib.HermitianMat.LogExp",
+      "QuantumInfo.ForMathlib.HermitianMat.Sqrt",
+      "QuantumInfo.ForMathlib.HermitianMat.Unitary"
+    ],
+    "root_closure": true,
+    "sha256": "dbabd496473b577ad83b5fd8d91a9c2240c5f95125508d3421f65d3f2f88e2c5"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Schatten": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Rpow",
+      "QuantumInfo.ForMathlib.Majorization"
+    ],
+    "root_closure": true,
+    "sha256": "7a4f2ec8e088df2dfab83210190c623e090d3b82cd4952c068b4f0ba2353701b"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Sqrt": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Proj"
+    ],
+    "root_closure": true,
+    "sha256": "16f17f18d984609f2ea9fa9b39f324befe29d61d8bf39bcb7626d5ebe79032b3"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Trace": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Reindex",
+      "QuantumInfo.ForMathlib.IsMaximalSelfAdjoint"
+    ],
+    "root_closure": true,
+    "sha256": "7933b2e7aa899bf7393ce12b18cbd600945d2fb5db98dcc507e765d1c015b8fc"
+  },
+  "QuantumInfo.ForMathlib.HermitianMat.Unitary": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Inner"
+    ],
+    "root_closure": true,
+    "sha256": "b6aa085decff66d20950ac6fe7cef5e8f6668a30ff8d35e810db278ffd6d8f87"
+  },
+  "QuantumInfo.ForMathlib.IsMaximalSelfAdjoint": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "e8f46dd92794cee035307e1c79edf346d0f7780b741112260c619fe617ec8f60"
+  },
+  "QuantumInfo.ForMathlib.Isometry": {
+    "deps": [
+      "QuantumInfo.ForMathlib.Matrix"
+    ],
+    "root_closure": true,
+    "sha256": "10d871ed59ed17e765b99dfe7bef53eb11eb8c9d3483fd543a1d298663591434"
+  },
+  "QuantumInfo.ForMathlib.LinearEquiv": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "bb9e1385b1c9190a1c624bcdf2200b7efca55b713c426171d0adef92122b1007"
+  },
+  "QuantumInfo.ForMathlib.Majorization": {
+    "deps": [
+      "QuantumInfo.ForMathlib.Matrix"
+    ],
+    "root_closure": true,
+    "sha256": "1930cf429a257bcce5cfff63e407fa1e0354023743b80ec39c4b4a03435f548f"
+  },
+  "QuantumInfo.ForMathlib.Matrix": {
+    "deps": [
+      "QuantumInfo.ForMathlib.Misc"
+    ],
+    "root_closure": true,
+    "sha256": "5651728db0dadbd16cd059aa0bc3e1724c4aa031804a8fc3551fb81c0d16741e"
+  },
+  "QuantumInfo.ForMathlib.MatrixNorm.TraceNorm": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Unitary",
+      "QuantumInfo.ForMathlib.Isometry",
+      "QuantumInfo.ForMathlib.Majorization",
+      "QuantumInfo.ForMathlib.Matrix"
+    ],
+    "root_closure": true,
+    "sha256": "8516fef5e0248f1afb0e5f118a894ae0090f6f5b20ac178252fe16cf721cf27e"
+  },
+  "QuantumInfo.ForMathlib.Misc": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "29013bd02f7a3d85dc4f6b713bd85f8e149a714eef4bee6aa1420073292fea8a"
+  },
+  "QuantumInfo.ForMathlib.Tactic.Commutes": {
+    "deps": [
+      "QuantumInfo.ForMathlib.Tactic.Commutes.Attribute"
+    ],
+    "root_closure": true,
+    "sha256": "d6f5179ef33f623a933f0e87ffb6e0ed9e3f8ef024b9088071fb1e088cb29169"
+  },
+  "QuantumInfo.ForMathlib.Tactic.Commutes.Attribute": {
+    "deps": [],
+    "root_closure": true,
+    "sha256": "50ab045414d5e77b2e3c88ab884cac5002a511365cc3b42a0c77c7e06779d176"
+  },
+  "QuantumInfo.Operators.Unitary": {
+    "deps": [
+      "QuantumInfo.States.Mixed.MState"
+    ],
+    "root_closure": true,
+    "sha256": "6983f0b4db08aa7969cffc97598618a1ac72f5f815831b67507218105f6dabd8"
+  },
+  "QuantumInfo.States.Ensemble": {
+    "deps": [
+      "QuantumInfo.States.Mixed.MState"
+    ],
+    "root_closure": true,
+    "sha256": "c2b270ec4c4b908685bf244b01e76a2ad106959c2b4127e2d2b174afff83a506"
+  },
+  "QuantumInfo.States.Entanglement": {
+    "deps": [
+      "QuantumInfo.ClassicalInfo.Entropy",
+      "QuantumInfo.Entropy.VonNeumann",
+      "QuantumInfo.States.Ensemble",
+      "QuantumInfo.States.Pure.Braket"
+    ],
+    "root_closure": true,
+    "sha256": "930d2a7a1f56f44ef1cbc16e6cc7a7380e7ec9a907eeb82d321235d372b5fe46"
+  },
+  "QuantumInfo.States.Mixed.MState": {
+    "deps": [
+      "QuantumInfo.ClassicalInfo.Distribution",
+      "QuantumInfo.ForMathlib.ContinuousLinearMap",
+      "QuantumInfo.ForMathlib.HermitianMat",
+      "QuantumInfo.ForMathlib.Isometry",
+      "QuantumInfo.ForMathlib.LinearEquiv",
+      "QuantumInfo.ForMathlib.Matrix",
+      "QuantumInfo.ForMathlib.MatrixNorm.TraceNorm",
+      "QuantumInfo.ForMathlib.Misc",
+      "QuantumInfo.States.Pure.Braket"
+    ],
+    "root_closure": true,
+    "sha256": "bd9a904e35dca870d7d3a0f73a1228c4ed6414cdad8cb360d4d89f56b37bcbea"
+  },
+  "QuantumInfo.States.Mixed.TraceDistance": {
+    "deps": [
+      "QuantumInfo.ForMathlib.ContinuousLinearMap",
+      "QuantumInfo.ForMathlib.HermitianMat",
+      "QuantumInfo.ForMathlib.Isometry",
+      "QuantumInfo.ForMathlib.LinearEquiv",
+      "QuantumInfo.ForMathlib.Matrix",
+      "QuantumInfo.ForMathlib.MatrixNorm.TraceNorm",
+      "QuantumInfo.ForMathlib.Misc",
+      "QuantumInfo.States.Mixed.MState"
+    ],
+    "root_closure": true,
+    "sha256": "79580d8e12f248e127cc438155c9a7981c667c60f645e48c3f66dbfaf0f3e3cd"
+  },
+  "QuantumInfo.States.Pure.Braket": {
+    "deps": [
+      "QuantumInfo.ForMathlib.ContinuousLinearMap",
+      "QuantumInfo.ForMathlib.HermitianMat",
+      "QuantumInfo.ForMathlib.Isometry",
+      "QuantumInfo.ForMathlib.LinearEquiv",
+      "QuantumInfo.ForMathlib.Matrix",
+      "QuantumInfo.ForMathlib.Misc"
+    ],
+    "root_closure": true,
+    "sha256": "38ae57501ac524439bef7471ccfdb9ef8e9247984fe249dab7097bd15be888ad"
+  },
+  "QuantumInfo.States.Pure.Qubit": {
+    "deps": [
+      "QuantumInfo.ForMathlib.HermitianMat.Unitary"
+    ],
+    "root_closure": true,
+    "sha256": "30175c67b2ecb96dc07fe95de1cebac2539d853e5a74dd8cbcc920654b037e32"
+  }
+}

@@ -1,0 +1,2 @@
++ lean -j2 -o ../olean/EC2/ConcurrenceAlgebra.olean EC2/ConcurrenceAlgebra.lean
+Exit code: 0
