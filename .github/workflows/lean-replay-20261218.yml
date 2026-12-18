@@ -27,5 +27,10 @@ jobs:
           python3 -c "from pathlib import Path; Path('.github/workflows/lean-replay-20261218.yml').unlink()"
           sha256sum -c SHA256SUMS.txt --quiet
           python3 scripts/check_release.py
-          elan toolchain install leanprover/lean4:v4.35.0
+          toolchain="$(cat lean-toolchain)"
+          elan toolchain install "$toolchain"
+          lean_bin="$(ELAN_TOOLCHAIN="$toolchain" elan which lean)"
+          export PATH="$(dirname "$lean_bin"):$PATH"
+          test -x "$(dirname "$lean_bin")/leantar"
+          leantar --version
           bash scripts/bootstrap.sh --jobs 2 --work "$RUNNER_TEMP/EC2-clean-check"
