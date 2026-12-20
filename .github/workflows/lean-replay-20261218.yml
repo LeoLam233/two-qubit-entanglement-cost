@@ -1,0 +1,32 @@
+name: Lean proof replay
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install Lean toolchain manager
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh --output "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Replay documented verification
+        run: |
+          set -euo pipefail
+          python3 -c "from pathlib import Path; Path('.github/workflows/lean-replay-20261218.yml').unlink()"
+          sha256sum -c SHA256SUMS.txt --quiet
+          python3 scripts/check_release.py
+          toolchain="$(cat lean-toolchain)"
+          elan toolchain install "$toolchain"
+          lean_bin="$(ELAN_TOOLCHAIN="$toolchain" elan which lean)"
+          export PATH="$(dirname "$lean_bin"):$PATH"
+          test -x "$(dirname "$lean_bin")/leantar"
+          leantar --version
+          bash scripts/bootstrap.sh --jobs 2 --work "$RUNNER_TEMP/EC2-clean-check"
