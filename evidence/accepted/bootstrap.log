@@ -1,11 +1,54 @@
 upstream ZIP CRC OK, archive SHA-256: dade14dba88d09486d9e7cbd3b259cf47f0f30efeb64f3ae0be69c980dd4319c
 archive commit comment: 2f426c6306c1b13554163ea113235befc4ac06db
 reconstructed Git tree: cd67528c76f2c4ecc2c503a908081ca8b0de3a0c files: 93
-a5b53f3ef8d94af464b957c7092510e478e1a6ff6e88011647ba0c986a3ff2b8 manuscript/EC2_PROOF.pdf
-ed841492e545143ebe6f4d58d4a7240fd94e431905811ad25613624701050fc5 manuscript/EC2_PROOF.tex
-byte-identical original code, manuscript, pins, metadata and audits: 83
+1d38f61ea3370ae49ebf1e74e8a5b2dd5c8d7088704c982f14d0da4e17ea2a80 manuscript/EC2_PROOF.pdf
+d745129ea50385534ba11381bb7f4705c20c3d29e6f5898110a3b1c9131bb7e9 manuscript/EC2_PROOF.tex
+byte-identical original code, pins, metadata and audits: 81
 + lean --version
 + lake --version
+Official archives unpacked 96 / 3777
+Official archives unpacked 192 / 3777
+Official archives unpacked 288 / 3777
+Official archives unpacked 384 / 3777
+Official archives unpacked 480 / 3777
+Official archives unpacked 576 / 3777
+curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to cache.mathlib.org:443
+Official archives unpacked 672 / 3777
+Official archives unpacked 768 / 3777
+Official archives unpacked 864 / 3777
+Official archives unpacked 960 / 3777
+Official archives unpacked 1056 / 3777
+Official archives unpacked 1152 / 3777
+curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to cache.mathlib.org:443
+Official archives unpacked 1248 / 3777
+Official archives unpacked 1344 / 3777
+Official archives unpacked 1440 / 3777
+Official archives unpacked 1536 / 3777
+Official archives unpacked 1632 / 3777
+Official archives unpacked 1728 / 3777
+Official archives unpacked 1824 / 3777
+Official archives unpacked 1920 / 3777
+Official archives unpacked 2016 / 3777
+Official archives unpacked 2112 / 3777
+curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to cache.mathlib.org:443
+Official archives unpacked 2208 / 3777
+Official archives unpacked 2304 / 3777
+Official archives unpacked 2400 / 3777
+Official archives unpacked 2496 / 3777
+Official archives unpacked 2592 / 3777
+Official archives unpacked 2688 / 3777
+Official archives unpacked 2784 / 3777
+Official archives unpacked 2880 / 3777
+Official archives unpacked 2976 / 3777
+Official archives unpacked 3072 / 3777
+Official archives unpacked 3168 / 3777
+Official archives unpacked 3264 / 3777
+Official archives unpacked 3360 / 3777
+Official archives unpacked 3456 / 3777
+Official archives unpacked 3552 / 3777
+Official archives unpacked 3648 / 3777
+Official archives unpacked 3744 / 3777
+Official archives unpacked 3777 / 3777
 Verified 3777 official cached modules (4 payload hashes per module)
 Built 10 / 181
 Built 20 / 181

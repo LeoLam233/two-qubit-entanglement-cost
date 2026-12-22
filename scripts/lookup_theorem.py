@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
-"""Locate an EC2 theorem in the unmodified release and read the recorded type.
-This is a convenience reader for existing evidence, not a verifier.
-"""
+"""Show the recorded type, axioms and dependencies of a Lean theorem."""
 from __future__ import annotations
 import argparse,csv,json
 from pathlib import Path

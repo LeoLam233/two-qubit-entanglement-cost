@@ -2,5 +2,5 @@
   "scripts/AllExplicit.lean": "f9afcdbaab7a391a0d53e99fe6c766b0dd6e15b7573ec69109c2d1f6e2ea03c8",
   "scripts/PrimitiveReadback.lean": "9cfa752f3653c245da349094ca7c57894dc16f91732394eee3c29c7610addac4",
   "scripts/read_primitives.py": "f8ba486f47beda68cd79b79ebfd4ad8eca665b6f8aa0ab7303f90600fec7ecd1",
-  "scripts/verify.py": "c55e8a249ae6f97ba567a2badc219f7631655f112b4acec957317ed759e1fe7d"
+  "scripts/verify.py": "d52097ed1363445a2357cf7f40c972f36cbef0e4b7f871dfbfd99ae5ce4558f3"
 }

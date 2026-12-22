@@ -1,5 +1,5 @@
 Command: lean -j2 verification/Statements.lean
-Started UTC: 2026-12-16T04:32:37.675365+00:00
+Started UTC: 2026-12-22T18:11:45.879136+00:00
 @EC2.Closed.arbitrary_partner_additivity : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b]
   [inst_2 : DecidableEq a] [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b]
   (ρ : MState (EC2.Q × EC2.Q)) (σ : MState (a × b)),
@@ -700,5 +700,5 @@ EC2.Error.hht_error_equivalence : ∀ (a : ℕ → Type) [inst : (n : ℕ) → F
 'EC2.Error.hht_error_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 Exit code: 0
-Duration seconds: 3.133
-Ended UTC: 2026-12-16T04:32:40.808766+00:00
+Duration seconds: 2.364
+Ended UTC: 2026-12-22T18:11:49.579596+00:00

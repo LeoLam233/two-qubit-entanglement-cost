@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Offline integrity and cross-consistency check of an unmodified EC2 delivery.
-This reads existing evidence. It never substitutes for a fresh Lean verification.
-Run from the extracted tree before adding build products or editing the sources.
-"""
+"""Check the repository manifest and recorded Lean results offline."""
 from __future__ import annotations
 import csv, hashlib, json, re, subprocess, sys, zipfile
 from pathlib import Path, PurePosixPath
@@ -57,6 +54,8 @@ def audit_inputs(hashes,report):
          'replaying EC2 with --fresh' in fresh,'fresh checker command/marker')
     need(report['origin']['archive']==data(ROOT/'provenance/opening.json')['zip_sha256'],'upstream archive')
     baseline=data(ROOT/'provenance/opening.json')['upstream_files']
+    manuscript={p:h for p,h in hashes.items() if p.startswith('manuscript/')}
+    need(report['origin']['manuscript']==manuscript,'manuscript hashes from the build')
     need(hashes['verification/Legacy.lean']==baseline['verification/Statements.lean'],'original readback')
     with zipfile.ZipFile(ROOT/('provenance/upstream-'+REV+'.zip')) as z:
         original_entry=z.read('two-qubit-entanglement-cost-'+REV+'/EC2.lean')
@@ -204,6 +203,22 @@ def audit_contracts(hashes,visible):
     print('Expanded target ascriptions:',len(declarations),'accepted;',
           len(rows),'different types rejected (negative controls).')
 
+def audit_paper(rows):
+    source=text(ROOT/'manuscript/EC2_PROOF.tex').splitlines()
+    links=text(ROOT/'docs/CLAIM_MAP.md')
+    equations={int(n):i for i,line in enumerate(source,1)
+               for n in re.findall(r'\\label\{eq:(\d+)\}',line)}
+    ranges=re.findall(r'\[\((\d+)\)[^\]]*\]\(\.\./manuscript/EC2_PROOF\.tex#L(\d+)-L(\d+)\)',links)
+    need(sorted(int(n) for n,_,_ in ranges)==sorted(equations)==list(range(1,26)),'numbered equations')
+    for n,a,b in ranges:
+        need(1<=int(a)<=equations[int(n)]<=int(b)<=len(source),'TeX reference '+n)
+    index={r['declaration']:(r['source'],r['line']) for r in rows if r['paper_map']=='yes'}
+    refs=re.findall(r'\[`(EC2\.[^`]+)`\]\(\.\./([^#)]+)#L(\d+)\)',links)
+    need(set(index)=={n for n,_,_ in refs},'Lean references')
+    for n,path,line in refs:
+        need(index[n]==(path,line),'Lean source location '+n)
+    print('Paper references:',len(equations),'equations and',len(index),'declarations.')
+
 def audit_edges(report,visible,selected,hashes):
     nodes={};seen=set();summary=None
     for l in text(LOGS/'KernelAudit.log').splitlines():
@@ -263,6 +278,7 @@ def audit_edges(report,visible,selected,hashes):
     with (ROOT/'docs/DECLARATIONS.tsv').open(encoding='utf-8') as f:
         rows=list(csv.DictReader(f,delimiter='\t'))
     need(len(rows)==len(info) and set(info)=={r['declaration'] for r in rows},'all theorem index')
+    audit_paper(rows)
     src={};exposed=set();private=set()
     original=data(ROOT/'provenance/opening.json')['upstream_files']
     target=set(re.findall(r'\[\x60(EC2\.[^\x60]+)\x60\]\(',text(ROOT/'docs/CLAIM_MAP.md')))

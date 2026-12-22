@@ -1,5 +1,5 @@
 Command: lean -j2 evidence/ConcurrenceRankTwoAudit.lean
-Started UTC: 2026-12-16T04:34:27.328673+00:00
+Started UTC: 2026-12-22T18:12:50.661981+00:00
 EC2.rank_two_fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)),
   ρ.m.rank ≤ 2 →
     ∀ (n m : EC2.ConcurrenceGeometry.Vec3),
@@ -8,5 +8,5 @@ EC2.rank_two_fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.rank_two_fixed_axis_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 Exit code: 0
-Duration seconds: 3.319
-Ended UTC: 2026-12-16T04:34:30.648151+00:00
+Duration seconds: 1.289
+Ended UTC: 2026-12-22T18:12:51.950905+00:00

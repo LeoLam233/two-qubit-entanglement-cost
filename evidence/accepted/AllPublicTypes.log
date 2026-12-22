@@ -1,5 +1,5 @@
 Command: lean -j2 verification/AllPublicTypes.lean
-Started UTC: 2026-12-16T04:32:32.612835+00:00
+Started UTC: 2026-12-22T18:11:43.531112+00:00
 @EC2.BalancedMeasurement.abs_le_one : ∀ {ρ : MState (EC2.Q × EC2.Q)} {U V : ↥𝐔[EC2.Q]} {κ : ℝ},
   EC2.BalancedMeasurement ρ U V κ → |κ| ≤ 1
 @EC2.BalancedMeasurement.p00 : ∀ {ρ : MState (EC2.Q × EC2.Q)} {U V : ↥𝐔[EC2.Q]} {κ : ℝ},
@@ -3002,5 +3002,5 @@ EC2.zero_has_every_unit_axis : ∀ (n : EC2.ConcurrenceGeometry.Vec3),
   EC2.ConcurrenceGeometry.sqLength n = 1 → EC2.IsMarginalAxis 0 n
 
 Exit code: 0
-Duration seconds: 5.044
-Ended UTC: 2026-12-16T04:32:37.658265+00:00
+Duration seconds: 2.347
+Ended UTC: 2026-12-22T18:11:45.878326+00:00

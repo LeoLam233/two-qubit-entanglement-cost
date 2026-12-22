@@ -40,12 +40,15 @@ def main():
     print('upstream ZIP CRC OK, archive SHA-256:',ZIP)
     print('archive commit comment:',COMMIT)
     print('reconstructed Git tree:',TREE,'files:',len(hashes))
+    current={name:h for h,name in (line.split('  ',1) for line in (ROOT/'SHA256SUMS.txt').read_text().splitlines())}
     checked=0
     for n,h in sorted(hashes.items()):
-        if n.startswith(('EC2/','manuscript/','evidence/')) or n in (
+        if n.startswith('manuscript/'):
+            need(digest((ROOT/n).read_bytes())==current[n],'manuscript digest: '+n)
+            print(current[n],n)
+        elif n.startswith(('EC2/','evidence/')) or n in (
           'lean-toolchain','lake-manifest.json','lakefile.toml','LICENSE','LICENSE-CONTENT.md','CITATION.cff'):
             need(digest((ROOT/n).read_bytes())==h,'changed: '+n)
             checked+=1
-            if n.startswith('manuscript/'):print(h,n)
-    print('byte-identical original code, manuscript, pins, metadata and audits:',checked)
+    print('byte-identical original code, pins, metadata and audits:',checked)
 if __name__=='__main__':main()

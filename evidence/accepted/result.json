@@ -39,10 +39,10 @@
   },
   "cache_modules": 3777,
   "compiler_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
-  "elapsed_seconds": 1454.197,
-  "end_utc": "2026-12-16T04:46:36.076054+00:00",
+  "elapsed_seconds": 884.761,
+  "end_utc": "2026-12-22T18:19:11.967518+00:00",
   "exit": 0,
-  "jobs": 2,
+  "jobs": 5,
   "leanchecker_fresh": {
     "exit": 0,
     "root": "EC2"
@@ -51,7 +51,11 @@
     "archive": "dade14dba88d09486d9e7cbd3b259cf47f0f30efeb64f3ae0be69c980dd4319c",
     "baseline_files": 93,
     "commit": "2f426c6306c1b13554163ea113235befc4ac06db",
-    "unmodified_checked": 83
+    "manuscript": {
+      "manuscript/EC2_PROOF.pdf": "1d38f61ea3370ae49ebf1e74e8a5b2dd5c8d7088704c982f14d0da4e17ea2a80",
+      "manuscript/EC2_PROOF.tex": "d745129ea50385534ba11381bb7f4705c20c3d29e6f5898110a3b1c9131bb7e9"
+    },
+    "unmodified_checked": 81
   },
   "pins": {
     "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
@@ -66,6 +70,6 @@
     "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
   },
   "scheme": "CLI, clean project and Physlib; immutable checked third-party cache",
-  "stage": "validated read-only",
-  "start_utc": "2026-12-16T04:22:21.878856+00:00"
+  "stage": "pinned network bootstrap",
+  "start_utc": "2026-12-22T18:03:57.566652+00:00"
 }

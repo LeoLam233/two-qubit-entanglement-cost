@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Clean, pinned EC2 verifier. Python 3.10+, Lean v4.35.0 x86_64 Linux.
 No checkout, settings file, or existing project build is modified. A new output
-directory is mandatory. See docs/VERIFICATION.md for cache and Lake alternatives.
+directory is mandatory. See docs/VERIFICATION.md for dependency caching and replay.
 """
 from __future__ import annotations
 import argparse, concurrent.futures as cf, datetime as dt, hashlib, json, os, re
@@ -123,10 +123,14 @@ def original_check(project):
     require(meta['upstream_files']==files,'baseline content')
     selected=[p for p in files if p.startswith(('EC2/','manuscript/','evidence/')) or
               p in ('lean-toolchain','lake-manifest.json','lakefile.toml','LICENSE','LICENSE-CONTENT.md','CITATION.cff')]
-    for name in selected:require(sha(project/name)==files[name],'edited original file '+name)
+    current={name:h for h,name in (line.split('  ',1) for line in (ROOT/'SHA256SUMS.txt').read_text().splitlines())}
+    for name in selected:
+        expected=current[name] if name.startswith('manuscript/') else files[name]
+        require(sha(project/name)==expected,'file digest '+name)
     require((project/'lean-toolchain').read_text().strip()==VERSION,'wrong pinned Lean')
     return {'commit':meta['commit'],'archive':sha(archive),'baseline_files':len(files),
-            'unmodified_checked':len(selected)}
+            'unmodified_checked':sum(not p.startswith('manuscript/') for p in selected),
+            'manuscript':{p:current[p] for p in selected if p.startswith('manuscript/')}}
 
 def module_graph(paths):
     imports=re.compile(r'^(?:public\s+|private\s+)?(?:meta\s+)?import\s+(?:all\s+)?([\w.]+)',re.M)

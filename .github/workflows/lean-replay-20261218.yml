@@ -20,7 +20,6 @@ jobs:
       - name: Replay documented verification
         run: |
           set -euo pipefail
-          python3 -c "from pathlib import Path; Path('.github/workflows/lean-replay-20261218.yml').unlink()"
           sha256sum -c SHA256SUMS.txt --quiet
           python3 scripts/check_release.py
           toolchain="$(cat lean-toolchain)"

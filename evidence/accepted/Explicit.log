@@ -1,5 +1,5 @@
 Command: lean -j2 verification/Explicit.lean
-Started UTC: 2026-12-16T04:32:43.819036+00:00
+Started UTC: 2026-12-22T18:11:51.376252+00:00
 @EC2.Closed.arbitrary_partner_additivity : ∀ {a b : Type} [inst : Fintype.{0} a] [inst_1 : Fintype.{0} b]
   [inst_2 : DecidableEq.{1} a] [inst_3 : DecidableEq.{1} b] [inst_4 : Nonempty.{1} a] [inst_5 : Nonempty.{1} b]
   (ρ :
@@ -9895,5 +9895,5 @@ EC2.Error.hht_error_equivalence : ∀ (a : Nat → Type) [inst : (n : Nat) → F
         (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
 
 Exit code: 0
-Duration seconds: 4.448
-Ended UTC: 2026-12-16T04:32:48.266644+00:00
+Duration seconds: 2.311
+Ended UTC: 2026-12-22T18:11:53.687638+00:00

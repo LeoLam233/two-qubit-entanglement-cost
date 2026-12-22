@@ -1,10 +1,12 @@
-# 重点入口的 Lean 输出
+# Lean statements and axioms
 
-从 [Statements.log](../evidence/accepted/Statements.log) 原样提取下列类型及对应公理行。阅读时注意前面的量词和对象条件。默认打印器有时将类型中出现的证明项写作 ⋯；[完全显式版本](../evidence/accepted/Explicit.log)关闭这一缩写。包括私有项在内的全部定理常量也有[无省略的显式类型](../evidence/all-theorems/AllKernelTypes.log)。
+[Equation index](CLAIM_MAP.md) · [Proof guide](PROOF_GUIDE.md) · [Reproducing the checks](VERIFICATION.md)
 
-## 1. 主定理：式 (1)–(4)
+These excerpts come from the [theorem statements](../evidence/accepted/Statements.log) and [definitions](../evidence/accepted/Definitions.log) printed by Lean. The [expanded types](../evidence/accepted/Explicit.log) show arguments suppressed by the default printer. Use the [declaration index](DECLARATIONS.tsv) to locate any theorem in the [complete type and axiom listing](../evidence/all-theorems/AllKernelTypes.log).
 
-### 式 (1)，任意混态
+## Main theorem
+
+### (1) Strong superadditivity for mixed states
 
 ```text
 @EC2.Closed.strong_superadditivity : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
@@ -13,7 +15,7 @@
 'EC2.Closed.strong_superadditivity' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 式 (2)，任意有限维伙伴
+### (2) Additivity with an arbitrary bipartite partner
 
 ```text
 @EC2.Closed.arbitrary_partner_additivity : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b]
@@ -23,7 +25,7 @@
 'EC2.Closed.arbitrary_partner_additivity' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 式 (3)，任意正整数张量幂
+### (3) Positive tensor powers
 
 ```text
 EC2.Closed.formation_tensor_power : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n : ℕ) (hn : 0 < n),
@@ -31,7 +33,7 @@ EC2.Closed.formation_tensor_power : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n : ℕ)
 'EC2.Closed.formation_tensor_power' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 式 (4)，操作成本
+### (4) Operational cost
 
 ```text
 EC2.Closed.entanglement_cost_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -39,14 +41,14 @@ EC2.Closed.entanglement_cost_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.entanglement_cost_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 排除无穷大
+### Finiteness of the cost
 
 ```text
 EC2.Closed.entanglement_cost_finite : ∀ (ρ : MState (EC2.Q × EC2.Q)), EC2.Operational.entanglementCost ρ ≠ ⊤
 'EC2.Closed.entanglement_cost_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 实数值形式
+### Real-valued formula
 
 ```text
 EC2.Closed.entanglement_cost_real_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -54,9 +56,9 @@ EC2.Closed.entanglement_cost_real_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.entanglement_cost_real_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-## 2. 引理、推广与纯态桥梁
+## Block entropy, concurrence and pure extensions
 
-### 引理 1，式 (5)
+### Lemma 1, equation (5)
 
 ```text
 @EC2.Closed.balanced_block_entropy : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
@@ -71,7 +73,7 @@ EC2.Closed.entanglement_cost_real_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.balanced_block_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 式 (12)，无需平衡
+### General block weights, equation (12)
 
 ```text
 @EC2.Closed.general_block_entropy : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r]
@@ -85,7 +87,7 @@ EC2.Closed.entanglement_cost_real_formula : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.general_block_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 引理 2，式 (13)
+### Lemma 2, equation (13)
 
 ```text
 EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC2.ConcurrenceGeometry.Vec3),
@@ -94,7 +96,7 @@ EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC
 'EC2.Closed.fixed_axis_concurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 式 (25)
+### Pure extensions, equation (25)
 
 ```text
 @EC2.Closed.pure_entropy : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
@@ -104,9 +106,9 @@ EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC
 'EC2.Closed.pure_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-## 3. 实际状态和凸屋顶
+## States, subsystems and convex roofs
 
-### 密度矩阵的充要条件
+### Characterization of density matrices
 
 ```text
 @EC2.Closed.density_iff : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (X : Matrix d d ℂ),
@@ -114,7 +116,7 @@ EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC
 'EC2.Closed.density_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 形成纠缠的实数下确界
+### Entanglement of formation as an infimum
 
 ```text
 @EC2.Closed.formation_inf : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
@@ -125,7 +127,7 @@ EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC
 'EC2.Closed.formation_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 指定边缘的偏迹
+### Partial trace onto the qubits
 
 ```text
 @EC2.Closed.physical_AB : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
@@ -134,7 +136,7 @@ EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC
 'EC2.Closed.physical_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 辅助边缘的偏迹
+### Partial trace onto the auxiliary systems
 
 ```text
 @EC2.Closed.physical_aux : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
@@ -143,7 +145,7 @@ EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC
 'EC2.Closed.physical_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 重排后乘积态的矩阵元
+### Matrix entries of the regrouped product
 
 ```text
 @EC2.Closed.physical_product : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
@@ -152,7 +154,7 @@ EC2.Closed.fixed_axis_concurrence : ∀ (ρ : MState (EC2.Q × EC2.Q)) (n m : EC
 'EC2.Closed.physical_product' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### Pauli 重构
+### Reconstruction in the Pauli basis
 
 ```text
 EC2.Closed.bloch_decomposition : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -167,7 +169,7 @@ EC2.Closed.bloch_decomposition : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.bloch_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 真实切片的有限极点分解与两步界
+### Finite decomposition into extreme points and the convexity bound
 
 ```text
 EC2.Closed.finite_slice_reduction : ∀ (H : HermitianMat (Fin 4) ℂ) (h : H ∈ EC2.ConcurrenceReduction.fixedSlice),
@@ -184,9 +186,9 @@ EC2.Closed.finite_slice_reduction : ∀ (H : HermitianMat (Fin 4) ℂ) (h : H �
 'EC2.Closed.finite_slice_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-## 4. 文献输入的无条件证明
+## Schatten–Hanner, Wootters and regularization
 
-### 复矩形 Schatten–Hanner 的显式型
+### Rectangular Schatten–Hanner inequality
 
 ```text
 @EC2.Closed.hanner : ∀ {r s : Type} [inst : Fintype r] [inst_1 : Fintype s] [inst_2 : DecidableEq r] [DecidableEq s]
@@ -198,28 +200,28 @@ EC2.Closed.finite_slice_reduction : ∀ (H : HermitianMat (Fin 4) ℂ) (h : H �
 'EC2.Closed.hanner' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 全部尺寸的接口
+### Quantification over matrix dimensions
 
 ```text
 EC2.complex_rectangular_hanner : EC2.Literature.ComplexRectangularHanner
 'EC2.complex_rectangular_hanner' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 凸屋顶 concurrence 的谱式接口
+### Spectral formula for concurrence
 
 ```text
 EC2.wootters_spectral : EC2.ConcurrenceReduction.WoottersSpectralFormula
 'EC2.wootters_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 形成纠缠公式接口
+### Formula for entanglement of formation
 
 ```text
 EC2.wootters_formation : EC2.Literature.WoottersFormation
 'EC2.wootters_formation' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 非自伴乘积的特征多项式，含全部代数重数
+### Characteristic polynomial of the spin-flip product with multiplicities
 
 ```text
 EC2.ordered_wootters : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -232,7 +234,7 @@ EC2.ordered_wootters : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.ordered_wootters' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 有序根的唯一性
+### Uniqueness of the ordered roots
 
 ```text
 EC2.Closed.roots_unique : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -243,7 +245,7 @@ EC2.Closed.roots_unique : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.roots_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 正则化极限
+### Limit of formation per copy
 
 ```text
 EC2.Closed.regularized_limit : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -252,16 +254,14 @@ EC2.Closed.regularized_limit : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.regularized_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 操作成本与正则化的一致性接口
+### Two-qubit regularization theorem
 
 ```text
 EC2.Closed.operational_regularization : EC2.Operational.HHTRegularization
 'EC2.Closed.operational_regularization' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 新证明返回的命题具体是什么？
-
-以下是 [Definitions.log](../evidence/accepted/Definitions.log) 中的原始定义。注意它们作为结论和作为前提的区别：本节的新声明直接构造这些命题的证明。
+### Definitions of the propositions used above
 
 ```text
 def EC2.Entropy.RectangularHanner.{u_5, u_6} : (r : Type u_5) →
@@ -286,9 +286,9 @@ def EC2.Operational.HHTRegularization : Prop :=
     EC2.Operational.entanglementCost ρ = ENNReal.ofReal c
 ```
 
-## 5. 操作性结论与误差约定
+## Rates and error criteria
 
-### 从真实谱直接读出最小可达速率和成本
+### Minimum rate and cost from the spin-flip spectrum
 
 ```text
 EC2.Closed.spectral_readback : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -306,7 +306,7 @@ EC2.Closed.spectral_readback : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Closed.spectral_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 最小值可达
+### Attainment of the minimum rate
 
 ```text
 EC2.Operational.optimal_rate : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -314,7 +314,7 @@ EC2.Operational.optimal_rate : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Operational.optimal_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 允许可达输出的迹距离闭包
+### Trace-distance closure of finite-protocol outputs
 
 ```text
 EC2.Operational.limitRate_iff : ∀ (ρ : MState (EC2.Q × EC2.Q)) (R : ℝ),
@@ -322,7 +322,7 @@ EC2.Operational.limitRate_iff : ∀ (ρ : MState (EC2.Q × EC2.Q)) (R : ℝ),
 'EC2.Operational.limitRate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 双容差的最小值
+### Separate rate and error tolerances
 
 ```text
 EC2.Operational.twoTolerance_least : ∀ (ρ : MState (EC2.Q × EC2.Q)),
@@ -331,7 +331,7 @@ EC2.Operational.twoTolerance_least : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Operational.twoTolerance_least' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### 根保真度与迹距离的不等式
+### Root fidelity and trace distance
 
 ```text
 @EC2.Error.hht25 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ σ : MState d),
@@ -342,7 +342,7 @@ EC2.Operational.twoTolerance_least : ∀ (ρ : MState (EC2.Q × EC2.Q)),
 'EC2.Error.hht25' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-### HHT 的 Bures 约定，含增长的维数
+### Bures convention of Hayden, Horodecki and Terhal in varying dimensions
 
 ```text
 EC2.Error.hht_error_equivalence : ∀ (a : ℕ → Type) [inst : (n : ℕ) → Fintype (a n)]
@@ -352,21 +352,21 @@ EC2.Error.hht_error_equivalence : ∀ (a : ℕ → Type) [inst : (n : ℕ) → F
 'EC2.Error.hht_error_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-## 6. 在证明中追踪这些结论
+## Dependencies of the main results
 
-根据[直接依赖边](../evidence/accepted/project-edges.json)计算，本表数字是各根在本项目内的传递依赖常量数（含自身、私有声明和自动生成项；排除项目外常量）。相互重叠，不是论文命题数量。斜线右边为其中的定理常量数。完整名单见[闭包表](../evidence/accepted/selected-project-closure.json)。
+Each column records whether the indicated proof occurs in the [transitive dependencies](../evidence/accepted/selected-project-closure.json) of the given declaration. The rates column tracks both the [converse](../EC2/AConverse.lean#L39) and [achievability](../EC2/ADirect.lean#L68).
 
-| 根（EC2.Closed.） | 常量 / 其中定理 | Hanner 证明 | Wootters 谱证明 | Wootters 形成纠缠证明 | 操作成本上下界 |
-|---|---:|:---:|:---:|:---:|:---:|
-| `balanced_block_entropy` | 368 / 299 | 是 | 否 | 否 | 否 |
-| `general_block_entropy` | 371 / 299 | 是 | 否 | 否 | 否 |
-| `fixed_axis_concurrence` | 487 / 389 | 否 | 是 | 否 | 否 |
-| `pure_entropy` | 967 / 779 | 是 | 是 | 是 | 否 |
-| `strong_superadditivity` | 974 / 786 | 是 | 是 | 是 | 否 |
-| `arbitrary_partner_additivity` | 995 / 804 | 是 | 是 | 是 | 否 |
-| `formation_tensor_power` | 1020 / 812 | 是 | 是 | 是 | 否 |
-| `entanglement_cost_formula` | 1165 / 927 | 是 | 是 | 是 | 是 |
-| `operational_regularization` | 1179 / 940 | 是 | 是 | 是 | 是 |
-| `spectral_readback` | 1180 / 938 | 是 | 是 | 是 | 是 |
+| Declaration in `EC2.Closed` | Hanner | Wootters spectral formula | Wootters formation formula | Rate bounds |
+|---|:---:|:---:|:---:|:---:|
+| `balanced_block_entropy` | Yes | — | — | — |
+| `general_block_entropy` | Yes | — | — | — |
+| `fixed_axis_concurrence` | — | Yes | — | — |
+| `pure_entropy` | Yes | Yes | Yes | — |
+| `strong_superadditivity` | Yes | Yes | Yes | — |
+| `arbitrary_partner_additivity` | Yes | Yes | Yes | — |
+| `formation_tensor_power` | Yes | Yes | Yes | — |
+| `entanglement_cost_formula` | Yes | Yes | Yes | Yes |
+| `operational_regularization` | Yes | Yes | Yes | Yes |
+| `spectral_readback` | Yes | Yes | Yes | Yes |
 
-操作成本根的传递依赖中包括真实协议的速率下界和制备上界；它不经过旧的条件成本根，也不需要先调用 HHT 接口。另一个根用同一上、下界和已证张量幂极限反过来证明该接口。表中“否”仅表示没有经过所列声明，不表示假设了对应的数学事实。
+The [operational argument](../EC2/ACost.lean) first identifies the cost with the one-copy entanglement of formation. The cost formula then uses Wootters' identity. The regularization theorem uses the tensor-power limit instead.

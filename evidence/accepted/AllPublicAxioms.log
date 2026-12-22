@@ -1,5 +1,5 @@
 Command: lean -j2 verification/AllPublicAxioms.lean
-Started UTC: 2026-12-16T04:32:29.533022+00:00
+Started UTC: 2026-12-22T18:11:41.862947+00:00
 'EC2.BalancedMeasurement.abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'EC2.BalancedMeasurement.p00' depends on axioms: [propext, Classical.choice, Quot.sound]
 'EC2.BalancedMeasurement.p01' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -948,5 +948,5 @@ Started UTC: 2026-12-16T04:32:29.533022+00:00
 'EC2.zero_has_every_unit_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 Exit code: 0
-Duration seconds: 3.074
-Ended UTC: 2026-12-16T04:32:32.607432+00:00
+Duration seconds: 1.665
+Ended UTC: 2026-12-22T18:11:43.527839+00:00

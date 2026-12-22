@@ -1,6 +1,5 @@
-% Canonical manuscript source. Copyright (c) 2026 Dehao Lin.
+% Copyright (c) 2026 Dehao Lin.
 % Licensed under CC BY 4.0; see ../LICENSE-CONTENT.md.
-% Editorial baseline: a287cdf256d6e4f086418607ba13c650b2173ff5.
 \documentclass[10pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -16,7 +15,7 @@
   pdfauthor={Dehao Lin},
   pdfsubject={Strong superadditivity, additivity and entanglement cost for two-qubit states},
   pdfkeywords={entanglement of formation, concurrence, two-qubit states, entanglement cost},
-  pdfcreator={pdfLaTeX from canonical source}}
+  pdfcreator={pdfLaTeX}}
 \newtheorem*{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
 \setlength{\emergencystretch}{1em}
@@ -61,11 +60,14 @@ full-rank states, with arbitrary finite-dimensional auxiliary systems.
 The proof uses the Schatten--Hanner inequality \cite{ref2} to bound the
 entropy of a balanced block matrix. A bound on concurrence by transverse
 spin correlations supplies the local bases in which the coefficient matrix
-of a pure extension is balanced. The
-\href{https://github.com/LeoLam233/two-qubit-entanglement-cost}{accompanying Lean 4 development}
-formalizes the two bounds and the deductions from them, taking the cited
-Schatten--Hanner, Wootters and regularization results as explicit theorem
-arguments.
+of a pure extension is balanced.
+
+The \href{https://github.com/LeoLam233/two-qubit-entanglement-cost/blob/main/docs/CLAIM_MAP.md}{Lean~4 formalization}
+proves \eqref{eq:1}--\eqref{eq:4} and both lemmas, including the extension
+to arbitrary block weights in \eqref{eq:12}. It also proves the rectangular
+Schatten--Hanner inequality and Wootters' formulas. For two-qubit states,
+it derives the cost directly from finite adaptive LOCC protocols with
+vanishing trace-distance error and proves the regularization identity.
 
 \section{Definitions and result}
 
@@ -405,12 +407,9 @@ to vanishing trace-distance error in this regularization
 \cite[Eq.~(25)]{ref3}.
 \end{proof}
 
-\section*{Declaration of Generative AI Use}
-OpenAI's ChatGPT was used extensively in the research underlying this manuscript,
-including the exploration of mathematical approaches, the development of the proof,
-adversarial proof checking, Lean 4 formalization, and manuscript preparation.
-The author directed the research workflow and assumes full responsibility for
-the content of the manuscript.
+\section*{Use of generative AI}
+The author used OpenAI's ChatGPT to explore proof strategies, develop and
+check the arguments, formalize the results in Lean~4 and prepare the manuscript.
 
 \begin{thebibliography}{10}
 \bibitem{ref1}

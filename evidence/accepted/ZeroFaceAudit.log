@@ -1,5 +1,5 @@
 Command: lean -j2 evidence/ZeroFaceAudit.lean
-Started UTC: 2026-12-16T04:34:35.480172+00:00
+Started UTC: 2026-12-22T18:12:54.200988+00:00
 theorem EC2.ConcurrenceZeroFace.exists_orthogonal_zero_diagonal : ∀ (A : EC2.ConcurrenceZeroFace.RealMat4),
   Matrix.IsHermitian A → Matrix.trace A = 0 → ∃ U, ∀ (j : Fin 4), ((↑U).conjTranspose * A * ↑U) j j = 0 :=
 fun A hA htrace =>
@@ -928,5 +928,5 @@ fun ρ hmargA hmargB hw hz =>
  Quot.sound]
 
 Exit code: 0
-Duration seconds: 2.668
-Ended UTC: 2026-12-16T04:34:38.148626+00:00
+Duration seconds: 1.177
+Ended UTC: 2026-12-22T18:12:55.378312+00:00

@@ -1,5 +1,5 @@
 Command: lean -j2 scripts/PhysicalContracts.lean
-Started UTC: 2026-12-16T04:39:00.268987+00:00
+Started UTC: 2026-12-22T18:20:53.934085+00:00
 @EC2.Closed.strong_superadditivity : ∀ {a b : Type} [inst : Fintype a] [inst_1 : Fintype b] [inst_2 : DecidableEq a]
   [inst_3 : DecidableEq b] [inst_4 : Nonempty a] [inst_5 : Nonempty b] (Ω : MState ((EC2.Q × a) × EC2.Q × b)),
   EC2.formationBits (EC2.marginalAB Ω) + EC2.formationBits (EC2.marginalAux Ω) ≤ EC2.formationBits Ω
@@ -86,5 +86,5 @@ EC2.Error.hht_error_equivalence : ∀ (a : ℕ → Type) [inst : (n : ℕ) → F
 EC2.Closed.operational_regularization : EC2.Operational.HHTRegularization
 
 Exit code: 0
-Duration seconds: 3.317
-Ended UTC: 2026-12-16T04:39:03.585644+00:00
+Duration seconds: 1.561
+Ended UTC: 2026-12-22T18:20:55.495323+00:00
